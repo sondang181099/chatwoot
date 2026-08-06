@@ -1,59 +1,59 @@
-# Chatwoot E2E Testing
+# Kiểm thử E2E Chatwoot
 
-End-to-end testing framework for Chatwoot using Component Object Model pattern.
+Khung kiểm thử đầu-cuối (End-to-end) cho Chatwoot sử dụng mô hình Object Model (Component Object Model pattern).
 
-## Setup
+## Cài đặt
 
 ```bash
-# Install dependencies
+# Cài đặt các phụ thuộc
 pnpm install
 
-# Install Playwright browsers
+# Cài đặt trình duyệt Playwright
 npx playwright install
 
-# Configure environment
+# Cấu hình môi trường
 cp .env.example .env
 ```
 
-Edit `.env` with your Chatwoot instance URL and credentials.
+Chỉnh sửa `.env` với URL và thông tin đăng nhập instance Chatwoot của bạn.
 
-## Usage
+## Cách sử dụng
 
 ```bash
-# Run all tests
+# Chạy tất cả các bài kiểm thử
 pnpm run playwright:run
 
-# Run tests in UI mode
+# Chạy bài kiểm thử ở chế độ UI
 pnpm run playwright:open
 
-# Lint tests and page objects
+# Lint các bài kiểm thử và page objects
 pnpm run lint
 
-# Generate test code
+# Tạo mã kiểm thử
 pnpm run playwright:codegen
 ```
 
-## Project Structure
+## Cấu trúc dự án
 
 ```
 tests/playwright/
 ├── components/
-│   ├── api/              # API interaction components
-│   └── ui/               # UI page objects
+│   ├── api/              # Các component tương tác API
+│   └── ui/               # Page objects giao diện
 ├── tests/
 │   └── e2e/
-│       ├── api/          # Pure API tests
-│       └── ui/           # UI tests
-├── utils/                # Shared utilities and helpers
-├── response-schemas/     # API response schemas for validation
-├── fixtures/             # Test fixtures
-└── helpers/              # Helper functions
+│       ├── api/          # Các bài kiểm thử API thuần
+│       └── ui/           # Các bài kiểm thử giao diện
+├── utils/                # Các tiện ích và helper dùng chung
+├── response-schemas/     # Schema phản hồi API để xác thực
+├── fixtures/             # Fixtures cho bài kiểm thử
+└── helpers/              # Các hàm helper
 ```
 
-## Documentation
+## Tài liệu
 
-See [DOCS.md](./DOCS.md) for complete testing guide including patterns, conventions, and troubleshooting.
+Xem [DOCS.md](./DOCS.md) để có hướng dẫn kiểm thử đầy đủ bao gồm các mẫu, quy ước và xử lý sự cố.
 
-## Configuration
+## Cấu hình
 
-See `.env.example` for the full list of variables.
+Xem `.env.example` để biết danh sách đầy đủ các biến.

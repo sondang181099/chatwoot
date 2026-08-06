@@ -5,7 +5,7 @@ ___
 
 # Chatwoot
 
-The modern customer support platform, an open-source alternative to Intercom, Zendesk, Salesforce Service Cloud etc.
+Nền tảng chăm sóc khách hàng hiện đại, giải pháp mã nguồn mở thay thế cho Intercom, Zendesk, Salesforce Service Cloud, v.v.
 
 <p>
   <img src="https://img.shields.io/circleci/build/github/chatwoot/chatwoot" alt="CircleCI Badge">
@@ -34,106 +34,106 @@ The modern customer support platform, an open-source alternative to Intercom, Ze
 
 ---
 
-Chatwoot is the modern, open-source, and self-hosted customer support platform designed to help businesses deliver exceptional customer support experience. Built for scale and flexibility, Chatwoot gives you full control over your customer data while providing powerful tools to manage conversations across channels.
+Chatwoot là nền tảng chăm sóc khách hàng mã nguồn mở, tự lưu trữ (self-hosted) và hiện đại, được thiết kế để giúp doanh nghiệp mang lại trải nghiệm hỗ trợ khách hàng vượt trội. Được xây dựng để mở rộng và linh hoạt, Chatwoot trao cho bạn toàn quyền kiểm soát dữ liệu khách hàng trong khi cung cấp các công cụ mạnh mẽ để quản lý hội thoại trên nhiều kênh.
 
-### ✨ Captain – AI Agent for Support
+### ✨ Captain – Trợ lý AI cho hỗ trợ khách hàng
 
-Supercharge your support with Captain, Chatwoot’s AI agent. Captain helps automate responses, handle common queries, and reduce agent workload—ensuring customers get instant, accurate answers. With Captain, your team can focus on complex conversations while routine questions are resolved automatically. Read more about Captain [here](https://chwt.app/captain-docs).
+Tăng cường sức mạnh hỗ trợ của bạn với Captain, trợ lý AI của Chatwoot. Captain giúp tự động hóa phản hồi, xử lý các câu hỏi thường gặp và giảm tải khối lượng công việc cho nhân viên — đảm bảo khách hàng nhận được câu trả lời nhanh chóng và chính xác. Với Captain, đội ngũ của bạn có thể tập trung vào các cuộc hội thoại phức tạp trong khi các câu hỏi thông thường được giải quyết tự động. Tìm hiểu thêm về Captain [tại đây](https://chwt.app/captain-docs).
 
-### 💬 Omnichannel Support Desk
+### 💬 Bàn hỗ trợ đa kênh (Omnichannel Support Desk)
 
-Chatwoot centralizes all customer conversations into one powerful inbox, no matter where your customers reach out from. It supports live chat on your website, email, Facebook, Instagram, Twitter, WhatsApp, Telegram, Line, SMS etc.
+Chatwoot tập trung toàn bộ cuộc trò chuyện của khách hàng vào một hộp thư (inbox) mạnh mẽ duy nhất, bất kể khách hàng liên hệ từ đâu. Chatwoot hỗ trợ chat trực tiếp trên website, email, Facebook, Instagram, Twitter, WhatsApp, Telegram, Line, SMS, v.v.
 
-### 📚 Help center portal
+### 📚 Cổng trung tâm trợ giúp (Help Center Portal)
 
-Publish help articles, FAQs, and guides through the built-in Help Center Portal. Enable customers to find answers on their own, reduce repetitive queries, and keep your support team focused on more complex issues.
+Xuất bản các bài viết trợ giúp, câu hỏi thường gặp (FAQ) và hướng dẫn thông qua Cổng Trung tâm Trợ giúp tích hợp sẵn. Giúp khách hàng tự tìm câu trả lời, giảm các câu hỏi lặp lại và giữ cho đội ngũ hỗ trợ tập trung vào các vấn đề phức tạp hơn.
 
-### 🗂️ Other features
+### 🗂️ Các tính năng khác
 
-#### Collaboration & Productivity
+#### Cộng tác & Năng suất
 
-- Private Notes and @mentions for internal team discussions.
-- Labels to organize and categorize conversations.
-- Keyboard Shortcuts and a Command Bar for quick navigation.
-- Canned Responses to reply faster to frequently asked questions.
-- Auto-Assignment to route conversations based on agent availability.
-- Multi-lingual Support to serve customers in multiple languages.
-- Custom Views and Filters for better inbox organization.
-- Business Hours and Auto-Responders to manage response expectations.
-- Teams and Automation tools for scaling support workflows.
-- Agent Capacity Management to balance workload across the team.
+- Ghi chú nội bộ (Private Notes) và @đề cập (mentions) cho các cuộc thảo luận nội bộ của đội ngũ.
+- Nhãn (Labels) để tổ chức và phân loại cuộc hội thoại.
+- Phím tắt (Keyboard Shortcuts) và Thanh lệnh (Command Bar) để điều hướng nhanh.
+- Câu trả lời soạn sẵn (Canned Responses) để trả lời nhanh hơn các câu hỏi thường gặp.
+- Tự động gán (Auto-Assignment) để định tuyến cuộc hội thoại dựa trên tình trạng sẵn sàng của nhân viên.
+- Hỗ trợ đa ngôn ngữ để phục vụ khách hàng bằng nhiều ngôn ngữ.
+- Chế độ xem và bộ lọc tùy chỉnh (Custom Views and Filters) để tổ chức inbox tốt hơn.
+- Giờ làm việc (Business Hours) và bộ trả lời tự động (Auto-Responders) để quản lý kỳ vọng phản hồi.
+- Công cụ Đội nhóm (Teams) và Tự động hóa (Automation) để mở rộng quy trình hỗ trợ.
+- Quản lý năng suất nhân viên (Agent Capacity Management) để cân bằng khối lượng công việc trong đội ngũ.
 
-#### Customer Data & Segmentation
-- Contact Management with profiles and interaction history.
-- Contact Segments and Notes for targeted communication.
-- Campaigns to proactively engage customers.
-- Custom Attributes for storing additional customer data.
-- Pre-Chat Forms to collect user information before starting conversations.
+#### Dữ liệu khách hàng & Phân khúc
+- Quản lý liên hệ (Contact Management) với hồ sơ và lịch sử tương tác.
+- Phân khúc liên hệ (Contact Segments) và Ghi chú (Notes) để giao tiếp đúng đối tượng.
+- Chiến dịch (Campaigns) để chủ động tương tác với khách hàng.
+- Thuộc tính tùy chỉnh (Custom Attributes) để lưu trữ dữ liệu khách hàng bổ sung.
+- Biểu mẫu trước khi chat (Pre-Chat Forms) để thu thập thông tin người dùng trước khi bắt đầu hội thoại.
 
-#### Integrations
-- Slack Integration to manage conversations directly from Slack.
-- Dialogflow Integration for chatbot automation.
-- Dashboard Apps to embed internal tools within Chatwoot.
-- Shopify Integration to view and manage customer orders right within Chatwoot.
-- Use Google Translate to translate messages from your customers in realtime.
-- Create and manage Linear tickets within Chatwoot.
+#### Tích hợp (Integrations)
+- Tích hợp Slack để quản lý cuộc hội thoại trực tiếp từ Slack.
+- Tích hợp Dialogflow để tự động hóa chatbot.
+- Ứng dụng bảng điều khiển (Dashboard Apps) để nhúng các công cụ nội bộ vào Chatwoot.
+- Tích hợp Shopify để xem và quản lý đơn hàng của khách hàng ngay trong Chatwoot.
+- Sử dụng Google Translate để dịch tin nhắn từ khách hàng theo thời gian thực.
+- Tạo và quản lý ticket Linear ngay trong Chatwoot.
 
-#### Reports & Insights
-- Live View of ongoing conversations for real-time monitoring.
-- Conversation, Agent, Inbox, Label, and Team Reports for operational visibility.
-- CSAT Reports to measure customer satisfaction.
-- Downloadable Reports for offline analysis and reporting.
+#### Báo cáo & Thông tin chi tiết
+- Chế độ xem trực tiếp (Live View) các cuộc hội thoại đang diễn ra để giám sát theo thời gian thực.
+- Báo cáo Hội thoại, Nhân viên, Inbox, Nhãn và Đội nhóm để có cái nhìn tổng quan về hoạt động.
+- Báo cáo CSAT để đo lường mức độ hài lòng của khách hàng.
+- Báo cáo có thể tải xuống để phân tích và lập báo cáo ngoại tuyến.
 
 
-## Documentation
+## Tài liệu
 
-Detailed documentation is available at [chatwoot.com/help-center](https://www.chatwoot.com/help-center).
+Tài liệu chi tiết có tại [chatwoot.com/help-center](https://www.chatwoot.com/help-center).
 
-## Translation process
+## Quy trình dịch thuật
 
-The translation process for Chatwoot web and mobile app is managed at [https://translate.chatwoot.com](https://translate.chatwoot.com) using Crowdin. Please read the [translation guide](https://www.chatwoot.com/docs/contributing/translating-chatwoot-to-your-language) for contributing to Chatwoot.
+Quy trình dịch thuật cho ứng dụng web và mobile của Chatwoot được quản lý tại [https://translate.chatwoot.com](https://translate.chatwoot.com) bằng Crowdin. Vui lòng đọc [hướng dẫn dịch thuật](https://www.chatwoot.com/docs/contributing/translating-chatwoot-to-your-language) để đóng góp cho Chatwoot.
 
-## Branching model
+## Mô hình phân nhánh
 
-We use the [git-flow](https://nvie.com/posts/a-successful-git-branching-model/) branching model. The base branch is `develop`.
-If you are looking for a stable version, please use the `master` or tags labelled as `v1.x.x`.
+Chúng tôi sử dụng mô hình phân nhánh [git-flow](https://nvie.com/posts/a-successful-git-branching-model/). Nhánh cơ sở là `develop`.
+Nếu bạn đang tìm phiên bản ổn định, vui lòng sử dụng `master` hoặc các tag có nhãn `v1.x.x`.
 
-## Deployment
+## Triển khai (Deployment)
 
-### Heroku one-click deploy
+### Triển khai Heroku một cú nhấp chuột
 
-Deploying Chatwoot to Heroku is a breeze. It's as simple as clicking this button:
+Triển khai Chatwoot lên Heroku rất đơn giản. Chỉ cần nhấp vào nút này:
 
 [![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/chatwoot/chatwoot/tree/master)
 
-Follow this [link](https://www.chatwoot.com/docs/environment-variables) to understand setting the correct environment variables for the app to work with all the features. There might be breakages if you do not set the relevant environment variables.
+Theo [liên kết](https://www.chatwoot.com/docs/environment-variables) này để hiểu cách thiết lập các biến môi trường chính xác để ứng dụng hoạt động với tất cả các tính năng. Có thể xảy ra lỗi nếu bạn không thiết lập các biến môi trường liên quan.
 
 
-### DigitalOcean 1-Click Kubernetes deployment
+### Triển khai DigitalOcean 1-Click Kubernetes
 
-Chatwoot now supports 1-Click deployment to DigitalOcean as a kubernetes app.
+Chatwoot hiện hỗ trợ triển khai 1-Click lên DigitalOcean dưới dạng ứng dụng kubernetes.
 
 <a href="https://marketplace.digitalocean.com/apps/chatwoot?refcode=f2238426a2a8" alt="Deploy to DigitalOcean">
   <img width="200" alt="Deploy to DO" src="https://www.deploytodo.com/do-btn-blue.svg"/>
 </a>
 
-### Other deployment options
+### Các tùy chọn triển khai khác
 
-For other supported options, checkout our [deployment page](https://chatwoot.com/deploy).
+Để biết các tùy chọn được hỗ trợ khác, hãy xem [trang triển khai](https://chatwoot.com/deploy) của chúng tôi.
 
-## Security
+## Bảo mật
 
-Looking to report a vulnerability? Please refer our [SECURITY.md](./SECURITY.md) file.
+Muốn báo cáo lỗ hổng bảo mật? Vui lòng tham khảo tệp [SECURITY.md](./SECURITY.md) của chúng tôi.
 
-## Community
+## Cộng đồng
 
-If you need help or just want to hang out, come, say hi on our [Discord](https://discord.gg/cJXdrwS) server.
+Nếu bạn cần trợ giúp hoặc chỉ muốn giao lưu, hãy đến chào hỏi trên máy chủ [Discord](https://discord.gg/cJXdrwS) của chúng tôi.
 
-## Contributors
+## Những người đóng góp
 
-Thanks goes to all these [wonderful people](https://www.chatwoot.com/docs/contributors):
+Xin gửi lời cảm ơn tới tất cả những [con người tuyệt vời](https://www.chatwoot.com/docs/contributors) này:
 
 <a href="https://github.com/chatwoot/chatwoot/graphs/contributors"><img src="https://opencollective.com/chatwoot/contributors.svg?width=890&button=false" /></a>
 
 
-*Chatwoot* &copy; 2017-2026, Chatwoot Inc - Released under the MIT License.
+*Chatwoot* &copy; 2017-2026, Chatwoot Inc - Phát hành theo Giấy phép MIT.
