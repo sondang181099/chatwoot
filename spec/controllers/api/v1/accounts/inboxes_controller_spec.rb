@@ -494,6 +494,18 @@ RSpec.describe 'Inboxes API', type: :request do
         expect(response.body).to include('callback_webhook_url')
       end
 
+      it 'creates a zalo inbox when administrator' do
+        post "/api/v1/accounts/#{account.id}/inboxes",
+             headers: admin.create_new_auth_token,
+             params: { name: 'Zalo Inbox',
+                       channel: { type: 'zalo', oa_id: SecureRandom.uuid, oa_name: 'My Zalo OA' } },
+             as: :json
+
+        expect(response).to have_http_status(:success)
+        expect(response.body).to include('Zalo Inbox')
+        expect(response.body).to include('callback_webhook_url')
+      end
+
       it 'creates a sms inbox when administrator' do
         post "/api/v1/accounts/#{account.id}/inboxes",
              headers: admin.create_new_auth_token,

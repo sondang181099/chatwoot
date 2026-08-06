@@ -22,6 +22,7 @@ import { useRouter } from 'vue-router';
 import { useAvailability } from 'widget/composables/useAvailability';
 import { SDK_SET_BUBBLE_VISIBILITY } from '../shared/constants/sharedFrameEvents';
 import { emitter } from 'shared/helpers/mitt';
+import { setDateFnsLocale } from 'shared/helpers/dateLocaleHelper';
 
 export default {
   name: 'App',
@@ -159,8 +160,10 @@ export default {
 
       if (hasLocaleWithVariation) {
         this.$root.$i18n.locale = localeWithVariation;
+        setDateFnsLocale(localeWithVariation);
       } else if (hasLocaleWithoutVariation) {
         this.$root.$i18n.locale = localeWithoutVariation;
+        setDateFnsLocale(localeWithoutVariation);
       }
     },
     registerUnreadEvents() {

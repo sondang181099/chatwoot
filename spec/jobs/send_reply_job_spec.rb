@@ -65,6 +65,12 @@ RSpec.describe SendReplyJob do
       expect_mapped_service_to_perform(message, 'Line::SendOnLineService')
     end
 
+    it 'calls ::Zalo:SendOnZaloService when its zalo message' do
+      zalo_channel = create(:channel_zalo)
+      message = create(:message, conversation: create(:conversation, inbox: zalo_channel.inbox))
+      expect_mapped_service_to_perform(message, 'Zalo::SendOnZaloService')
+    end
+
     it 'calls ::Whatsapp:SendOnWhatsappService when its whatsapp message' do
       stub_request(:post, 'https://waba.360dialog.io/v1/configs/webhook')
       whatsapp_channel = create(:channel_whatsapp, sync_templates: false)

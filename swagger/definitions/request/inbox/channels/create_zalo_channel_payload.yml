@@ -1,0 +1,18 @@
+type: object
+title: Zalo channel
+required:
+  - type
+  - oa_id
+properties:
+  type:
+    type: string
+    enum: ['zalo']
+    example: zalo
+  oa_id:
+    type: string
+    description: Zalo Official Account ID
+    example: '1234567890'
+  oa_name:
+    type: string
+    description: Zalo Official Account name
+    example: My Zalo OA

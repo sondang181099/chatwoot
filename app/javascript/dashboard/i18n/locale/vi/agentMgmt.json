@@ -3,13 +3,13 @@
     "HEADER": "Nhà cung cấp",
     "HEADER_BTN_TXT": "Thêm nhà cung cấp / đại lý",
     "LOADING": "Tải danh sách nhà cung cấp",
-    "DESCRIPTION": "An agent is a member of your customer support team who can view and respond to user messages. The list below shows all the agents in your account.",
-    "LEARN_MORE": "Learn about user roles",
+    "DESCRIPTION": "Agent là thành viên của đội ngũ hỗ trợ khách hàng của bạn, có thể xem và trả lời tin nhắn của người dùng. Danh sách dưới đây hiển thị tất cả các agent trong tài khoản của bạn.",
+    "LEARN_MORE": "Tìm hiểu về vai trò người dùng",
     "AGENT_TYPES": {
       "ADMINISTRATOR": "Quản trị viên",
       "AGENT": "Nhà cung cấp"
     },
-    "COUNT": "{n} agent | {n} agents",
+    "COUNT": "{n} agent | {n} agent",
     "LIST": {
       "404": "Không có tác nhân nào được liên kết với tài khoản này",
       "TITLE": "Quản lý các đại lý trong nhóm của bạn",
@@ -20,7 +20,7 @@
       "ACTIONS": "Hành động",
       "VERIFIED": "Đã xác minh",
       "VERIFICATION_PENDING": "Đang chờ xác minh",
-      "AVAILABLE_CUSTOM_ROLE": "Available custom role permissions"
+      "AVAILABLE_CUSTOM_ROLE": "Quyền vai trò tùy chỉnh khả dụng"
     },
     "ADD": {
       "TITLE": "Thêm đại lý vào nhóm của bạn",
@@ -79,8 +79,8 @@
         },
         "AGENT_AVAILABILITY": {
           "LABEL": "Khả dụng",
-          "PLACEHOLDER": "Please select an availability status",
-          "ERROR": "Availability is required"
+          "PLACEHOLDER": "Vui lòng chọn trạng thái khả dụng",
+          "ERROR": "Trạng thái khả dụng là bắt buộc"
         },
         "SUBMIT": "Chỉnh sửa nhà cung cấp"
       },
@@ -98,7 +98,7 @@
       }
     },
     "SEARCH_PLACEHOLDER": "Tìm kiếm nhân viên...",
-    "NO_RESULTS": "No agents found matching your search",
+    "NO_RESULTS": "Không tìm thấy agent nào khớp với tìm kiếm của bạn",
     "SEARCH": {
       "NO_RESULTS": "Không tìm thấy kết quả."
     },

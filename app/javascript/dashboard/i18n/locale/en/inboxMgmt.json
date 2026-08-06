@@ -437,6 +437,33 @@
           "SUBTITLE": "You have to configure the webhook URL in LINE application with the URL mentioned here."
         }
       },
+      "ZALO_CHANNEL": {
+        "TITLE": "Zalo Channel",
+        "DESC": "Integrate with Zalo channel and start supporting your customers.",
+        "CHANNEL_NAME": {
+          "LABEL": "Channel Name",
+          "PLACEHOLDER": "Please enter a channel name",
+          "ERROR": "This field is required"
+        },
+        "OA_ID": {
+          "LABEL": "Zalo OA ID",
+          "PLACEHOLDER": "Zalo Official Account ID",
+          "ERROR": "This field is required"
+        },
+        "OA_NAME": {
+          "LABEL": "Zalo OA Name",
+          "PLACEHOLDER": "Zalo Official Account name",
+          "ERROR": "This field is required"
+        },
+        "SUBMIT_BUTTON": "Create Zalo Channel",
+        "API": {
+          "ERROR_MESSAGE": "We were not able to save the Zalo channel"
+        },
+        "API_CALLBACK": {
+          "TITLE": "Callback URL",
+          "SUBTITLE": "You have to configure the webhook URL in Zalo Official Account with the URL mentioned here."
+        }
+      },
       "TELEGRAM_CHANNEL": {
         "TITLE": "Telegram Channel",
         "DESC": "Integrate with Telegram channel and start supporting your customers.",
@@ -491,6 +518,10 @@
           "LINE": {
             "TITLE": "Line",
             "DESCRIPTION": "Integrate your Line channel"
+          },
+          "ZALO": {
+            "TITLE": "Zalo",
+            "DESCRIPTION": "Integrate your Zalo channel"
           },
           "INSTAGRAM": {
             "TITLE": "Instagram",
@@ -1343,6 +1374,7 @@
       "EMAIL": "Email",
       "TELEGRAM": "Telegram",
       "LINE": "Line",
+      "ZALO": "Zalo",
       "API": "API Channel",
       "INSTAGRAM": "Instagram",
       "TIKTOK": "TikTok",

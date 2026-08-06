@@ -4,6 +4,7 @@ import { useMemoize } from '@vueuse/core';
 
 import format from 'date-fns/format';
 import getDay from 'date-fns/getDay';
+import { getDateFnsLocale } from 'shared/helpers/dateLocaleHelper';
 
 import { getQuantileIntervals } from '@chatwoot/utils';
 
@@ -51,10 +52,12 @@ const quantileRange = computed(() => {
 });
 
 function formatDate(dateString) {
-  return format(new Date(dateString), 'MMM d, yyyy');
+  return format(new Date(dateString), 'd MMM, yyyy', {
+    locale: getDateFnsLocale(),
+  });
 }
 
-const DAYS_OF_WEEK = [
+const DAYS_OF_WEEK = computed(() => [
   t('DAYS_OF_WEEK.SUNDAY'),
   t('DAYS_OF_WEEK.MONDAY'),
   t('DAYS_OF_WEEK.TUESDAY'),
@@ -62,12 +65,12 @@ const DAYS_OF_WEEK = [
   t('DAYS_OF_WEEK.THURSDAY'),
   t('DAYS_OF_WEEK.FRIDAY'),
   t('DAYS_OF_WEEK.SATURDAY'),
-];
+]);
 
 function getDayOfTheWeek(date) {
   const dayIndex = getDay(date);
 
-  return DAYS_OF_WEEK[dayIndex];
+  return DAYS_OF_WEEK.value[dayIndex];
 }
 
 const COLOR_SCHEMES = {
@@ -160,7 +163,7 @@ const tooltip = useHeatmapTooltip();
         <div
           v-for="row in dataRows"
           :key="row.dateKey"
-          v-memo="[row.dateKey]"
+          v-memo="[row.dateKey, $i18n.locale]"
           class="h-8 min-w-[70px] text-n-slate-12 text-[10px] font-semibold flex flex-col items-end justify-center"
         >
           {{ getDayOfTheWeek(new Date(row.dateKey)) }}

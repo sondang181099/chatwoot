@@ -1,13 +1,13 @@
 {
   "AUTOMATION": {
     "HEADER": "Tự động hoá",
-    "DESCRIPTION": "Automation can replace and streamline existing processes that require manual effort, such as adding labels and assigning conversations to the most suitable agent. This allows the team to focus on their strengths while reducing time spent on routine tasks.",
-    "LEARN_MORE": "Learn more about automation",
-    "COUNT": "{n} automation | {n} automations",
-    "HEADER_BTN_TXT": "Create Automation",
+    "DESCRIPTION": "Tự động hoá có thể thay thế và hợp lý hoá các quy trình hiện có vốn cần thao tác thủ công, chẳng hạn như thêm nhãn và gán hội thoại cho agent phù hợp nhất. Điều này giúp nhóm tập trung vào thế mạnh của mình đồng thời giảm thời gian dành cho các tác vụ thường nhật.",
+    "LEARN_MORE": "Tìm hiểu thêm về tự động hoá",
+    "COUNT": "{n} tự động hoá | {n} tự động hoá",
+    "HEADER_BTN_TXT": "Tạo Quy tắc Tự động hoá",
     "LOADING": "Đang lấy luật tự động hoá",
-    "SEARCH_PLACEHOLDER": "Search automation rules...",
-    "NO_RESULTS": "No automation rules found matching your search",
+    "SEARCH_PLACEHOLDER": "Tìm kiếm quy tắc tự động hoá...",
+    "NO_RESULTS": "Không tìm thấy quy tắc tự động hoá nào khớp với tìm kiếm của bạn",
     "ADD": {
       "TITLE": "Thêm Quy tắc Tự động hoá",
       "SUBMIT": "Tạo",
@@ -98,8 +98,8 @@
       "DELETE_MESSAGE": "Bạn cần có ít nhất một hành động để lưu",
       "TEAM_MESSAGE_INPUT_PLACEHOLDER": "Viết tin nhắn ở đây",
       "TEAM_DROPDOWN_PLACEHOLDER": "Chọn nhóm",
-      "EMAIL_INPUT_PLACEHOLDER": "Enter email",
-      "URL_INPUT_PLACEHOLDER": "Enter URL"
+      "EMAIL_INPUT_PLACEHOLDER": "Nhập email",
+      "URL_INPUT_PLACEHOLDER": "Nhập URL"
     },
     "TOGGLE": {
       "ACTIVATION_TITLE": "Kích hoạt Luật Tự động hoá",
@@ -121,47 +121,47 @@
       "LABEL_UPLOAD_FAILED": "Không tải lên được"
     },
     "ERRORS": {
-      "ATTRIBUTE_KEY_REQUIRED": "Attribute key is required",
-      "FILTER_OPERATOR_REQUIRED": "Filter operator is required",
+      "ATTRIBUTE_KEY_REQUIRED": "Cần phải có khóa thuộc tính",
+      "FILTER_OPERATOR_REQUIRED": "Cần phải có toán tử lọc",
       "VALUE_REQUIRED": "Giá trị bắt buộc có",
-      "VALUE_MUST_BE_BETWEEN_1_AND_998": "Value must be between 1 and 998",
-      "ACTION_PARAMETERS_REQUIRED": "Action parameters are required",
-      "ATLEAST_ONE_CONDITION_REQUIRED": "At least one condition is required",
-      "ATLEAST_ONE_ACTION_REQUIRED": "At least one action is required"
+      "VALUE_MUST_BE_BETWEEN_1_AND_998": "Giá trị phải nằm trong khoảng từ 1 đến 998",
+      "ACTION_PARAMETERS_REQUIRED": "Cần phải có tham số hành động",
+      "ATLEAST_ONE_CONDITION_REQUIRED": "Cần phải có ít nhất một điều kiện",
+      "ATLEAST_ONE_ACTION_REQUIRED": "Cần phải có ít nhất một hành động"
     },
     "NONE_OPTION": "Không có",
-    "LAST_RESPONDING_AGENT": "Last Responding Agent",
+    "LAST_RESPONDING_AGENT": "Agent phản hồi cuối",
     "EVENTS": {
       "CONVERSATION_CREATED": "Cuộc trò chuyện đã được tạo",
       "CONVERSATION_UPDATED": "Cuộc trò chuyện đã được cập nhật",
-      "MESSAGE_CREATED": "Message Created",
-      "CONVERSATION_RESOLVED": "Conversation Resolved",
-      "CONVERSATION_OPENED": "Conversation Opened"
+      "MESSAGE_CREATED": "Tin nhắn được tạo",
+      "CONVERSATION_RESOLVED": "Hội thoại đã được giải quyết",
+      "CONVERSATION_OPENED": "Hội thoại đã được mở"
     },
     "ACTIONS": {
-      "ASSIGN_AGENT": "Assign to Agent",
-      "ASSIGN_TEAM": "Assign a Team",
-      "REMOVE_ASSIGNED_AGENT": "Remove Assigned Agent",
-      "REMOVE_ASSIGNED_TEAM": "Remove Assigned Team",
-      "ADD_LABEL": "Add a Label",
-      "REMOVE_LABEL": "Remove a Label",
-      "SEND_EMAIL_TO_TEAM": "Send an Email to Team",
-      "SEND_EMAIL_TRANSCRIPT": "Send an Email Transcript",
+      "ASSIGN_AGENT": "Gán cho agent",
+      "ASSIGN_TEAM": "Gán cho một nhóm",
+      "REMOVE_ASSIGNED_AGENT": "Gỡ agent đã gán",
+      "REMOVE_ASSIGNED_TEAM": "Gỡ nhóm đã gán",
+      "ADD_LABEL": "Thêm một nhãn",
+      "REMOVE_LABEL": "Gỡ một nhãn",
+      "SEND_EMAIL_TO_TEAM": "Gửi email cho nhóm",
+      "SEND_EMAIL_TRANSCRIPT": "Gửi bản ghi qua email",
       "MUTE_CONVERSATION": "Tắt tiếng cuộc trò chuyện",
       "SNOOZE_CONVERSATION": "Tạm dừng \bhội thoại",
       "RESOLVE_CONVERSATION": "Giải quyết cuộc trò chuyện",
-      "SEND_WEBHOOK_EVENT": "Send Webhook Event",
-      "SEND_ATTACHMENT": "Send Attachment",
-      "SEND_MESSAGE": "Send a Message",
-      "ADD_PRIVATE_NOTE": "Add a Private Note",
-      "CHANGE_PRIORITY": "Change Priority",
-      "ADD_SLA": "Add SLA",
+      "SEND_WEBHOOK_EVENT": "Gửi sự kiện webhook",
+      "SEND_ATTACHMENT": "Gửi tập tin đính kèm",
+      "SEND_MESSAGE": "Gửi tin nhắn",
+      "ADD_PRIVATE_NOTE": "Thêm ghi chú riêng",
+      "CHANGE_PRIORITY": "Thay đổi mức độ ưu tiên",
+      "ADD_SLA": "Thêm SLA",
       "OPEN_CONVERSATION": "Mở cuộc trò chuyện",
-      "PENDING_CONVERSATION": "Mark conversation as pending"
+      "PENDING_CONVERSATION": "Đánh dấu hội thoại đang chờ"
     },
     "MESSAGE_TYPES": {
-      "INCOMING": "Incoming Message",
-      "OUTGOING": "Outgoing Message"
+      "INCOMING": "Tin nhắn đến",
+      "OUTGOING": "Tin nhắn đi"
     },
     "PRIORITY_TYPES": {
       "NONE": "Không có",
@@ -171,20 +171,20 @@
       "URGENT": "Cấp bách"
     },
     "ATTRIBUTES": {
-      "MESSAGE_TYPE": "Message Type",
+      "MESSAGE_TYPE": "Loại tin nhắn",
       "PRIVATE_NOTE": "Lưu ý riêng",
-      "MESSAGE_CONTAINS": "Message Contains",
+      "MESSAGE_CONTAINS": "Tin nhắn chứa",
       "EMAIL": "Email",
       "INBOX": "Hộp thư đến",
-      "CONVERSATION_LANGUAGE": "Conversation Language",
+      "CONVERSATION_LANGUAGE": "Ngôn ngữ hội thoại",
       "PHONE_NUMBER": "Số điện thoại",
       "STATUS": "Trạng thái",
       "BROWSER_LANGUAGE": "Ngôn ngữ của Trình duyệt",
-      "MAIL_SUBJECT": "Email Subject",
+      "MAIL_SUBJECT": "Tiêu đề email",
       "COUNTRY_NAME": "Quốc gia",
       "COMPANY_NAME": "Công ty",
-      "REFERER_LINK": "Referrer Link",
-      "ASSIGNEE_NAME": "Assignee",
+      "REFERER_LINK": "Liên kết giới thiệu",
+      "ASSIGNEE_NAME": "Người được gán",
       "TEAM_NAME": "Nhóm",
       "PRIORITY": "Mức độ ưu tiên",
       "LABELS": "Nhãn"

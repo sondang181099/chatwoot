@@ -26,6 +26,7 @@ import {
   getWeek,
 } from 'date-fns';
 import { useAlert } from 'dashboard/composables';
+import { getIntlLocale } from 'shared/helpers/dateLocaleHelper';
 import DatePickerButton from './components/DatePickerButton.vue';
 import CalendarDateInput from './components/CalendarDateInput.vue';
 import CalendarDateRange from './components/CalendarDateRange.vue';
@@ -94,7 +95,7 @@ const canNavigateNext = computed(() => {
 const navigationLabel = computed(() => {
   const range = selectedRange.value;
   if (range === DATE_RANGE_TYPES.MONTH_TO_DATE) {
-    return new Intl.DateTimeFormat(navigator.language, {
+    return new Intl.DateTimeFormat(getIntlLocale(), {
       month: 'long',
     }).format(selectedStartDate.value);
   }

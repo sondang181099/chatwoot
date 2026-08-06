@@ -12,6 +12,7 @@ import { MESSAGE_STATUS, MESSAGE_TYPES } from './constants';
 const {
   isAFacebookInbox,
   isALineChannel,
+  isAZaloChannel,
   isAPIInbox,
   isASmsInbox,
   isATelegramChannel,
@@ -71,7 +72,7 @@ const isSent = computed(() => {
   if (isAPIInbox.value) return status.value === MESSAGE_STATUS.SENT;
 
   // All messages will be mark as sent for the Line channel, as there is no source ID.
-  if (isALineChannel.value) return true;
+  if (isALineChannel.value || isAZaloChannel.value) return true;
 
   return false;
 });
@@ -95,7 +96,7 @@ const isDelivered = computed(() => {
   if (isAWebWidgetInbox.value) {
     return status.value === MESSAGE_STATUS.SENT;
   }
-  if (isALineChannel.value) {
+  if (isALineChannel.value || isAZaloChannel.value) {
     return status.value === MESSAGE_STATUS.DELIVERED;
   }
 

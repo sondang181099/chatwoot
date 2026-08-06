@@ -7,6 +7,7 @@ import { useAccount } from 'dashboard/composables/useAccount';
 import { useUISettings } from 'dashboard/composables/useUISettings';
 
 import FormSelect from 'v3/components/Form/Select.vue';
+import { setDateFnsLocale } from 'shared/helpers/dateLocaleHelper';
 
 defineProps({
   label: { type: String, default: '' },
@@ -36,6 +37,7 @@ const updateLanguage = async languageCode => {
       // Clear preference to use account default
       await updateUISettings({ locale: null });
       locale.value = currentAccount.value.locale;
+      setDateFnsLocale(currentAccount.value.locale);
       useAlert(
         t('PROFILE_SETTINGS.FORM.INTERFACE_SECTION.LANGUAGE.UPDATE_SUCCESS')
       );
@@ -52,6 +54,7 @@ const updateLanguage = async languageCode => {
     await updateUISettings({ locale: languageCode });
     // Apply immediately if the user explicitly chose a preference
     locale.value = languageCode;
+    setDateFnsLocale(languageCode);
 
     useAlert(
       t('PROFILE_SETTINGS.FORM.INTERFACE_SECTION.LANGUAGE.UPDATE_SUCCESS')

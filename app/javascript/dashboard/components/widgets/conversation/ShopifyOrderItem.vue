@@ -2,6 +2,7 @@
 import { computed } from 'vue';
 import { format } from 'date-fns';
 import { useI18n } from 'vue-i18n';
+import { getDateFnsLocale } from 'shared/helpers/dateLocaleHelper';
 
 const props = defineProps({
   order: {
@@ -13,7 +14,9 @@ const props = defineProps({
 const { t } = useI18n();
 
 const formatDate = dateString => {
-  return format(new Date(dateString), 'MMM d, yyyy');
+  return format(new Date(dateString), 'MMM d, yyyy', {
+    locale: getDateFnsLocale(),
+  });
 };
 
 const formatCurrency = (amount, currency) => {

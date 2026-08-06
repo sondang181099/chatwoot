@@ -52,6 +52,11 @@ module Chatwoot
     enterprise_initializers = Rails.root.join('enterprise/config/initializers')
     Dir[enterprise_initializers.join('**/*.rb')].each { |f| require f } if enterprise_initializers.exist?
 
+    # Tidewave defaults to a file logger (log/tidewave.log) which breaks on some
+    # Docker bind mounts and can hang the app with an infinite log-device retry loop.
+    # Log to stdout when RAILS_LOG_TO_STDOUT is enabled, matching the Rails logger.
+    config.tidewave.logger = ActiveSupport::Logger.new($stdout) if ActiveModel::Type::Boolean.new.cast(ENV.fetch('RAILS_LOG_TO_STDOUT', false))
+
     # Settings in config/environments/* take precedence over those specified here.
     # Application configuration can go into files in config/initializers
     # -- all .rb files in that directory are automatically loaded after loading

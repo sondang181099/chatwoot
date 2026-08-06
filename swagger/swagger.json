@@ -12644,6 +12644,9 @@
                 "$ref": "#/components/schemas/inbox_create_line_channel_payload"
               },
               {
+                "$ref": "#/components/schemas/inbox_create_zalo_channel_payload"
+              },
+              {
                 "$ref": "#/components/schemas/inbox_create_telegram_channel_payload"
               },
               {
@@ -12660,6 +12663,7 @@
                 "api": "#/components/schemas/inbox_create_api_channel_payload",
                 "email": "#/components/schemas/inbox_create_email_channel_payload",
                 "line": "#/components/schemas/inbox_create_line_channel_payload",
+                "zalo": "#/components/schemas/inbox_create_zalo_channel_payload",
                 "telegram": "#/components/schemas/inbox_create_telegram_channel_payload",
                 "whatsapp": "#/components/schemas/inbox_create_whatsapp_channel_payload",
                 "sms": "#/components/schemas/inbox_create_sms_channel_payload"
@@ -12821,6 +12825,9 @@
               },
               {
                 "$ref": "#/components/schemas/inbox_update_line_channel_payload"
+              },
+              {
+                "$ref": "#/components/schemas/inbox_update_zalo_channel_payload"
               },
               {
                 "$ref": "#/components/schemas/inbox_update_telegram_channel_payload"
@@ -13133,6 +13140,33 @@
             "type": "string",
             "description": "LINE channel access token",
             "example": "line-channel-token"
+          }
+        }
+      },
+      "inbox_create_zalo_channel_payload": {
+        "type": "object",
+        "title": "Zalo channel",
+        "required": [
+          "type",
+          "oa_id"
+        ],
+        "properties": {
+          "type": {
+            "type": "string",
+            "enum": [
+              "zalo"
+            ],
+            "example": "zalo"
+          },
+          "oa_id": {
+            "type": "string",
+            "description": "Zalo Official Account ID",
+            "example": "1234567890"
+          },
+          "oa_name": {
+            "type": "string",
+            "description": "Zalo Official Account name",
+            "example": "My Zalo OA"
           }
         }
       },
@@ -13544,6 +13578,22 @@
             "type": "string",
             "description": "LINE channel access token",
             "example": "line-channel-token"
+          }
+        }
+      },
+      "inbox_update_zalo_channel_payload": {
+        "type": "object",
+        "title": "Zalo channel settings",
+        "properties": {
+          "oa_id": {
+            "type": "string",
+            "description": "Zalo Official Account ID",
+            "example": "1234567890"
+          },
+          "oa_name": {
+            "type": "string",
+            "description": "Zalo Official Account name",
+            "example": "My Zalo OA"
           }
         }
       },

@@ -13,6 +13,7 @@ import {
   getUnixTime,
   fromUnixTime,
 } from 'date-fns';
+import { getDateFnsLocale } from 'shared/helpers/dateLocaleHelper';
 import { DATE_RANGE_TYPES } from '../helpers/searchHelper';
 
 import Button from 'dashboard/components-next/button/Button.vue';
@@ -143,7 +144,10 @@ const clearCustomRange = () => {
   customTo.value = '';
 };
 
-const formatDate = timestamp => format(fromUnixTime(timestamp), 'MMM d, yyyy'); // (e.g., "Jan 15, 2024")
+const formatDate = timestamp =>
+  format(fromUnixTime(timestamp), 'MMM d, yyyy', {
+    locale: getDateFnsLocale(),
+  }); // (e.g., "Jan 15, 2024")
 
 const selectedLabel = computed(() => {
   const prefix = t('SEARCH.DATE_RANGE.TIME_RANGE');

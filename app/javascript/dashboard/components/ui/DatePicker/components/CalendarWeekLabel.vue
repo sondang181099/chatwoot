@@ -1,5 +1,8 @@
 <script setup>
-import { calendarWeeks } from '../helpers/DatePickerHelper';
+import { computed } from 'vue';
+import { getCalendarWeekLabels } from '../helpers/DatePickerHelper';
+
+const calendarWeeks = computed(() => getCalendarWeekLabels());
 </script>
 
 <template>

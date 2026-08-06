@@ -1,15 +1,15 @@
 {
   "INBOX_MGMT": {
     "HEADER": "Hộp thư đến",
-    "DESCRIPTION": "A channel is the mode of communication your customer chooses to interact with you. An inbox is where you manage interactions for a specific channel. It can include communications from various sources such as email, live chat, and social media.",
-    "LEARN_MORE": "Learn more about inboxes",
-    "COUNT": "{n} inbox | {n} inboxes",
-    "SEARCH_PLACEHOLDER": "Search inboxes...",
-    "NO_RESULTS": "No inboxes found matching your search",
-    "RECONNECTION_REQUIRED": "Your inbox is disconnected. You won't receive new messages until you reauthorize it.",
-    "CLICK_TO_RECONNECT": "Click here to reconnect.",
-    "WHATSAPP_REGISTRATION_INCOMPLETE": "Your WhatsApp Business registration isn’t complete. Please check your display name status in Meta Business Manager before reconnecting.",
-    "COMPLETE_REGISTRATION": "Complete Registration",
+    "DESCRIPTION": "Kênh là phương thức liên lạc mà khách hàng của bạn chọn để tương tác với bạn. Hộp thư đến là nơi bạn quản lý các tương tác cho một kênh cụ thể. Nó có thể bao gồm các liên lạc từ nhiều nguồn khác nhau như email, trò chuyện trực tiếp và mạng xã hội.",
+    "LEARN_MORE": "Tìm hiểu thêm về hộp thư đến",
+    "COUNT": "{n} hộp thư đến | {n} hộp thư đến",
+    "SEARCH_PLACEHOLDER": "Tìm kiếm hộp thư đến...",
+    "NO_RESULTS": "Không tìm thấy hộp thư đến nào khớp với tìm kiếm của bạn",
+    "RECONNECTION_REQUIRED": "Hộp thư đến của bạn đã bị ngắt kết nối. Bạn sẽ không nhận được tin nhắn mới cho đến khi cấp lại quyền.",
+    "CLICK_TO_RECONNECT": "Nhấp vào đây để kết nối lại.",
+    "WHATSAPP_REGISTRATION_INCOMPLETE": "Đăng ký WhatsApp Business của bạn chưa hoàn tất. Vui lòng kiểm tra trạng thái tên hiển thị trong Meta Business Manager trước khi kết nối lại.",
+    "COMPLETE_REGISTRATION": "Hoàn tất đăng ký",
     "LIST": {
       "404": "Không có hộp thư đến nào được đính kèm với tài khoản này."
     },
@@ -47,28 +47,28 @@
         "CHOOSE_PLACEHOLDER": "Chọn một trang từ danh sách",
         "INBOX_NAME": "Tên hộp thư đến",
         "ADD_NAME": "Thêm tên cho hộp thư đến của bạn",
-        "PICK_NAME": "Pick a Name for your Inbox",
+        "PICK_NAME": "Chọn tên cho hộp thư đến của bạn",
         "PICK_A_VALUE": "Chọn một giá trị",
         "CREATE_INBOX": "Tạo Hộp thư đến"
       },
       "INSTAGRAM": {
-        "CONTINUE_WITH_INSTAGRAM": "Continue with Instagram",
-        "CONNECT_YOUR_INSTAGRAM_PROFILE": "Connect your Instagram Profile",
-        "HELP": "To add your Instagram profile as a channel, you need to authenticate your Instagram Profile by clicking on 'Continue with Instagram' ",
-        "ERROR_MESSAGE": "There was an error connecting to Instagram, please try again",
-        "ERROR_AUTH": "There was an error connecting to Instagram, please try again",
-        "NEW_INBOX_SUGGESTION": "This Instagram account was previously linked to a different inbox and has now been migrated here. All new messages will appear here. The old inbox will no longer be able to send or receive messages for this account.",
-        "DUPLICATE_INBOX_BANNER": "This Instagram account was migrated to the new Instagram channel inbox. You won’t be able to send/receive Instagram messages from this inbox anymore.",
+        "CONTINUE_WITH_INSTAGRAM": "Tiếp tục với Instagram",
+        "CONNECT_YOUR_INSTAGRAM_PROFILE": "Kết nối Hồ sơ Instagram của bạn",
+        "HELP": "Để thêm hồ sơ Instagram của bạn làm kênh, bạn cần xác thực Hồ sơ Instagram của mình bằng cách nhấp vào 'Tiếp tục với Instagram' ",
+        "ERROR_MESSAGE": "Đã xảy ra lỗi khi kết nối với Instagram, vui lòng thử lại",
+        "ERROR_AUTH": "Đã xảy ra lỗi khi kết nối với Instagram, vui lòng thử lại",
+        "NEW_INBOX_SUGGESTION": "Tài khoản Instagram này trước đây được liên kết với một hộp thư đến khác và hiện đã được di chuyển đến đây. Tất cả tin nhắn mới sẽ xuất hiện ở đây. Hộp thư đến cũ sẽ không còn có thể gửi hoặc nhận tin nhắn cho tài khoản này.",
+        "DUPLICATE_INBOX_BANNER": "Tài khoản Instagram này đã được di chuyển sang hộp thư đến của kênh Instagram mới. Bạn sẽ không thể gửi/nhận tin nhắn Instagram từ hộp thư đến này nữa.",
         "SETTINGS_RESTRICTED_WARNING": "Instagram is currently restricted. Some messages or actions may be delayed or unavailable while we restore full support.",
         "STATUS_LINK": "View status update"
       },
       "TIKTOK": {
-        "CONTINUE_WITH_TIKTOK": "Continue with TikTok",
-        "CONNECT_YOUR_TIKTOK_PROFILE": "Connect your TikTok Profile",
-        "HELP": "To add your TikTok profile as a channel, you need to authenticate your TikTok Profile by clicking on 'Continue with TikTok' ",
-        "ERROR_MESSAGE": "There was an error connecting to TikTok, please try again",
-        "ERROR_AUTH": "There was an error connecting to TikTok, please try again",
-        "NORTH_AMERICA_WARNING": "TikTok connections for North American accounts are temporarily unavailable while we wait for an update from the TikTok team."
+        "CONTINUE_WITH_TIKTOK": "Tiếp tục với TikTok",
+        "CONNECT_YOUR_TIKTOK_PROFILE": "Kết nối Hồ sơ TikTok của bạn",
+        "HELP": "Để thêm hồ sơ TikTok của bạn làm kênh, bạn cần xác thực Hồ sơ TikTok của mình bằng cách nhấp vào 'Tiếp tục với TikTok' ",
+        "ERROR_MESSAGE": "Đã xảy ra lỗi khi kết nối với TikTok, vui lòng thử lại",
+        "ERROR_AUTH": "Đã xảy ra lỗi khi kết nối với TikTok, vui lòng thử lại",
+        "NORTH_AMERICA_WARNING": "Kết nối TikTok cho các tài khoản Bắc Mỹ tạm thời không khả dụng trong khi chúng tôi chờ cập nhật từ đội ngũ TikTok."
       },
       "TWITTER": {
         "HELP": "Để thêm hồ sơ Twitter của bạn làm kênh, bạn cần xác thực Hồ sơ Twitter của mình bằng cách nhấp vào 'Đăng nhập bằng Twitter",
@@ -86,16 +86,16 @@
         },
         "CHANNEL_WEBHOOK_URL": {
           "LABEL": "Webhook URL",
-          "PLACEHOLDER": "Please enter your Webhook URL",
+          "PLACEHOLDER": "Vui lòng nhập Webhook URL của bạn",
           "ERROR": "Vui lòng nhập một URL hợp lệ"
         },
         "CHANNEL_WEBHOOK_SECRET": {
-          "LABEL": "Webhook Secret",
-          "COPY": "Copy secret to clipboard",
-          "COPY_SUCCESS": "Secret copied to clipboard",
-          "TOGGLE": "Toggle secret visibility",
-          "RESET_SUCCESS": "Webhook secret regenerated successfully",
-          "RESET_ERROR": "Unable to regenerate webhook secret. Please try again"
+          "LABEL": "Mã bí mật Webhook",
+          "COPY": "Sao chép mã bí mật vào bộ nhớ tạm",
+          "COPY_SUCCESS": "Đã sao chép mã bí mật vào bộ nhớ tạm",
+          "TOGGLE": "Chuyển đổi hiển thị mã bí mật",
+          "RESET_SUCCESS": "Đã tạo lại mã bí mật Webhook thành công",
+          "RESET_ERROR": "Không thể tạo lại mã bí mật webhook. Vui lòng thử lại"
         },
         "CHANNEL_DOMAIN": {
           "LABEL": "Domain trang web",
@@ -144,14 +144,14 @@
           "ERROR": "Trường này là bắt buộc"
         },
         "API_KEY": {
-          "USE_API_KEY": "Use API Key Authentication",
+          "USE_API_KEY": "Sử dụng xác thực bằng API Key",
           "LABEL": "API Key SID",
-          "PLACEHOLDER": "Please enter your API Key SID",
+          "PLACEHOLDER": "Vui lòng nhập API Key SID của bạn",
           "ERROR": "Trường này là bắt buộc"
         },
         "API_KEY_SECRET": {
-          "LABEL": "API Key Secret",
-          "PLACEHOLDER": "Please enter your API Key Secret",
+          "LABEL": "Mã bí mật API Key",
+          "PLACEHOLDER": "Vui lòng nhập mã bí mật API Key của bạn",
           "ERROR": "Trường này là bắt buộc"
         },
         "MESSAGING_SERVICE_SID": {
@@ -207,12 +207,12 @@
           },
           "API_KEY": {
             "LABEL": "Khoá API",
-            "PLACEHOLDER": "Please enter your Bandwidth API Key",
+            "PLACEHOLDER": "Vui lòng nhập API Key Bandwidth của bạn",
             "ERROR": "Trường này là bắt buộc"
           },
           "API_SECRET": {
             "LABEL": "Bí mật API",
-            "PLACEHOLDER": "Please enter your Bandwidth API Secret",
+            "PLACEHOLDER": "Vui lòng nhập mã bí mật API Bandwidth của bạn",
             "ERROR": "Trường này là bắt buộc"
           },
           "APPLICATION_ID": {
@@ -248,13 +248,13 @@
           "WHATSAPP_EMBEDDED": "WhatsApp Business",
           "TWILIO": "Twilio",
           "WHATSAPP_CLOUD": "Đám mây WhatsApp",
-          "WHATSAPP_CLOUD_DESC": "Quick setup through Meta",
-          "TWILIO_DESC": "Connect via Twilio credentials",
+          "WHATSAPP_CLOUD_DESC": "Thiết lập nhanh qua Meta",
+          "TWILIO_DESC": "Kết nối qua thông tin đăng nhập Twilio",
           "360_DIALOG": "360Dialog"
         },
         "SELECT_PROVIDER": {
-          "TITLE": "Select your API provider",
-          "DESCRIPTION": "Choose your WhatsApp provider. You can connect directly through Meta which requires no setup, or connect through Twilio using your account credentials."
+          "TITLE": "Chọn nhà cung cấp API của bạn",
+          "DESCRIPTION": "Chọn nhà cung cấp WhatsApp của bạn. Bạn có thể kết nối trực tiếp qua Meta mà không cần thiết lập, hoặc kết nối qua Twilio bằng thông tin đăng nhập tài khoản của bạn."
         },
         "INBOX_NAME": {
           "LABEL": "Tên hộp thư đến",
@@ -278,7 +278,7 @@
         },
         "WEBHOOK_VERIFY_TOKEN": {
           "LABEL": "Token xác thực Webhook",
-          "PLACEHOLDER": "Enter a verify token which you want to configure for Facebook webhooks.",
+          "PLACEHOLDER": "Nhập mã xác minh mà bạn muốn cấu hình cho webhook Facebook.",
           "ERROR": "Vui lòng điền giá trị hợp lệ."
         },
         "API_KEY": {
@@ -295,78 +295,78 @@
         },
         "SUBMIT_BUTTON": "Tạo kênh WhatsApp",
         "EMBEDDED_SIGNUP": {
-          "TITLE": "Quick setup with Meta",
-          "DESC": "Use the WhatsApp Embedded Signup flow to quickly connect new numbers. You will be redirected to Meta to log into your WhatsApp Business account. Having admin access will help make the setup smooth and easy.",
+          "TITLE": "Thiết lập nhanh với Meta",
+          "DESC": "Sử dụng luồng Đăng ký nhúng (Embedded Signup) của WhatsApp để kết nối nhanh các số mới. Bạn sẽ được chuyển hướng đến Meta để đăng nhập vào tài khoản WhatsApp Business của mình. Có quyền quản trị viên sẽ giúp quá trình thiết lập diễn ra suôn sẻ và dễ dàng.",
           "BENEFITS": {
-            "TITLE": "Benefits of Embedded Signup:",
-            "EASY_SETUP": "No manual configuration required",
-            "SECURE_AUTH": "Secure OAuth based authentication",
-            "AUTO_CONFIG": "Automatic webhook and phone number configuration"
+            "TITLE": "Lợi ích của Đăng ký nhúng (Embedded Signup):",
+            "EASY_SETUP": "Không cần cấu hình thủ công",
+            "SECURE_AUTH": "Xác thực dựa trên OAuth an toàn",
+            "AUTO_CONFIG": "Tự động cấu hình webhook và số điện thoại"
           },
           "LEARN_MORE": {
-            "TEXT": "To learn more about integrated signup, pricing, and limitations, visit {link}.",
-            "LINK_TEXT": "this link"
+            "TEXT": "Để tìm hiểu thêm về đăng ký tích hợp, giá cả và các giới hạn, hãy truy cập {link}.",
+            "LINK_TEXT": "liên kết này"
           },
-          "SUBMIT_BUTTON": "Connect with WhatsApp Business",
-          "AUTH_PROCESSING": "Authenticating with Meta",
-          "WAITING_FOR_BUSINESS_INFO": "Please complete business setup in the Meta window...",
-          "PROCESSING": "Setting up your WhatsApp Business Account",
-          "ENABLING_CALLING": "Enabling WhatsApp Calling on your number…",
-          "LOADING_SDK": "Loading Facebook SDK...",
-          "CANCELLED": "WhatsApp Signup was cancelled",
-          "SUCCESS_TITLE": "WhatsApp Business Account Connected!",
-          "WAITING_FOR_AUTH": "Waiting for authentication...",
-          "INVALID_BUSINESS_DATA": "Invalid business data received from Facebook. Please try again.",
-          "SIGNUP_ERROR": "Signup error occurred",
-          "AUTH_NOT_COMPLETED": "Authentication not completed. Please restart the process.",
-          "SUCCESS_FALLBACK": "WhatsApp Business Account has been successfully configured",
-          "MANUAL_FALLBACK": "If your number is already connected to the WhatsApp Business Platform (API), or if you’re a tech provider onboarding your own number, please use the {link} flow",
-          "MANUAL_LINK_TEXT": "manual setup flow",
-          "CALLING_ENABLE_FAILED": "Your WhatsApp inbox is ready, but voice calling couldn't be turned on — this number isn't enrolled in the WhatsApp Business Calling API yet. Reach out to Meta or your WhatsApp Business Solution Provider to onboard it, then turn calling on from the inbox's Calls settings."
+          "SUBMIT_BUTTON": "Kết nối với WhatsApp Business",
+          "AUTH_PROCESSING": "Đang xác thực với Meta",
+          "WAITING_FOR_BUSINESS_INFO": "Vui lòng hoàn tất thiết lập doanh nghiệp trong cửa sổ Meta...",
+          "PROCESSING": "Đang thiết lập Tài khoản WhatsApp Business của bạn",
+          "ENABLING_CALLING": "Đang bật tính năng Gọi WhatsApp trên số của bạn…",
+          "LOADING_SDK": "Đang tải Facebook SDK...",
+          "CANCELLED": "Đăng ký WhatsApp đã bị hủy",
+          "SUCCESS_TITLE": "Đã kết nối Tài khoản WhatsApp Business!",
+          "WAITING_FOR_AUTH": "Đang chờ xác thực...",
+          "INVALID_BUSINESS_DATA": "Dữ liệu doanh nghiệp không hợp lệ nhận được từ Facebook. Vui lòng thử lại.",
+          "SIGNUP_ERROR": "Đã xảy ra lỗi đăng ký",
+          "AUTH_NOT_COMPLETED": "Xác thực chưa hoàn tất. Vui lòng khởi động lại quy trình.",
+          "SUCCESS_FALLBACK": "Tài khoản WhatsApp Business đã được cấu hình thành công",
+          "MANUAL_FALLBACK": "Nếu số của bạn đã được kết nối với Nền tảng WhatsApp Business (API), hoặc nếu bạn là nhà cung cấp kỹ thuật đang đưa số của chính mình vào hệ thống, vui lòng sử dụng luồng {link}",
+          "MANUAL_LINK_TEXT": "thiết lập thủ công",
+          "CALLING_ENABLE_FAILED": "Hộp thư đến WhatsApp của bạn đã sẵn sàng, nhưng không thể bật gọi thoại — số này chưa được đăng ký trong API Gọi WhatsApp Business. Hãy liên hệ với Meta hoặc Nhà cung cấp giải pháp WhatsApp Business của bạn để đưa số vào hệ thống, sau đó bật gọi từ cài đặt Cuộc gọi của hộp thư đến."
         },
         "API": {
           "ERROR_MESSAGE": "Chúng tôi không thể lưu kênh WhatsApp"
         }
       },
       "VOICE": {
-        "TITLE": "Voice Channel",
-        "DESC": "Integrate Twilio Voice and start supporting your customers via phone calls.",
+        "TITLE": "Kênh thoại",
+        "DESC": "Tích hợp Twilio Voice và bắt đầu hỗ trợ khách hàng của bạn qua các cuộc gọi điện thoại.",
         "PHONE_NUMBER": {
           "LABEL": "Số điện thoại",
-          "PLACEHOLDER": "Enter your phone number (e.g. +1234567890)",
-          "ERROR": "Please provide a valid phone number in E.164 format (e.g. +1234567890)"
+          "PLACEHOLDER": "Nhập số điện thoại của bạn (ví dụ: +1234567890)",
+          "ERROR": "Vui lòng cung cấp số điện thoại hợp lệ theo định dạng E.164 (ví dụ: +1234567890)"
         },
         "TWILIO": {
           "ACCOUNT_SID": {
             "LABEL": "Tài khoản SID",
-            "PLACEHOLDER": "Enter your Twilio Account SID",
-            "REQUIRED": "Account SID is required"
+            "PLACEHOLDER": "Nhập Account SID Twilio của bạn",
+            "REQUIRED": "Account SID là bắt buộc"
           },
           "AUTH_TOKEN": {
             "LABEL": "Token xác thực",
-            "PLACEHOLDER": "Enter your Twilio Auth Token",
-            "REQUIRED": "Auth Token is required"
+            "PLACEHOLDER": "Nhập Auth Token Twilio của bạn",
+            "REQUIRED": "Auth Token là bắt buộc"
           },
           "API_KEY_SID": {
             "LABEL": "API Key SID",
-            "PLACEHOLDER": "Enter your Twilio API Key SID",
-            "REQUIRED": "API Key SID is required"
+            "PLACEHOLDER": "Nhập API Key SID Twilio của bạn",
+            "REQUIRED": "API Key SID là bắt buộc"
           },
           "API_KEY_SECRET": {
-            "LABEL": "API Key Secret",
-            "PLACEHOLDER": "Enter your Twilio API Key Secret",
-            "REQUIRED": "API Key Secret is required"
+            "LABEL": "Mã bí mật API Key",
+            "PLACEHOLDER": "Nhập mã bí mật API Key Twilio của bạn",
+            "REQUIRED": "Mã bí mật API Key là bắt buộc"
           }
         },
         "CONFIGURATION": {
           "TWILIO_VOICE_URL_TITLE": "Twilio Voice URL",
-          "TWILIO_VOICE_URL_SUBTITLE": "Configure this URL as the Voice URL on your Twilio phone number and TwiML App.",
+          "TWILIO_VOICE_URL_SUBTITLE": "Cấu hình URL này làm Voice URL trên số điện thoại Twilio và Ứng dụng TwiML của bạn.",
           "TWILIO_STATUS_URL_TITLE": "Twilio Status Callback URL",
-          "TWILIO_STATUS_URL_SUBTITLE": "Configure this URL as the Status Callback URL on your Twilio phone number."
+          "TWILIO_STATUS_URL_SUBTITLE": "Cấu hình URL này làm Status Callback URL trên số điện thoại Twilio của bạn."
         },
-        "SUBMIT_BUTTON": "Create Voice Channel",
+        "SUBMIT_BUTTON": "Tạo kênh thoại",
         "API": {
-          "ERROR_MESSAGE": "We were not able to create the voice channel"
+          "ERROR_MESSAGE": "Chúng tôi không thể tạo kênh thoại"
         }
       },
       "API_CHANNEL": {
@@ -379,7 +379,7 @@
         },
         "WEBHOOK_URL": {
           "LABEL": "Webhook URL",
-          "SUBTITLE": "Configure the URL where you want to receive callbacks on events.",
+          "SUBTITLE": "Cấu hình URL nơi bạn muốn nhận lệnh gọi lại (callback) về các sự kiện.",
           "PLACEHOLDER": "Webhook URL"
         },
         "SUBMIT_BUTTON": "Tạo kênh API",
@@ -389,7 +389,7 @@
       },
       "EMAIL_CHANNEL": {
         "TITLE": "Kênh Email",
-        "DESC": "Integrate your email inbox.",
+        "DESC": "Tích hợp hộp thư email của bạn.",
         "CHANNEL_NAME": {
           "LABEL": "Tên kênh",
           "PLACEHOLDER": "Vui lòng nhập tên kênh",
@@ -397,7 +397,7 @@
         },
         "EMAIL": {
           "LABEL": "Email",
-          "SUBTITLE": "Provide the email address where your customers send support requests.",
+          "SUBTITLE": "Cung cấp địa chỉ email nơi khách hàng của bạn gửi yêu cầu hỗ trợ.",
           "PLACEHOLDER": "Email"
         },
         "SUBMIT_BUTTON": "Tạo kênh Email",
@@ -405,10 +405,10 @@
           "ERROR_MESSAGE": "Chúng tôi không thể lưu kênh email"
         },
         "FINISH_MESSAGE": "Bắt đầu chuyển tiếp email của bạn tới địa chỉ email sau.",
-        "FINISH_MESSAGE_NO_FORWARDING": "Your email inbox has been created successfully! You need to configure SMTP and IMAP credentials to send and receive emails. Without these settings, no emails will be processed.",
-        "FORWARDING_ADDRESS_LABEL": "Forward emails to this address:",
+        "FINISH_MESSAGE_NO_FORWARDING": "Hộp thư email của bạn đã được tạo thành công! Bạn cần cấu hình thông tin đăng nhập SMTP và IMAP để gửi và nhận email. Nếu không có các cài đặt này, không email nào sẽ được xử lý.",
+        "FORWARDING_ADDRESS_LABEL": "Chuyển tiếp email đến địa chỉ này:",
         "CONFIGURE_SMTP_IMAP_LINK": "Click vào đây",
-        "CONFIGURE_SMTP_IMAP_TEXT": " to configure IMAP and SMTP settings"
+        "CONFIGURE_SMTP_IMAP_TEXT": " để cấu hình cài đặt IMAP và SMTP"
       },
       "LINE_CHANNEL": {
         "TITLE": "Kênh LINE",
@@ -455,63 +455,63 @@
       "AUTH": {
         "TITLE": "Chọn kênh",
         "DESC": "Chatwoot hỗ trợ các tiện ích trò chuyện trực tiếp, Facebook Messenger, hồ sơ Twitter, WhatsApp, Email, v. v., dưới dạng các kênh. Nếu bạn muốn xây dựng một kênh tùy chỉnh, bạn có thể tạo kênh này bằng cách sử dụng kênh API. Để bắt đầu, hãy chọn một trong các kênh bên dưới.",
-        "TITLE_NEXT": "Complete the setup",
+        "TITLE_NEXT": "Hoàn tất thiết lập",
         "TITLE_FINISH": "Voilà!",
         "CHANNEL": {
           "WEBSITE": {
-            "TITLE": "Website",
-            "DESCRIPTION": "Create a live-chat widget"
+            "TITLE": "Trang web",
+            "DESCRIPTION": "Tạo tiện ích trò chuyện trực tiếp"
           },
           "FACEBOOK": {
             "TITLE": "Facebook",
-            "DESCRIPTION": "Connect your Facebook page"
+            "DESCRIPTION": "Kết nối trang Facebook của bạn"
           },
           "WHATSAPP": {
             "TITLE": "WhatsApp",
-            "DESCRIPTION": "Support your customers on WhatsApp"
+            "DESCRIPTION": "Hỗ trợ khách hàng của bạn trên WhatsApp"
           },
           "WHATSAPP_CALL": {
-            "TITLE": "WhatsApp Call",
-            "DESCRIPTION": "Take voice calls on your WhatsApp number"
+            "TITLE": "Cuộc gọi WhatsApp",
+            "DESCRIPTION": "Nhận cuộc gọi thoại trên số WhatsApp của bạn"
           },
           "EMAIL": {
             "TITLE": "Email",
-            "DESCRIPTION": "Connect with Gmail, Outlook, or other providers"
+            "DESCRIPTION": "Kết nối với Gmail, Outlook hoặc các nhà cung cấp khác"
           },
           "SMS": {
             "TITLE": "SMS",
-            "DESCRIPTION": "Integrate SMS channel with Twilio or bandwidth"
+            "DESCRIPTION": "Tích hợp kênh SMS với Twilio hoặc Bandwidth"
           },
           "API": {
             "TITLE": "API",
-            "DESCRIPTION": "Make a custom channel using our API"
+            "DESCRIPTION": "Tạo kênh tùy chỉnh bằng API của chúng tôi"
           },
           "TELEGRAM": {
             "TITLE": "Telegram",
-            "DESCRIPTION": "Configure Telegram channel using Bot token"
+            "DESCRIPTION": "Cấu hình kênh Telegram bằng token Bot"
           },
           "LINE": {
             "TITLE": "Line",
-            "DESCRIPTION": "Integrate your Line channel"
+            "DESCRIPTION": "Tích hợp kênh Line của bạn"
           },
           "INSTAGRAM": {
             "TITLE": "Instagram",
-            "DESCRIPTION": "Connect your instagram account"
+            "DESCRIPTION": "Kết nối tài khoản Instagram của bạn"
           },
           "TIKTOK": {
             "TITLE": "TikTok",
-            "DESCRIPTION": "Connect your TikTok account"
+            "DESCRIPTION": "Kết nối tài khoản TikTok của bạn"
           },
           "VOICE": {
-            "TITLE": "Voice",
-            "DESCRIPTION": "Integrate with Twilio Voice"
+            "TITLE": "Thoại",
+            "DESCRIPTION": "Tích hợp với Twilio Voice"
           }
         }
       },
       "AGENTS": {
         "TITLE": "Nhà Cung Cấp",
         "DESC": "Tại đây bạn có thể thêm các tác nhân để quản lý hộp thư đến mới tạo của mình. Chỉ những đại lý được chọn này mới có quyền truy cập vào hộp thư đến của bạn. Các nhân viên không thuộc hộp thư đến này sẽ không thể xem hoặc trả lời thư trong hộp thư đến này khi họ đăng nhập. <br> <b>PS:</b> Với tư cách là quản trị viên, nếu bạn cần quyền truy cập vào tất cả các hộp thư đến, bạn nên thêm mình làm đại lý cho tất cả các hộp thư đến mà bạn tạo.",
-        "VALIDATION_ERROR": "Add at least one agent to your new Inbox",
+        "VALIDATION_ERROR": "Thêm ít nhất một agent vào hộp thư đến mới của bạn",
         "PICK_AGENTS": "Chọn đại lý cho hộp thư đến"
       },
       "DETAILS": {
@@ -523,30 +523,30 @@
         "DESC": "Bạn đã tích hợp thành công Trang Facebook của mình với Chatwoot. Lần tới khi khách hàng nhắn tin cho Trang của bạn, cuộc trò chuyện sẽ tự động xuất hiện trong hộp thư đến của bạn.<br>Chúng tôi cũng đang cung cấp cho bạn tập lệnh widget mà bạn có thể dễ dàng thêm vào trang web của mình. Khi điều này xuất hiện trên trang web của bạn, khách hàng có thể nhắn tin cho bạn ngay từ trang web của bạn mà không cần sự trợ giúp của bất kỳ công cụ bên ngoài nào và cuộc trò chuyện sẽ xuất hiện ngay tại đây, trên Chatwoot.<br>Cool, huh? Well :)"
       },
       "EMAIL_PROVIDER": {
-        "TITLE": "Select your email provider",
-        "DESCRIPTION": "Select an email provider from the list below. If you don't see your email provider in the list, you can select the other provider option and provide the IMAP and SMTP Credentials."
+        "TITLE": "Chọn nhà cung cấp email của bạn",
+        "DESCRIPTION": "Chọn một nhà cung cấp email từ danh sách bên dưới. Nếu bạn không thấy nhà cung cấp email của mình trong danh sách, bạn có thể chọn tùy chọn nhà cung cấp khác và cung cấp thông tin đăng nhập IMAP và SMTP."
       },
       "MICROSOFT": {
-        "TITLE": "Microsoft Email",
-        "DESCRIPTION": "Click on the Sign in with Microsoft button to get started. You will redirected to the email sign in page. Once you accept the requested permissions, you would be redirected back to the inbox creation step.",
-        "EMAIL_PLACEHOLDER": "Enter email address",
-        "SIGN_IN": "Sign in with Microsoft",
-        "ERROR_MESSAGE": "There was an error connecting to Microsoft, please try again"
+        "TITLE": "Email Microsoft",
+        "DESCRIPTION": "Nhấp vào nút Đăng nhập bằng Microsoft để bắt đầu. Bạn sẽ được chuyển đến trang đăng nhập email. Sau khi chấp nhận các quyền được yêu cầu, bạn sẽ được chuyển trở lại bước tạo hộp thư đến.",
+        "EMAIL_PLACEHOLDER": "Nhập địa chỉ email",
+        "SIGN_IN": "Đăng nhập bằng Microsoft",
+        "ERROR_MESSAGE": "Đã xảy ra lỗi khi kết nối với Microsoft, vui lòng thử lại"
       },
       "GOOGLE": {
-        "TITLE": "Google Email",
-        "DESCRIPTION": "Click on the Sign in with Google button to get started. You will redirected to the email sign in page. Once you accept the requested permissions, you would be redirected back to the inbox creation step.",
-        "SIGN_IN": "Sign in with Google",
-        "EMAIL_PLACEHOLDER": "Enter email address",
-        "ERROR_MESSAGE": "There was an error connecting to Google, please try again"
+        "TITLE": "Email Google",
+        "DESCRIPTION": "Nhấp vào nút Đăng nhập bằng Google để bắt đầu. Bạn sẽ được chuyển đến trang đăng nhập email. Sau khi chấp nhận các quyền được yêu cầu, bạn sẽ được chuyển trở lại bước tạo hộp thư đến.",
+        "SIGN_IN": "Đăng nhập bằng Google",
+        "EMAIL_PLACEHOLDER": "Nhập địa chỉ email",
+        "ERROR_MESSAGE": "Đã xảy ra lỗi khi kết nối với Google, vui lòng thử lại"
       }
     },
     "DETAILS": {
       "LOADING_FB": "Xác thực bạn bằng Facebook...",
-      "ERROR_FB_LOADING": "Error loading Facebook SDK. Please disable any ad-blockers and try again from a different browser.",
+      "ERROR_FB_LOADING": "Lỗi khi tải Facebook SDK. Vui lòng tắt các tiện ích chặn quảng cáo và thử lại bằng trình duyệt khác.",
       "ERROR_FB_AUTH": "Đã xảy ra sự cố, Vui lòng làm mới trang...",
-      "ERROR_FB_UNAUTHORIZED": "You're not authorized to perform this action. ",
-      "ERROR_FB_UNAUTHORIZED_HELP": "Please ensure you have access to the Facebook page with full control. You can read more about Facebook roles <a href=\" https://www.facebook.com/help/187316341316631\">here</a>.",
+      "ERROR_FB_UNAUTHORIZED": "Bạn không được phép thực hiện hành động này. ",
+      "ERROR_FB_UNAUTHORIZED_HELP": "Vui lòng đảm bảo bạn có quyền truy cập vào trang Facebook với toàn quyền kiểm soát. Bạn có thể đọc thêm về vai trò Facebook <a href=\" https://www.facebook.com/help/187316341316631\">tại đây</a>.",
       "CREATING_CHANNEL": "Tạo Hộp thư đến của bạn...",
       "TITLE": "Cấu hình chi tiết hộp thư đến",
       "DESC": ""
@@ -561,9 +561,9 @@
       "BUTTON_TEXT": "Đưa cho tôi",
       "MORE_SETTINGS": "Nhiều tuỳ chọn hơn",
       "WEBSITE_SUCCESS": "Bạn đã hoàn thành việc tạo kênh trang web thành công. Sao chép mã được hiển thị bên dưới và dán vào trang web của bạn. Lần tới khi khách hàng sử dụng cuộc trò chuyện trực tiếp, cuộc trò chuyện sẽ tự động xuất hiện trong hộp thư đến của bạn.",
-      "WHATSAPP_QR_INSTRUCTION": "Scan the QR code above to quickly test your WhatsApp inbox",
-      "MESSENGER_QR_INSTRUCTION": "Scan the QR code above to quickly test your Facebook Messenger inbox",
-      "TELEGRAM_QR_INSTRUCTION": "Scan the QR code above to quickly test your Telegram inbox"
+      "WHATSAPP_QR_INSTRUCTION": "Quét mã QR ở trên để kiểm tra nhanh hộp thư đến WhatsApp của bạn",
+      "MESSENGER_QR_INSTRUCTION": "Quét mã QR ở trên để kiểm tra nhanh hộp thư đến Facebook Messenger của bạn",
+      "TELEGRAM_QR_INSTRUCTION": "Quét mã QR ở trên để kiểm tra nhanh hộp thư đến Telegram của bạn"
     },
     "REAUTH": "Ủy quyền lại",
     "VIEW": "Xem",
@@ -582,22 +582,22 @@
         "DISABLED": "Không bật"
       },
       "SENDER_NAME_SECTION": {
-        "TITLE": "Sender name",
-        "SUB_TEXT": "Select the name shown to your customer when they receive emails from your agents.",
-        "FOR_EG": "For eg:",
+        "TITLE": "Tên người gửi",
+        "SUB_TEXT": "Chọn tên hiển thị cho khách hàng của bạn khi họ nhận email từ các agent của bạn.",
+        "FOR_EG": "Ví dụ:",
         "FRIENDLY": {
-          "TITLE": "Friendly",
+          "TITLE": "Thân thiện",
           "FROM": "từ",
-          "SUBTITLE": "Add the name of the agent who sent the reply in the sender name to make it friendly."
+          "SUBTITLE": "Thêm tên của agent đã gửi câu trả lời vào tên người gửi để làm cho nó thân thiện hơn."
         },
         "PROFESSIONAL": {
-          "TITLE": "Professional",
-          "SUBTITLE": "Use only the configured business name as the sender name in the email header."
+          "TITLE": "Chuyên nghiệp",
+          "SUBTITLE": "Chỉ sử dụng tên doanh nghiệp đã cấu hình làm tên người gửi trong tiêu đề email."
         },
         "BUSINESS_NAME": {
-          "BUTTON_TEXT": "Configure your business name",
-          "PLACEHOLDER": "Enter your business name",
-          "SAVE_BUTTON_TEXT": "Save"
+          "BUTTON_TEXT": "Cấu hình tên doanh nghiệp của bạn",
+          "PLACEHOLDER": "Nhập tên doanh nghiệp của bạn",
+          "SAVE_BUTTON_TEXT": "Lưu"
         }
       },
       "ALLOW_MESSAGES_AFTER_RESOLVED": {
@@ -609,10 +609,10 @@
         "DISABLED": "Không bật"
       },
       "LOCK_TO_SINGLE_CONVERSATION": {
-        "ENABLED": "Reopen same conversation",
-        "DISABLED": "Create new conversations",
-        "ENABLED_DESCRIPTION": "When a contact messages again, the previous conversation will be reopened.",
-        "DISABLED_DESCRIPTION": "A new conversation will be created each time after the previous one is resolved."
+        "ENABLED": "Mở lại cùng một hội thoại",
+        "DISABLED": "Tạo hội thoại mới",
+        "ENABLED_DESCRIPTION": "Khi một khách hàng nhắn tin lại, hội thoại trước đó sẽ được mở lại.",
+        "DISABLED_DESCRIPTION": "Một hội thoại mới sẽ được tạo mỗi lần sau khi hội thoại trước đó được giải quyết."
       },
       "ENABLE_HMAC": {
         "LABEL": "Bật"
@@ -644,94 +644,162 @@
       "BUSINESS_HOURS": "Giờ làm việc",
       "WIDGET_BUILDER": "Trình tạo widget",
       "BOT_CONFIGURATION": "Cấu hình Bot",
-      "ACCOUNT_HEALTH": "Account Health",
+      "ACCOUNT_HEALTH": "Sức khỏe tài khoản",
       "CSAT": "CSAT",
-      "VOICE": "Voice",
-      "CALLS": "Calls"
+      "VOICE": "Thoại",
+      "CALLS": "Cuộc gọi"
     },
     "VOICE_CONFIGURATION": {
       "ENABLE_VOICE": {
-        "LABEL": "Enable Voice Calling",
-        "DESCRIPTION": "Enable voice calling on this inbox. Agents will be able to make and receive phone calls."
+        "LABEL": "Bật Gọi thoại",
+        "DESCRIPTION": "Bật gọi thoại trên hộp thư đến này. Các agent sẽ có thể thực hiện và nhận cuộc gọi điện thoại."
       },
       "CREDENTIALS": {
-        "DESCRIPTION": "Voice calling requires Twilio API Key credentials. These are used to generate tokens for agent voice connections."
+        "DESCRIPTION": "Gọi thoại yêu cầu thông tin đăng nhập API Key của Twilio. Chúng được dùng để tạo token cho các kết nối thoại của agent."
       },
       "INBOUND": {
-        "LABEL": "Allow incoming calls",
-        "DESCRIPTION": "Let customers call this number. When turned off, incoming calls are declined automatically — agents aren't notified and no conversation is created. Agents can still place outgoing calls."
+        "LABEL": "Cho phép cuộc gọi đến",
+        "DESCRIPTION": "Cho phép khách hàng gọi đến số này. Khi tắt, các cuộc gọi đến sẽ tự động bị từ chối — agent không được thông báo và không có hội thoại nào được tạo. Các agent vẫn có thể thực hiện cuộc gọi đi."
       }
     },
     "WHATSAPP_CALLING": {
       "ENABLE": {
-        "LABEL": "Enable WhatsApp Calling",
-        "DESCRIPTION": "Allow agents to receive and place WhatsApp Cloud calls on this inbox. Customers can call this business number directly from WhatsApp."
+        "LABEL": "Bật Gọi WhatsApp",
+        "DESCRIPTION": "Cho phép agent nhận và thực hiện cuộc gọi WhatsApp Cloud trên hộp thư đến này. Khách hàng có thể gọi trực tiếp đến số doanh nghiệp này từ WhatsApp."
       },
-      "ENABLE_FAILED": "Voice calling couldn't be turned on for this number — it isn't enrolled in the WhatsApp Business Calling API yet. Reach out to Meta or your WhatsApp Business Solution Provider to onboard it, then try again.",
+      "ENABLE_FAILED": "Không thể bật gọi thoại cho số này — số này chưa được đăng ký trong API Gọi WhatsApp Business. Hãy liên hệ với Meta hoặc Nhà cung cấp giải pháp WhatsApp Business của bạn để đưa số vào hệ thống, sau đó thử lại.",
       "PHONE_NUMBER": {
-        "LABEL": "Business phone number",
-        "HELP_TEXT": "WhatsApp number that customers will call."
+        "LABEL": "Số điện thoại doanh nghiệp",
+        "HELP_TEXT": "Số WhatsApp mà khách hàng sẽ gọi."
       },
       "HOW_IT_WORKS": {
-        "LABEL": "How it works",
-        "DESCRIPTION": "Calls are placed peer-to-peer between the agent's browser and Meta — no extra credentials are required. Make sure the agent's browser has microphone permission for this site."
+        "LABEL": "Cách hoạt động",
+        "DESCRIPTION": "Các cuộc gọi được thực hiện ngang hàng (peer-to-peer) giữa trình duyệt của agent và Meta — không cần thêm thông tin đăng nhập nào. Hãy đảm bảo trình duyệt của agent có quyền truy cập micrô cho trang web này."
       },
       "PERMISSION_REQUEST_BODY": {
-        "LABEL": "Call permission request message",
-        "HELP_TEXT": "Shown to the contact when they haven't yet consented to receive calls. Leave blank to use the default.",
-        "PLACEHOLDER": "We would like to call you regarding your conversation."
+        "LABEL": "Tin nhắn yêu cầu quyền gọi",
+        "HELP_TEXT": "Hiển thị cho khách hàng khi họ chưa đồng ý nhận cuộc gọi. Để trống để sử dụng mặc định.",
+        "PLACEHOLDER": "Chúng tôi muốn gọi cho bạn về hội thoại của bạn."
       }
     },
-    "CHANNEL_PREFERENCES": "Channel Preferences",
-    "WIDGET_FEATURES": "Widget features",
+    "CHANNEL_PREFERENCES": "Tùy chọn kênh",
+    "WIDGET_FEATURES": "Tính năng widget",
     "ACCOUNT_HEALTH": {
-      "TITLE": "Manage your WhatsApp account",
+      "TITLE": "Quản lý tài khoản WhatsApp của bạn",
       "DESCRIPTION": "Review your WhatsApp account status, messaging limits, and quality. Update settings or resolve issues if needed",
-      "GO_TO_SETTINGS": "Go to Meta Business Manager",
-      "NO_DATA": "Health data is not available",
+      "GO_TO_SETTINGS": "Đi tới Meta Business Manager",
+      "NO_DATA": "Không có dữ liệu sức khỏe",
+      "ERRORS": {
+        "AUTHORIZATION": {
+          "EMBEDDED_TITLE": "Kết nối WhatsApp cần được làm mới",
+          "EMBEDDED_DESCRIPTION": "Meta không thể xác thực kết nối cho hộp thư này. Hãy đến phần Cấu hình để cấu hình lại bằng Embedded Signup.",
+          "MANUAL_TITLE": "Mã truy cập WhatsApp cần được xử lý",
+          "MANUAL_DESCRIPTION": "Meta không thể xác thực mã truy cập cho hộp thư này. Hãy đến phần Cấu hình để xác minh hoặc thay thế mã."
+        },
+        "GENERIC_TITLE": "Không có dữ liệu sức khỏe WhatsApp",
+        "GENERIC_DESCRIPTION": "Meta không thể trả về thông tin sức khỏe hiện tại. Hãy xem lại lỗi bên dưới và thử lại sau.",
+        "GO_TO_CONFIGURATION": "Đi tới Cấu hình"
+      },
+      "SECTIONS": {
+        "PHONE_NUMBER": "Số điện thoại",
+        "HEALTH_AND_CAPACITY": "Sức khỏe và dung lượng",
+        "BUSINESS_ACCOUNT": "Tài khoản doanh nghiệp"
+      },
       "FIELDS": {
         "DISPLAY_PHONE_NUMBER": {
-          "LABEL": "Display phone number",
-          "TOOLTIP": "Phone number displayed to customers"
+          "LABEL": "Số điện thoại hiển thị",
+          "TOOLTIP": "Số điện thoại hiển thị cho khách hàng"
         },
         "VERIFIED_NAME": {
           "LABEL": "Business name",
           "TOOLTIP": "Business name verified by WhatsApp"
         },
         "DISPLAY_NAME_STATUS": {
-          "LABEL": "Display name status",
+          "LABEL": "Trạng thái tên hiển thị",
           "TOOLTIP": "Status of your business name verification"
         },
         "QUALITY_RATING": {
-          "LABEL": "Quality rating",
+          "LABEL": "Xếp hạng chất lượng",
           "TOOLTIP": "WhatsApp quality rating for your account"
         },
         "MESSAGING_LIMIT_TIER": {
-          "LABEL": "Messaging limit tier",
+          "LABEL": "Hạng mức giới hạn nhắn tin",
           "TOOLTIP": "Daily messaging limit for your account"
         },
         "ACCOUNT_MODE": {
-          "LABEL": "Account mode",
+          "LABEL": "Chế độ tài khoản",
           "TOOLTIP": "Current operating mode of your WhatsApp account"
+        },
+        "PHONE_NUMBER_ID": {
+          "LABEL": "ID số điện thoại",
+          "TOOLTIP": "Mã định danh Meta cho số điện thoại WhatsApp này"
+        },
+        "COEXISTENCE": {
+          "LABEL": "Đồng tồn tại",
+          "TOOLTIP": "Số này được kết nối với cả ứng dụng WhatsApp Business và Cloud API"
+        },
+        "LAST_ONBOARDED_TIME": {
+          "LABEL": "Lần onboard gần nhất",
+          "TOOLTIP": "Thời gian gần nhất Meta onboard số điện thoại này"
+        },
+        "PHONE_NUMBER_STATUS": {
+          "LABEL": "Trạng thái số điện thoại",
+          "TOOLTIP": "Trạng thái kết nối hiện tại của số điện thoại này trên WhatsApp"
+        },
+        "CODE_VERIFICATION_STATUS": {
+          "LABEL": "Xác minh mã",
+          "TOOLTIP": "Trạng thái mã xác minh được Meta báo cáo cho số điện thoại này"
+        },
+        "THROUGHPUT_LEVEL": {
+          "LABEL": "Thông lượng",
+          "TOOLTIP": "Mức thông lượng tin nhắn được gán cho số điện thoại này"
+        },
+        "BUSINESS_ACCOUNT_NAME": {
+          "LABEL": "Tên Tài khoản WhatsApp Business",
+          "TOOLTIP": "Tên của Tài khoản WhatsApp Business được liên kết với số điện thoại này"
+        },
+        "BUSINESS_ACCOUNT_ID": {
+          "LABEL": "ID Tài khoản WhatsApp Business",
+          "TOOLTIP": "Mã định danh Meta cho Tài khoản WhatsApp Business được liên kết"
+        },
+        "BUSINESS_PORTFOLIO_NAME": {
+          "LABEL": "Tên danh mục doanh nghiệp",
+          "TOOLTIP": "Tên của danh mục doanh nghiệp Meta sở hữu Tài khoản WhatsApp Business"
+        },
+        "BUSINESS_PORTFOLIO_ID": {
+          "LABEL": "ID danh mục doanh nghiệp",
+          "TOOLTIP": "Mã định danh Meta cho danh mục doanh nghiệp sở hữu Tài khoản WhatsApp Business"
         }
       },
       "VALUES": {
+        "NOT_AVAILABLE": "Không khả dụng",
         "TIERS": {
-          "TIER_250": "250 customers per 24h",
-          "TIER_1000": "1K customers per 24h",
-          "TIER_1K": "1K customers per 24h",
-          "TIER_10K": "10K customers per 24h",
-          "TIER_100K": "100K customers per 24h",
-          "TIER_UNLIMITED": "Unlimited customers per 24h",
-          "UNKNOWN": "Rating not available"
+          "TIER_250": "250 khách hàng mỗi 24h",
+          "TIER_1000": "1K khách hàng mỗi 24h",
+          "TIER_1K": "1K khách hàng mỗi 24h",
+          "TIER_2K": "2K khách hàng mỗi 24h",
+          "TIER_10K": "10K khách hàng mỗi 24h",
+          "TIER_100K": "100K khách hàng mỗi 24h",
+          "TIER_UNLIMITED": "Không giới hạn khách hàng mỗi 24h",
+          "UNKNOWN": "Không có xếp hạng"
         },
         "STATUSES": {
-          "APPROVED": "Approved",
-          "PENDING_REVIEW": "Pending Review",
-          "AVAILABLE_WITHOUT_REVIEW": "Available Without Review",
-          "REJECTED": "Rejected",
-          "DECLINED": "Declined",
-          "NON_EXISTS": "Non exists"
+          "APPROVED": "Đã phê duyệt",
+          "CONNECTED": "Đã kết nối",
+          "VERIFIED": "Đã xác minh",
+          "STANDARD": "Tiêu chuẩn",
+          "ACTIVE": "Hoạt động",
+          "EXPIRED": "Hết hạn",
+          "FLAGGED": "Bị gắn cờ",
+          "RESTRICTED": "Bị hạn chế",
+          "BANNED": "Bị cấm",
+          "DISCONNECTED": "Đã ngắt kết nối",
+          "UNKNOWN": "Không khả dụng",
+          "PENDING_REVIEW": "Đang chờ xem xét",
+          "AVAILABLE_WITHOUT_REVIEW": "Khả dụng mà không cần xem xét",
+          "REJECTED": "Bị từ chối",
+          "DECLINED": "Từ chối",
+          "NON_EXISTS": "Không tồn tại"
         },
         "MODES": {
           "SANDBOX": "Sandbox",
@@ -739,14 +807,18 @@
         }
       },
       "WEBHOOK": {
-        "TITLE": "Webhook Configuration",
-        "DESCRIPTION": "Webhook URL is required for your WhatsApp Business Account to receive messages from customers",
-        "ACTION_REQUIRED": "Webhook not configured",
-        "REGISTER_BUTTON": "Register Webhook",
-        "REGISTER_SUCCESS": "Webhook registered successfully",
-        "REGISTER_ERROR": "Failed to register webhook. Please try again.",
-        "CONFIGURED_SUCCESS": "Webhook configured successfully",
-        "URL_MISMATCH": "Webhook URL mismatch"
+        "TITLE": "Cấu hình Webhook",
+        "DESCRIPTION": "Webhook URL là bắt buộc để Tài khoản WhatsApp Business của bạn nhận được tin nhắn từ khách hàng",
+        "ACTION_REQUIRED": "Webhook chưa được cấu hình",
+        "REGISTER_BUTTON": "Đăng ký Webhook",
+        "REGISTER_SUCCESS": "Đã đăng ký Webhook thành công",
+        "REGISTER_ERROR": "Không thể đăng ký webhook. Vui lòng thử lại.",
+        "CONFIGURED_SUCCESS": "Đã cấu hình Webhook thành công",
+        "URL_MISMATCH": "Webhook URL không khớp",
+        "CONFIGURED_URL": "URL đã cấu hình",
+        "EXPECTED_URL": "URL dự kiến",
+        "COPY_URL": "Sao chép URL webhook",
+        "COPY_SUCCESS": "Đã sao chép URL webhook vào bộ nhớ tạm"
       }
     },
     "SETTINGS": "Cài đặt",
@@ -755,27 +827,27 @@
       "DISPLAY_FILE_PICKER": "Hiển thị bộ chọn tệp trên tiện ích con",
       "DISPLAY_EMOJI_PICKER": "Hiển thị bộ chọn biểu tượng cảm xúc trên tiện ích con",
       "ALLOW_END_CONVERSATION": "Cho phép người dùng kết thúc cuộc trò chuyện từ công cụ chat",
-      "USE_INBOX_AVATAR_FOR_BOT": "Use inbox name and avatar for the bot"
+      "USE_INBOX_AVATAR_FOR_BOT": "Sử dụng tên và hình đại diện của hộp thư đến cho bot"
     },
     "SETTINGS_POPUP": {
       "MESSENGER_HEADING": "Tập lệnh Messenger",
       "MESSENGER_SUB_HEAD": "Đặt nút này bên trong thẻ body của bạn",
       "ALLOWED_DOMAINS": {
-        "TITLE": "Allowed Domains",
-        "DESCRIPTION": "Restrict which websites can embed your chat widget. For security, only add domains you own and trust. Add one or more domains separated by commas. Leave blank to allow all domains (not recommended for production).",
+        "TITLE": "Các miền được phép",
+        "DESCRIPTION": "Hạn chế những trang web nào có thể nhúng widget trò chuyện của bạn. Vì lý do bảo mật, chỉ thêm các miền bạn sở hữu và tin cậy. Thêm một hoặc nhiều miền, phân tách bằng dấu phẩy. Để trống để cho phép tất cả các miền (không khuyến nghị cho môi trường production).",
         "PLACEHOLDER": "example.com, www.example.com, app.example.com"
       },
       "ALLOW_MOBILE_WEBVIEW": {
-        "LABEL": "Enable widget in mobile apps",
-        "SUBTITLE": "Check this if you embed the widget in iOS or Android apps. Mobile apps don't send domain information, so they would be blocked by domain restrictions unless this is enabled."
+        "LABEL": "Bật widget trong ứng dụng di động",
+        "SUBTITLE": "Đánh dấu tùy chọn này nếu bạn nhúng widget trong các ứng dụng iOS hoặc Android. Các ứng dụng di động không gửi thông tin miền, vì vậy chúng sẽ bị chặn bởi các hạn chế miền trừ khi tùy chọn này được bật."
       },
       "IDENTITY_VALIDATION": {
-        "TITLE": "Identity Validation",
-        "DESCRIPTION": "Verify user authenticity by generating secure tokens. This prevents unauthorized users from impersonating others in your chat.",
-        "SECRET_KEY": "Secret Key",
-        "VIEW_DOCS": "View documentation",
-        "REQUIRE_LABEL": "Require identity validation for all conversations",
-        "REQUIRE_DESCRIPTION": "When enabled, users must provide a valid identity token to start conversations. Requests without valid tokens will be rejected."
+        "TITLE": "Xác thực danh tính",
+        "DESCRIPTION": "Xác minh tính xác thực của người dùng bằng cách tạo token an toàn. Điều này ngăn người dùng trái phép mạo danh người khác trong trò chuyện của bạn.",
+        "SECRET_KEY": "Khóa bí mật",
+        "VIEW_DOCS": "Xem tài liệu",
+        "REQUIRE_LABEL": "Yêu cầu xác thực danh tính cho tất cả các hội thoại",
+        "REQUIRE_DESCRIPTION": "Khi được bật, người dùng phải cung cấp token danh tính hợp lệ để bắt đầu hội thoại. Các yêu cầu không có token hợp lệ sẽ bị từ chối."
       },
       "INBOX_AGENTS": "Nhà cung cấp",
       "INBOX_AGENTS_SUB_TEXT": "Thêm hoặc xóa tác nhân khỏi hộp thư đến này",
@@ -785,141 +857,141 @@
       "ENABLE_EMAIL_COLLECT_BOX": "Bật hộp thu thập email",
       "ENABLE_EMAIL_COLLECT_BOX_SUB_TEXT": "Bật hoặc tắt hộp thu thập email trên cuộc trò chuyện mới",
       "AUTO_ASSIGNMENT": "Bật tự động chuyển nhượng",
-      "SENDER_NAME_SECTION": "Enable Agent Name in Email",
-      "SENDER_NAME_SECTION_TEXT": "Enable/Disable showing Agent's name in email, if disabled it will show business name",
+      "SENDER_NAME_SECTION": "Bật tên agent trong email",
+      "SENDER_NAME_SECTION_TEXT": "Bật/Tắt hiển thị tên agent trong email, nếu tắt sẽ hiển thị tên doanh nghiệp",
       "ENABLE_CONTINUITY_VIA_EMAIL": "Bật tiếp tục cuộc trò chuyện qua email",
       "ENABLE_CONTINUITY_VIA_EMAIL_SUB_TEXT": "Cuộc trò chuyện sẽ tiếp tục qua email nếu có địa chỉ email liên lạc.",
-      "ENABLE_CONTINUITY_VIA_EMAIL_DISABLED_TEXT": "This feature is available on a paid plan. Upgrade to enable conversation continuity via email.",
-      "LOCK_TO_SINGLE_CONVERSATION": "Conversation Routing",
-      "LOCK_TO_SINGLE_CONVERSATION_SUB_TEXT": "Configure conversation creation for existing contacts",
+      "ENABLE_CONTINUITY_VIA_EMAIL_DISABLED_TEXT": "Tính năng này chỉ khả dụng ở gói trả phí. Nâng cấp để bật tính năng tiếp tục hội thoại qua email.",
+      "LOCK_TO_SINGLE_CONVERSATION": "Định tuyến hội thoại",
+      "LOCK_TO_SINGLE_CONVERSATION_SUB_TEXT": "Cấu hình việc tạo hội thoại cho các khách hàng đã có",
       "INBOX_UPDATE_TITLE": "Cài đặt Hộp thư đến",
       "INBOX_UPDATE_SUB_TEXT": "Cập nhật cài đặt hộp thư đến của bạn",
       "AUTO_ASSIGNMENT_SUB_TEXT": "Bật hoặc tắt tính năng tự động gán các cuộc hội thoại mới cho các tác nhân được thêm vào hộp thư đến này.",
       "HMAC_VERIFICATION": "Xác thực danh tính người dùng",
-      "HMAC_DESCRIPTION": "With this key you can generate a secret token that can be used to verify the identity of your users.",
-      "HMAC_LINK_TO_DOCS": "You can read more here.",
+      "HMAC_DESCRIPTION": "Với khóa này, bạn có thể tạo một token bí mật dùng để xác minh danh tính người dùng của bạn.",
+      "HMAC_LINK_TO_DOCS": "Bạn có thể đọc thêm tại đây.",
       "HMAC_MANDATORY_VERIFICATION": "Bắt buộc Xác thực danh tính người dùng",
-      "HMAC_MANDATORY_DESCRIPTION": "If enabled, requests that cannot be verified will be rejected.",
+      "HMAC_MANDATORY_DESCRIPTION": "Nếu được bật, các yêu cầu không thể xác minh sẽ bị từ chối.",
       "INBOX_IDENTIFIER": "Định danh hộp thư đến",
       "INBOX_IDENTIFIER_SUB_TEXT": "Dùng token định danh hộp thư đến hiện ở đây để xác thực các ứng dụng khách API của bạn.",
       "FORWARD_EMAIL_TITLE": "Chuyển tiếp đến Email",
       "FORWARD_EMAIL_SUB_TEXT": "Bắt đầu chuyển tiếp email của bạn tới địa chỉ email sau.",
-      "FORWARD_EMAIL_NOT_CONFIGURED": "Forwarding emails to your inbox is currently disabled on this installation. To use this feature, it must be enabled by your administrator. Please get in touch with them to proceed.",
+      "FORWARD_EMAIL_NOT_CONFIGURED": "Việc chuyển tiếp email đến hộp thư đến của bạn hiện đang bị tắt trên bản cài đặt này. Để sử dụng tính năng này, quản trị viên của bạn phải bật nó. Vui lòng liên hệ với họ để tiếp tục.",
       "ALLOW_MESSAGES_AFTER_RESOLVED": "Cho phép nhắn tin sau khi cuộc trò chuyện được giải quyết",
       "ALLOW_MESSAGES_AFTER_RESOLVED_SUB_TEXT": "Cho phép người dùng cuối nhắn tin sau khi cuộc trò chuyện được giải quyết.",
       "WHATSAPP_SECTION_SUBHEADER": "Khóa API này được sử dụng để tích hợp với các API WhatsApp.",
-      "WHATSAPP_SECTION_UPDATE_SUBHEADER": "Enter the new API key to be used for the integration with the WhatsApp APIs.",
+      "WHATSAPP_SECTION_UPDATE_SUBHEADER": "Nhập API key mới sẽ được sử dụng để tích hợp với các API WhatsApp.",
       "WHATSAPP_SECTION_TITLE": "Khoá API",
-      "WHATSAPP_SECTION_UPDATE_TITLE": "Update API Key",
-      "WHATSAPP_SECTION_UPDATE_PLACEHOLDER": "Enter the new API Key here",
+      "WHATSAPP_SECTION_UPDATE_TITLE": "Cập nhật API Key",
+      "WHATSAPP_SECTION_UPDATE_PLACEHOLDER": "Nhập API Key mới tại đây",
       "WHATSAPP_SECTION_UPDATE_BUTTON": "Cập nhật",
-      "WHATSAPP_EMBEDDED_SIGNUP_TITLE": "WhatsApp Embedded Signup",
-      "WHATSAPP_EMBEDDED_SIGNUP_SUBHEADER": "This inbox is connected through WhatsApp embedded signup.",
-      "WHATSAPP_EMBEDDED_SIGNUP_DESCRIPTION": "You can reconfigure this inbox to update your WhatsApp Business settings.",
-      "WHATSAPP_RECONFIGURE_BUTTON": "Reconfigure",
-      "WHATSAPP_MANUAL_TRANSFER_TITLE": "Switch to Manual Setup",
-      "WHATSAPP_MANUAL_TRANSFER_SUBHEADER": "This inbox was connected through WhatsApp embedded signup, which is no longer supported. Enter the WhatsApp Cloud API credentials from your own Meta app to switch this inbox to a manual setup. Configure the webhook in your Meta app using the verification token above before switching.",
-      "WHATSAPP_MANUAL_TRANSFER_PHONE_NUMBER_ID_LABEL": "Phone Number ID",
+      "WHATSAPP_EMBEDDED_SIGNUP_TITLE": "Đăng ký nhúng WhatsApp (Embedded Signup)",
+      "WHATSAPP_EMBEDDED_SIGNUP_SUBHEADER": "Hộp thư đến này được kết nối thông qua đăng ký nhúng WhatsApp.",
+      "WHATSAPP_EMBEDDED_SIGNUP_DESCRIPTION": "Bạn có thể cấu hình lại hộp thư đến này để cập nhật cài đặt WhatsApp Business của mình.",
+      "WHATSAPP_RECONFIGURE_BUTTON": "Cấu hình lại",
+      "WHATSAPP_MANUAL_TRANSFER_TITLE": "Chuyển sang thiết lập thủ công",
+      "WHATSAPP_MANUAL_TRANSFER_SUBHEADER": "Hộp thư đến này được kết nối thông qua đăng ký nhúng WhatsApp, hiện không còn được hỗ trợ. Nhập thông tin đăng nhập API WhatsApp Cloud từ ứng dụng Meta của riêng bạn để chuyển hộp thư đến này sang thiết lập thủ công. Cấu hình webhook trong ứng dụng Meta của bạn bằng mã xác minh ở trên trước khi chuyển đổi.",
+      "WHATSAPP_MANUAL_TRANSFER_PHONE_NUMBER_ID_LABEL": "ID số điện thoại",
       "WHATSAPP_MANUAL_TRANSFER_BUSINESS_ACCOUNT_ID_LABEL": "ID tài khoản doanh nghiệp",
       "WHATSAPP_MANUAL_TRANSFER_API_KEY_LABEL": "Khoá API",
-      "WHATSAPP_MANUAL_TRANSFER_API_KEY_PLACEHOLDER": "Enter a permanent access token from your Meta app",
-      "WHATSAPP_MANUAL_TRANSFER_BUTTON": "Switch to Manual Setup",
-      "WHATSAPP_MANUAL_TRANSFER_SUCCESS": "Inbox switched to manual setup successfully.",
-      "WHATSAPP_MANUAL_TRANSFER_ERROR": "Could not switch to manual setup. Please verify the credentials and try again.",
-      "WHATSAPP_CONNECT_TITLE": "Connect to WhatsApp Business",
-      "WHATSAPP_CONNECT_SUBHEADER": "Upgrade to WhatsApp embedded signup for easier management.",
-      "WHATSAPP_CONNECT_DESCRIPTION": "Connect this inbox to WhatsApp Business for enhanced features and easier management.",
+      "WHATSAPP_MANUAL_TRANSFER_API_KEY_PLACEHOLDER": "Nhập token truy cập vĩnh viễn từ ứng dụng Meta của bạn",
+      "WHATSAPP_MANUAL_TRANSFER_BUTTON": "Chuyển sang thiết lập thủ công",
+      "WHATSAPP_MANUAL_TRANSFER_SUCCESS": "Đã chuyển hộp thư đến sang thiết lập thủ công thành công.",
+      "WHATSAPP_MANUAL_TRANSFER_ERROR": "Không thể chuyển sang thiết lập thủ công. Vui lòng kiểm tra thông tin đăng nhập và thử lại.",
+      "WHATSAPP_CONNECT_TITLE": "Kết nối với WhatsApp Business",
+      "WHATSAPP_CONNECT_SUBHEADER": "Nâng cấp lên đăng ký nhúng WhatsApp để quản lý dễ dàng hơn.",
+      "WHATSAPP_CONNECT_DESCRIPTION": "Kết nối hộp thư đến này với WhatsApp Business để có nhiều tính năng hơn và quản lý dễ dàng hơn.",
       "WHATSAPP_CONNECT_BUTTON": "Kết nối",
-      "WHATSAPP_CONNECT_SUCCESS": "Successfully connected to WhatsApp Business!",
-      "WHATSAPP_CONNECT_ERROR": "Failed to connect to WhatsApp Business. Please try again.",
-      "WHATSAPP_RECONFIGURE_SUCCESS": "Successfully reconfigured WhatsApp Business!",
-      "WHATSAPP_RECONFIGURE_ERROR": "Failed to reconfigure WhatsApp Business. Please try again.",
-      "WHATSAPP_APP_ID_MISSING": "WhatsApp App ID is not configured. Please contact your administrator.",
-      "WHATSAPP_CONFIG_ID_MISSING": "WhatsApp Configuration ID is not configured. Please contact your administrator.",
-      "WHATSAPP_LOGIN_CANCELLED": "WhatsApp login was cancelled. Please try again.",
+      "WHATSAPP_CONNECT_SUCCESS": "Đã kết nối thành công với WhatsApp Business!",
+      "WHATSAPP_CONNECT_ERROR": "Không thể kết nối với WhatsApp Business. Vui lòng thử lại.",
+      "WHATSAPP_RECONFIGURE_SUCCESS": "Đã cấu hình lại WhatsApp Business thành công!",
+      "WHATSAPP_RECONFIGURE_ERROR": "Không thể cấu hình lại WhatsApp Business. Vui lòng thử lại.",
+      "WHATSAPP_APP_ID_MISSING": "WhatsApp App ID chưa được cấu hình. Vui lòng liên hệ với quản trị viên của bạn.",
+      "WHATSAPP_CONFIG_ID_MISSING": "WhatsApp Configuration ID chưa được cấu hình. Vui lòng liên hệ với quản trị viên của bạn.",
+      "WHATSAPP_LOGIN_CANCELLED": "Đăng nhập WhatsApp đã bị hủy. Vui lòng thử lại.",
       "WHATSAPP_WEBHOOK_TITLE": "Mã xác minh Webhook",
-      "WHATSAPP_WEBHOOK_SUBHEADER": "This token is used to verify the authenticity of the webhook endpoint.",
-      "WHATSAPP_TEMPLATES_SYNC_TITLE": "Sync Templates",
-      "WHATSAPP_TEMPLATES_SYNC_SUBHEADER": "Manually sync message templates from WhatsApp to update your available templates.",
-      "WHATSAPP_TEMPLATES_SYNC_BUTTON": "Sync Templates",
-      "WHATSAPP_TEMPLATES_SYNC_SUCCESS": "Templates sync initiated successfully. It may take a couple of minutes to update.",
+      "WHATSAPP_WEBHOOK_SUBHEADER": "Token này được dùng để xác minh tính xác thực của điểm cuối webhook.",
+      "WHATSAPP_TEMPLATES_SYNC_TITLE": "Đồng bộ mẫu",
+      "WHATSAPP_TEMPLATES_SYNC_SUBHEADER": "Đồng bộ thủ công các mẫu tin nhắn từ WhatsApp để cập nhật các mẫu có sẵn của bạn.",
+      "WHATSAPP_TEMPLATES_SYNC_BUTTON": "Đồng bộ mẫu",
+      "WHATSAPP_TEMPLATES_SYNC_SUCCESS": "Đã bắt đầu đồng bộ mẫu thành công. Có thể mất vài phút để cập nhật.",
       "WHATSAPP_MANUAL_MIGRATION": {
         "BANNER": {
-          "TITLE": "Manual setup recommended",
-          "DESCRIPTION": "This inbox connects through the shared Meta app used for embedded signup, which recent Meta restrictions have affected. To avoid similar issues in the future, we recommend reconnecting it with your own Meta app.",
-          "START": "Start manual migration",
-          "GUIDE": "View guide"
+          "TITLE": "Nên thiết lập thủ công",
+          "DESCRIPTION": "Hộp thư đến này kết nối thông qua ứng dụng Meta dùng chung cho đăng ký nhúng, vốn đã bị ảnh hưởng bởi các hạn chế gần đây của Meta. Để tránh các sự cố tương tự trong tương lai, chúng tôi khuyên bạn nên kết nối lại với ứng dụng Meta của riêng mình.",
+          "START": "Bắt đầu di chuyển thủ công",
+          "GUIDE": "Xem hướng dẫn"
         },
         "DIALOG": {
-          "EYEBROW": "WhatsApp manual migration",
-          "TITLE": "Reconnect WhatsApp inbox",
+          "EYEBROW": "Di chuyển thủ công WhatsApp",
+          "TITLE": "Kết nối lại hộp thư đến WhatsApp",
           "CLOSE": "Đóng",
-          "ACTION_REQUIRED_TITLE": "Reconnect with your own Meta app",
-          "ACTION_REQUIRED_DESCRIPTION": "Inboxes connected through your own Meta app are not affected by restrictions on the shared embedded signup app. This guided flow updates the WhatsApp API connection without creating a new inbox.",
-          "GUIDE_LINK": "Open the manual setup guide",
-          "PRESERVED_TITLE": "Preserved",
-          "PRESERVED_DESCRIPTION": "Conversations, contacts, collaborators, routing, business hours, and inbox settings.",
-          "UPDATED_TITLE": "Updated",
-          "UPDATED_DESCRIPTION": "WABA ID, phone number ID, access token, and webhook configuration.",
+          "ACTION_REQUIRED_TITLE": "Kết nối lại bằng ứng dụng Meta của riêng bạn",
+          "ACTION_REQUIRED_DESCRIPTION": "Các hộp thư đến được kết nối qua ứng dụng Meta của riêng bạn không bị ảnh hưởng bởi các hạn chế trên ứng dụng đăng ký nhúng dùng chung. Luồng hướng dẫn này cập nhật kết nối API WhatsApp mà không tạo hộp thư đến mới.",
+          "GUIDE_LINK": "Mở hướng dẫn thiết lập thủ công",
+          "PRESERVED_TITLE": "Được giữ nguyên",
+          "PRESERVED_DESCRIPTION": "Hội thoại, khách hàng, cộng tác viên, định tuyến, giờ làm việc và cài đặt hộp thư đến.",
+          "UPDATED_TITLE": "Được cập nhật",
+          "UPDATED_DESCRIPTION": "WABA ID, ID số điện thoại, token truy cập và cấu hình webhook.",
           "WABA_ID": "WABA ID",
-          "WABA_PLACEHOLDER": "Enter WABA ID",
-          "WABA_HELP": "The WhatsApp Business Account that owns this phone number.",
-          "PHONE_NUMBER_ID": "Phone Number ID",
-          "PHONE_NUMBER_PLACEHOLDER": "Enter Phone Number ID",
-          "PHONE_NUMBER_HELP": "Meta's unique ID for the WhatsApp number connected to this inbox.",
-          "DISPLAY_PHONE_NUMBER": "Display phone number",
-          "DISPLAY_PHONE_NUMBER_PLACEHOLDER": "Enter display phone number",
-          "DISPLAY_PHONE_NUMBER_HELP": "The customer-facing WhatsApp number. This cannot be changed during migration.",
-          "ACCESS_TOKEN": "Permanent access token or system user token",
-          "ACCESS_TOKEN_PLACEHOLDER": "Paste access token",
-          "TOKEN_HELP_PREFIX": "The token must include",
+          "WABA_PLACEHOLDER": "Nhập WABA ID",
+          "WABA_HELP": "Tài khoản WhatsApp Business sở hữu số điện thoại này.",
+          "PHONE_NUMBER_ID": "ID số điện thoại",
+          "PHONE_NUMBER_PLACEHOLDER": "Nhập ID số điện thoại",
+          "PHONE_NUMBER_HELP": "ID duy nhất của Meta cho số WhatsApp được kết nối với hộp thư đến này.",
+          "DISPLAY_PHONE_NUMBER": "Số điện thoại hiển thị",
+          "DISPLAY_PHONE_NUMBER_PLACEHOLDER": "Nhập số điện thoại hiển thị",
+          "DISPLAY_PHONE_NUMBER_HELP": "Số WhatsApp hiển thị cho khách hàng. Số này không thể thay đổi trong quá trình di chuyển.",
+          "ACCESS_TOKEN": "Token truy cập vĩnh viễn hoặc token người dùng hệ thống",
+          "ACCESS_TOKEN_PLACEHOLDER": "Dán token truy cập",
+          "TOKEN_HELP_PREFIX": "Token phải bao gồm",
           "TOKEN_HELP_MIDDLE": "Thêm",
-          "TOKEN_HELP_SUFFIX": "for template sync and template management.",
+          "TOKEN_HELP_SUFFIX": "để đồng bộ mẫu và quản lý mẫu.",
           "MESSAGING_PERMISSION": "whatsapp_business_messaging.",
           "MANAGEMENT_PERMISSION": "whatsapp_business_management",
-          "REVIEW_TITLE": "Review before reconnecting",
+          "REVIEW_TITLE": "Xem lại trước khi kết nối lại",
           "INBOX": "Hộp thư đến",
           "PHONE_NUMBER": "Số điện thoại",
-          "NOT_ENTERED": "Not entered",
-          "VERIFY_NOTICE": "Chatwoot will verify these credentials with Meta before applying any changes. If verification fails, the current configuration is left untouched.",
+          "NOT_ENTERED": "Chưa nhập",
+          "VERIFY_NOTICE": "Chatwoot sẽ xác minh các thông tin đăng nhập này với Meta trước khi áp dụng bất kỳ thay đổi nào. Nếu xác minh thất bại, cấu hình hiện tại sẽ được giữ nguyên.",
           "BACK": "Trờ về",
           "CANCEL": "Huỷ",
-          "CONTINUE": "Continue",
-          "REVIEW_MIGRATION": "Review migration",
-          "RECONNECT": "Reconnect WhatsApp inbox"
+          "CONTINUE": "Tiếp tục",
+          "REVIEW_MIGRATION": "Xem lại quá trình di chuyển",
+          "RECONNECT": "Kết nối lại hộp thư đến WhatsApp"
         },
         "STEPS": {
           "BEFORE_YOU_START": {
-            "TITLE": "Before you start",
-            "DESCRIPTION": "This reconnects the WhatsApp API details for this inbox. Conversations, collaborators, routing, business hours, CSAT, and bot settings will be preserved."
+            "TITLE": "Trước khi bắt đầu",
+            "DESCRIPTION": "Thao tác này kết nối lại các chi tiết API WhatsApp cho hộp thư đến này. Các hội thoại, cộng tác viên, định tuyến, giờ làm việc, CSAT và cài đặt bot sẽ được giữ nguyên."
           },
           "BUSINESS_DETAILS": {
-            "TITLE": "Business details",
-            "DESCRIPTION": "Enter the WhatsApp assets from the customer Meta Business account."
+            "TITLE": "Chi tiết doanh nghiệp",
+            "DESCRIPTION": "Nhập các tài sản WhatsApp từ tài khoản Meta Business của khách hàng."
           },
           "ACCESS_TOKEN": {
-            "TITLE": "Access token",
-            "DESCRIPTION": "Paste a permanent access token or system user token with WhatsApp permissions."
+            "TITLE": "Token truy cập",
+            "DESCRIPTION": "Dán token truy cập vĩnh viễn hoặc token người dùng hệ thống có quyền WhatsApp."
           },
           "REVIEW_MIGRATION": {
-            "TITLE": "Review migration",
-            "DESCRIPTION": "Confirm the connection details before reconnecting this inbox. Chatwoot will verify the token, WABA, and phone number with Meta before applying changes."
+            "TITLE": "Xem lại quá trình di chuyển",
+            "DESCRIPTION": "Xác nhận các chi tiết kết nối trước khi kết nối lại hộp thư đến này. Chatwoot sẽ xác minh token, WABA và số điện thoại với Meta trước khi áp dụng thay đổi."
           }
         }
       },
       "WHATSAPP_CALLING_ENABLED": {
-        "LABEL": "Enable voice calling",
-        "DESCRIPTION": "Allow agents to start and receive WhatsApp voice calls on this inbox. Available only on embedded-signup WhatsApp Cloud channels with calling permission granted by Meta."
+        "LABEL": "Bật gọi thoại",
+        "DESCRIPTION": "Cho phép agent bắt đầu và nhận cuộc gọi thoại WhatsApp trên hộp thư đến này. Chỉ khả dụng trên các kênh WhatsApp Cloud đăng ký nhúng có quyền gọi do Meta cấp."
       },
-      "UPDATE_PRE_CHAT_FORM_SETTINGS": "Update Pre Chat Form Settings"
+      "UPDATE_PRE_CHAT_FORM_SETTINGS": "Cập nhật cài đặt biểu mẫu trước trò chuyện"
     },
     "HELP_CENTER": {
-      "LABEL": "Help Center",
-      "PLACEHOLDER": "Select Help Center",
-      "SELECT_PLACEHOLDER": "Select Help Center",
+      "LABEL": "Trung tâm trợ giúp",
+      "PLACEHOLDER": "Chọn Trung tâm trợ giúp",
+      "SELECT_PLACEHOLDER": "Chọn Trung tâm trợ giúp",
       "NONE": "Không có",
-      "REMOVE": "Remove Help Center",
-      "SUB_TEXT": "Attach a Help Center with the inbox"
+      "REMOVE": "Gỡ Trung tâm trợ giúp",
+      "SUB_TEXT": "Đính kèm Trung tâm trợ giúp với hộp thư đến"
     },
     "AUTO_ASSIGNMENT": {
       "MAX_ASSIGNMENT_LIMIT": "Giới hạn tự động phân công tối đa",
@@ -928,50 +1000,50 @@
     },
     "ASSIGNMENT": {
       "TITLE": "Phân công cuộc trò chuyện",
-      "DESCRIPTION": "Automatically assign incoming conversations to available agents based on assignment policies",
-      "ENABLE_AUTO_ASSIGNMENT": "Enable automatic conversation assignment",
-      "DEFAULT_RULES_TITLE": "Default assignment rules",
-      "DEFAULT_RULES_DESCRIPTION": "Using the default assignment behavior for all conversations",
-      "DEFAULT_RULE_1": "Earliest created conversations first",
-      "DEFAULT_RULE_2": "Round robin distribution",
-      "CUSTOMIZE_WITH_POLICY": "Customize with assignment policy",
-      "USING_POLICY": "Using custom assignment policy for this inbox",
-      "CUSTOMIZE_POLICY": "Customize with assignment policy",
-      "DELETE_POLICY": "Delete policy",
-      "POLICY_LABEL": "Assignment policy",
-      "ASSIGNMENT_ORDER_LABEL": "Assignment Order",
-      "ASSIGNMENT_METHOD_LABEL": "Assignment Method",
+      "DESCRIPTION": "Tự động phân công các hội thoại đến cho các agent khả dụng dựa trên chính sách phân công",
+      "ENABLE_AUTO_ASSIGNMENT": "Bật phân công hội thoại tự động",
+      "DEFAULT_RULES_TITLE": "Quy tắc phân công mặc định",
+      "DEFAULT_RULES_DESCRIPTION": "Sử dụng hành vi phân công mặc định cho tất cả các hội thoại",
+      "DEFAULT_RULE_1": "Ưu tiên các hội thoại tạo sớm nhất",
+      "DEFAULT_RULE_2": "Phân phối luân phiên (round robin)",
+      "CUSTOMIZE_WITH_POLICY": "Tùy chỉnh bằng chính sách phân công",
+      "USING_POLICY": "Đang sử dụng chính sách phân công tùy chỉnh cho hộp thư đến này",
+      "CUSTOMIZE_POLICY": "Tùy chỉnh bằng chính sách phân công",
+      "DELETE_POLICY": "Xóa chính sách",
+      "POLICY_LABEL": "Chính sách phân công",
+      "ASSIGNMENT_ORDER_LABEL": "Thứ tự phân công",
+      "ASSIGNMENT_METHOD_LABEL": "Phương thức phân công",
       "POLICY_STATUS": {
         "ACTIVE": "Có hiệu lực",
-        "INACTIVE": "Inactive"
+        "INACTIVE": "Không hoạt động"
       },
       "PRIORITY": {
-        "EARLIEST_CREATED": "Earliest created",
-        "LONGEST_WAITING": "Longest waiting"
+        "EARLIEST_CREATED": "Tạo sớm nhất",
+        "LONGEST_WAITING": "Chờ lâu nhất"
       },
       "METHOD": {
-        "ROUND_ROBIN": "Round robin",
-        "BALANCED": "Balanced assignment"
+        "ROUND_ROBIN": "Luân phiên (round robin)",
+        "BALANCED": "Phân công cân bằng"
       },
-      "UPGRADE_PROMPT": "Custom assignment policies are available on the Business plan",
-      "UPGRADE_TO_BUSINESS": "Upgrade to Business",
-      "DEFAULT_POLICY_LINKED": "Default policy linked",
-      "DEFAULT_POLICY_DESCRIPTION": "Link a custom assignment policy to customize how conversations are assigned to agents in this inbox.",
-      "LINK_EXISTING_POLICY": "Link existing policy",
-      "CREATE_NEW_POLICY": "Create new policy",
-      "NO_POLICIES": "No assignment policies found",
-      "VIEW_ALL_POLICIES": "View all policies",
-      "CURRENT_BEHAVIOR": "Currently using default assignment behavior:",
-      "LINK_SUCCESS": "Assignment policy linked successfully",
-      "LINK_ERROR": "Failed to link assignment policy"
+      "UPGRADE_PROMPT": "Các chính sách phân công tùy chỉnh có sẵn trên gói Business",
+      "UPGRADE_TO_BUSINESS": "Nâng cấp lên gói Business",
+      "DEFAULT_POLICY_LINKED": "Đã liên kết chính sách mặc định",
+      "DEFAULT_POLICY_DESCRIPTION": "Liên kết một chính sách phân công tùy chỉnh để tùy chỉnh cách các hội thoại được phân công cho agent trong hộp thư đến này.",
+      "LINK_EXISTING_POLICY": "Liên kết chính sách hiện có",
+      "CREATE_NEW_POLICY": "Tạo chính sách mới",
+      "NO_POLICIES": "Không tìm thấy chính sách phân công nào",
+      "VIEW_ALL_POLICIES": "Xem tất cả chính sách",
+      "CURRENT_BEHAVIOR": "Hiện đang sử dụng hành vi phân công mặc định:",
+      "LINK_SUCCESS": "Đã liên kết chính sách phân công thành công",
+      "LINK_ERROR": "Không thể liên kết chính sách phân công"
     },
     "ASSIGNMENT_POLICY": {
-      "DELETE_CONFIRM_TITLE": "Delete assignment policy?",
-      "DELETE_CONFIRM_MESSAGE": "Are you sure you want to remove this assignment policy from this inbox? The inbox will revert to default assignment rules.",
+      "DELETE_CONFIRM_TITLE": "Xóa chính sách phân công?",
+      "DELETE_CONFIRM_MESSAGE": "Bạn có chắc chắn muốn gỡ chính sách phân công này khỏi hộp thư đến? Hộp thư đến sẽ quay lại các quy tắc phân công mặc định.",
       "CANCEL": "Huỷ",
       "CONFIRM_DELETE": "Xoá",
       "DELETE_SUCCESS": "Đã xóa chính sách phân công thành công",
-      "DELETE_ERROR": "Failed to remove assignment policy"
+      "DELETE_ERROR": "Không thể gỡ chính sách phân công"
     },
     "FACEBOOK_REAUTHORIZE": {
       "TITLE": "Ủy quyền lại",
@@ -1007,72 +1079,72 @@
     },
     "CSAT": {
       "TITLE": "Bật chỉ số đo lường sự hài lòng khách hàng",
-      "SUBTITLE": "Automatically trigger CSAT surveys at the end of conversations to understand how customers feel about their support experience. Track satisfaction trends and identify areas for improvement over time.",
+      "SUBTITLE": "Tự động kích hoạt khảo sát CSAT vào cuối mỗi hội thoại để hiểu khách hàng cảm thấy thế nào về trải nghiệm hỗ trợ của họ. Theo dõi xu hướng hài lòng và xác định các lĩnh vực cần cải thiện theo thời gian.",
       "DISPLAY_TYPE": {
-        "LABEL": "Display type"
+        "LABEL": "Kiểu hiển thị"
       },
       "MESSAGE": {
         "LABEL": "Tin nhắn",
-        "PLACEHOLDER": "Please enter a message to show users with the form"
+        "PLACEHOLDER": "Vui lòng nhập tin nhắn để hiển thị cho người dùng cùng với biểu mẫu"
       },
       "BUTTON_TEXT": {
-        "LABEL": "Button text",
-        "PLACEHOLDER": "Please rate us"
+        "LABEL": "Văn bản nút",
+        "PLACEHOLDER": "Vui lòng đánh giá chúng tôi"
       },
       "LANGUAGE": {
         "LABEL": "Ngôn ngữ",
-        "PLACEHOLDER": "Select template language"
+        "PLACEHOLDER": "Chọn ngôn ngữ mẫu"
       },
       "MESSAGE_PREVIEW": {
-        "LABEL": "Message preview",
-        "TOOLTIP": "This may vary slightly when rendered on WhatsApp's platform."
+        "LABEL": "Xem trước tin nhắn",
+        "TOOLTIP": "Nội dung này có thể thay đổi đôi chút khi được hiển thị trên nền tảng WhatsApp."
       },
       "TEMPLATE_STATUS": {
-        "APPROVED": "Approved by WhatsApp",
-        "PENDING": "Pending WhatsApp approval",
-        "REJECTED": "Meta rejected the template",
-        "DEFAULT": "Needs WhatsApp approval",
-        "NOT_FOUND": "The template does not exist in the Meta platform."
+        "APPROVED": "Được WhatsApp phê duyệt",
+        "PENDING": "Đang chờ WhatsApp phê duyệt",
+        "REJECTED": "Meta đã từ chối mẫu",
+        "DEFAULT": "Cần WhatsApp phê duyệt",
+        "NOT_FOUND": "Mẫu không tồn tại trên nền tảng Meta."
       },
       "TEMPLATE_CREATION": {
-        "SUCCESS_MESSAGE": "WhatsApp template created successfully and sent for approval",
-        "ERROR_MESSAGE": "Failed to create WhatsApp template"
+        "SUCCESS_MESSAGE": "Đã tạo mẫu WhatsApp thành công và gửi đi phê duyệt",
+        "ERROR_MESSAGE": "Không thể tạo mẫu WhatsApp"
       },
       "TEMPLATE_UPDATE_DIALOG": {
-        "TITLE": "Edit survey details",
-        "DESCRIPTION": "We will delete the previous template and make a new one which will be sent again for WhatsApp approval",
-        "CONFIRM": "Create new template",
+        "TITLE": "Chỉnh sửa chi tiết khảo sát",
+        "DESCRIPTION": "Chúng tôi sẽ xóa mẫu trước đó và tạo một mẫu mới sẽ được gửi lại để WhatsApp phê duyệt",
+        "CONFIRM": "Tạo mẫu mới",
         "CANCEL": "Trở về"
       },
       "UTILITY_ANALYZER": {
-        "ACTION": "Check utility fit",
-        "HELPER_NOTE": "Check this message before submission to improve Utility fit. The system creates a dedicated CSAT template with buttons for reporting and submits it as Utility; Meta may still reclassify it as Marketing based on content.",
-        "RESULT_LABEL": "Meta category prediction",
-        "GUIDANCE_NOTE": "This is a guidance check, not a guarantee of Meta approval.",
-        "SUGGESTION_LABEL": "Suggested utility-safe rewrite",
-        "APPLY": "Use this rewrite",
-        "ERROR_MESSAGE": "Couldn't analyze the message. Please try again.",
+        "ACTION": "Kiểm tra độ phù hợp tiện ích",
+        "HELPER_NOTE": "Kiểm tra tin nhắn này trước khi gửi để cải thiện độ phù hợp tiện ích. Hệ thống tạo một mẫu CSAT chuyên dụng có các nút để báo cáo và gửi dưới dạng Tiện ích; Meta vẫn có thể phân loại lại thành Tiếp thị dựa trên nội dung.",
+        "RESULT_LABEL": "Dự đoán danh mục của Meta",
+        "GUIDANCE_NOTE": "Đây chỉ là kiểm tra định hướng, không phải đảm bảo được Meta phê duyệt.",
+        "SUGGESTION_LABEL": "Đề xuất viết lại an toàn cho tiện ích",
+        "APPLY": "Sử dụng bản viết lại này",
+        "ERROR_MESSAGE": "Không thể phân tích tin nhắn. Vui lòng thử lại.",
         "CLASSIFICATION": {
-          "LIKELY_UTILITY": "Likely Utility",
-          "LIKELY_MARKETING": "Likely Marketing",
-          "UNCLEAR": "Needs clarification"
+          "LIKELY_UTILITY": "Có khả năng là Tiện ích",
+          "LIKELY_MARKETING": "Có khả năng là Tiếp thị",
+          "UNCLEAR": "Cần làm rõ"
         }
       },
       "SURVEY_RULE": {
-        "LABEL": "Survey rule",
-        "DESCRIPTION_PREFIX": "Send the survey if the conversation",
-        "DESCRIPTION_SUFFIX": "any of the labels",
+        "LABEL": "Quy tắc khảo sát",
+        "DESCRIPTION_PREFIX": "Gửi khảo sát nếu hội thoại",
+        "DESCRIPTION_SUFFIX": "bất kỳ nhãn nào",
         "OPERATOR": {
           "CONTAINS": "chứa",
           "DOES_NOT_CONTAINS": "không bao gồm"
         },
-        "SELECT_PLACEHOLDER": "select labels"
+        "SELECT_PLACEHOLDER": "chọn nhãn"
       },
-      "NOTE": "Note: CSAT surveys are sent only once per conversation",
-      "WHATSAPP_NOTE": "Note: When you save, the system creates a dedicated CSAT template in WhatsApp (used to capture rating and feedback in reports) and submits it as Utility for approval. Meta may still classify it as Marketing based on content. After approval, surveys are sent only once per conversation as per the survey rule.",
+      "NOTE": "Lưu ý: Khảo sát CSAT chỉ được gửi một lần cho mỗi hội thoại",
+      "WHATSAPP_NOTE": "Lưu ý: Khi bạn lưu, hệ thống sẽ tạo một mẫu CSAT chuyên dụng trong WhatsApp (dùng để thu thập xếp hạng và phản hồi trong báo cáo) và gửi dưới dạng Tiện ích để phê duyệt. Meta vẫn có thể phân loại là Tiếp thị dựa trên nội dung. Sau khi được phê duyệt, khảo sát chỉ được gửi một lần cho mỗi hội thoại theo quy tắc khảo sát.",
       "API": {
-        "SUCCESS_MESSAGE": "CSAT settings updated successfully",
-        "ERROR_MESSAGE": "We couldn't update CSAT settings. Please try again later."
+        "SUCCESS_MESSAGE": "Đã cập nhật cài đặt CSAT thành công",
+        "ERROR_MESSAGE": "Chúng tôi không thể cập nhật cài đặt CSAT. Vui lòng thử lại sau."
       }
     },
     "BUSINESS_HOURS": {
@@ -1083,11 +1155,11 @@
       "UPDATE": "Cập nhật tuỳ chỉnh giờ làm việc",
       "TOGGLE_AVAILABILITY": "Kích hoạt tính khả dụng của doanh nghiệp cho hộp thư đến này",
       "UNAVAILABLE_MESSAGE_LABEL": "Thông báo không có sẵn cho khách truy cập",
-      "TOGGLE_HELP": "Enabling business availability will show the available hours on live chat widget even if all the agents are offline. Outside available hours visitors can be warned with a message and a pre-chat form.",
+      "TOGGLE_HELP": "Bật tính khả dụng của doanh nghiệp sẽ hiển thị giờ khả dụng trên widget trò chuyện trực tiếp ngay cả khi tất cả agent đều ngoại tuyến. Ngoài giờ khả dụng, khách truy cập có thể được cảnh báo bằng một tin nhắn và biểu mẫu trước trò chuyện.",
       "DAY": {
         "DAY": "Ngày",
         "AVAILABILITY": "Khả dụng",
-        "HOURS": "Hours",
+        "HOURS": "Giờ",
         "ENABLE": "Kích hoạt tính khả dụng cho hôm nay",
         "UNAVAILABLE": "Không có sẵn",
         "VALIDATION_ERROR": "Giờ bắt đầu nên trước giờ đóng cửa.",
@@ -1101,7 +1173,7 @@
       "NOTE_TEXT": "Để bật chế độ SMTP, xin hãy cấu hình IMAP.",
       "UPDATE": "Cập nhật chi tiết IMAP",
       "TOGGLE_AVAILABILITY": "Kích hoạt cấu hình IMAP cho hộp thư đến này",
-      "TOGGLE_HELP": "Enabling IMAP will help the user to receive email",
+      "TOGGLE_HELP": "Bật IMAP sẽ giúp người dùng nhận email",
       "EDIT": {
         "SUCCESS_MESSAGE": "Tuỳ chỉnh IMAP được cập nhật thành công",
         "ERROR_MESSAGE": "Không thể cập nhật tuỳ chỉnh IMAP"
@@ -1111,8 +1183,8 @@
         "PLACE_HOLDER": "Địa chỉ (Ví dụ: imap.gmail.com)"
       },
       "PORT": {
-        "LABEL": "Port",
-        "PLACE_HOLDER": "Port"
+        "LABEL": "Cổng",
+        "PLACE_HOLDER": "Cổng"
       },
       "LOGIN": {
         "LABEL": "Đăng nhập",
@@ -1127,7 +1199,7 @@
     },
     "MICROSOFT": {
       "TITLE": "Microsoft",
-      "SUBTITLE": "Reauthorize your MICROSOFT account"
+      "SUBTITLE": "Cấp lại quyền cho tài khoản MICROSOFT của bạn"
     },
     "SMTP": {
       "TITLE": "STMP",
@@ -1144,8 +1216,8 @@
         "PLACE_HOLDER": "Địa chỉ (Ví dụ: smtp.gmail.com)"
       },
       "PORT": {
-        "LABEL": "Port",
-        "PLACE_HOLDER": "Port"
+        "LABEL": "Cổng",
+        "PLACE_HOLDER": "Cổng"
       },
       "LOGIN": {
         "LABEL": "Đăng nhập",
@@ -1197,12 +1269,12 @@
           "IN_A_DAY": "Trong một ngày"
         },
         "WIDGET_COLOR_LABEL": "Màu tiện ích",
-        "WIDGET_BUBBLE": "Bubble",
-        "WIDGET_BUBBLE_POSITION_LABEL": "Position:",
+        "WIDGET_BUBBLE": "Bong bóng",
+        "WIDGET_BUBBLE_POSITION_LABEL": "Vị trí:",
         "WIDGET_BUBBLE_TYPE_LABEL": "Kiểu:",
         "WIDGET_BUBBLE_LAUNCHER_TITLE": {
           "DEFAULT": "Trò chuyện với chúng tôi",
-          "LABEL": "Launcher Title",
+          "LABEL": "Tiêu đề launcher",
           "PLACE_HOLDER": "Trò chuyện với chúng tôi"
         },
         "UPDATE": {
@@ -1227,7 +1299,7 @@
       },
       "WIDGET_SCREEN": {
         "DEFAULT": "Mặc định",
-        "CHAT": "Chat mode"
+        "CHAT": "Chế độ trò chuyện"
       },
       "REPLY_TIME": {
         "IN_A_FEW_MINUTES": "Thường trả lời sau vài phút",
@@ -1252,15 +1324,15 @@
     "EMAIL_PROVIDERS": {
       "MICROSOFT": {
         "TITLE": "Microsoft",
-        "DESCRIPTION": "Connect with Microsoft"
+        "DESCRIPTION": "Kết nối với Microsoft"
       },
       "GOOGLE": {
         "TITLE": "Google",
-        "DESCRIPTION": "Connect with Google"
+        "DESCRIPTION": "Kết nối với Google"
       },
       "OTHER_PROVIDERS": {
-        "TITLE": "Other Providers",
-        "DESCRIPTION": "Connect with Other Providers"
+        "TITLE": "Nhà cung cấp khác",
+        "DESCRIPTION": "Kết nối với nhà cung cấp khác"
       }
     },
     "CHANNELS": {
@@ -1276,7 +1348,7 @@
       "API": "Kênh API",
       "INSTAGRAM": "Instagram",
       "TIKTOK": "TikTok",
-      "VOICE": "Voice"
+      "VOICE": "Thoại"
     }
   }
 }

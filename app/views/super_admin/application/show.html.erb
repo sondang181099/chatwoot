@@ -16,7 +16,7 @@ as well as a link to its edit page.
 [1]: http://www.rubydoc.info/gems/administrate/Administrate/Page/Show
 %>
 
-<% content_for(:title) { t("administrate.actions.show_resource", name: page.page_title) } %>
+<% content_for(:title) { "Xem #{page.page_title}" } %>
 
 <header class="main-content__header">
   <h1 class="main-content__page-title">
@@ -25,17 +25,17 @@ as well as a link to its edit page.
 
   <div>
     <%= link_to(
-      "Edit",
+      "Sửa",
       [:edit, namespace, page.resource],
       class: "button",
     ) if accessible_action?(page.resource, :edit) %>
 
     <%= link_to(
-      t("administrate.actions.destroy"),
+      "Xóa",
       [namespace, page.resource],
       class: "button button--danger",
       method: :delete,
-      data: { confirm: t("administrate.actions.confirm") }
+      data: { confirm: "Bạn chắc chắn muốn xóa?" }
     ) if accessible_action?(page.resource, :destroy) %>
   </div>
 </header>

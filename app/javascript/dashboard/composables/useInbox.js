@@ -75,6 +75,10 @@ export const useInbox = (inboxId = null) => {
     return channelType.value === INBOX_TYPES.LINE;
   });
 
+  const isAZaloChannel = computed(() => {
+    return channelType.value === INBOX_TYPES.ZALO;
+  });
+
   const isAnEmailChannel = computed(() => {
     return channelType.value === INBOX_TYPES.EMAIL;
   });
@@ -146,6 +150,7 @@ export const useInbox = (inboxId = null) => {
     inbox,
     isAFacebookInbox,
     isALineChannel,
+    isAZaloChannel,
     isAPIInbox,
     isASmsInbox,
     isATelegramChannel,

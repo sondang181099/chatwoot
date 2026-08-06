@@ -59,6 +59,9 @@ export default {
     isALineChannel() {
       return this.channelType === INBOX_TYPES.LINE;
     },
+    isAZaloChannel() {
+      return this.channelType === INBOX_TYPES.ZALO;
+    },
     voiceCallEnabled() {
       return isVoiceCallEnabled(this.inbox);
     },

@@ -138,6 +138,10 @@ class Inbox < ApplicationRecord
     channel_type == 'Channel::Tiktok'
   end
 
+  def zalo?
+    channel_type == 'Channel::Zalo'
+  end
+
   def web_widget?
     channel_type == 'Channel::WebWidget'
   end
@@ -198,6 +202,8 @@ class Inbox < ApplicationRecord
       "#{ENV.fetch('FRONTEND_URL', nil)}/webhooks/sms/#{channel.phone_number.delete_prefix('+')}"
     when 'Channel::Line'
       "#{ENV.fetch('FRONTEND_URL', nil)}/webhooks/line/#{channel.line_channel_id}"
+    when 'Channel::Zalo'
+      "#{ENV.fetch('FRONTEND_URL', nil)}/webhooks/zalo/#{channel.oa_id}"
     when 'Channel::Whatsapp'
       "#{ENV.fetch('FRONTEND_URL', nil)}/webhooks/whatsapp/#{channel.phone_number}"
     end

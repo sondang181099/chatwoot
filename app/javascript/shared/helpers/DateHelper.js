@@ -3,10 +3,11 @@ import format from 'date-fns/format';
 import isToday from 'date-fns/isToday';
 import isYesterday from 'date-fns/isYesterday';
 import { endOfDay, getUnixTime, startOfDay } from 'date-fns';
+import { getDateFnsLocale } from './dateLocaleHelper';
 
 export const formatUnixDate = (date, dateFormat = 'MMM dd, yyyy') => {
   const unixDate = fromUnixTime(date);
-  return format(unixDate, dateFormat);
+  return format(unixDate, dateFormat, { locale: getDateFnsLocale() });
 };
 
 export const formatDate = ({ date, todayText, yesterdayText }) => {

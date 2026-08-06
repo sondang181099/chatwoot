@@ -7,6 +7,7 @@ export const DIALOG_CHANNELS = [
   CHANNEL_TYPES.FACEBOOK,
   CHANNEL_TYPES.TELEGRAM,
   CHANNEL_TYPES.LINE,
+  CHANNEL_TYPES.ZALO,
 ];
 
 // Suggested channels (in priority order) to offer as rows when nothing is
@@ -19,6 +20,7 @@ export const DEFAULT_CHANNEL_TYPES = [
   CHANNEL_TYPES.INSTAGRAM,
   CHANNEL_TYPES.TELEGRAM,
   CHANNEL_TYPES.LINE,
+  CHANNEL_TYPES.ZALO,
 ];
 
 // Channels offered in the onboarding "View all" dialog. `inbox` is a stub shaped
@@ -67,6 +69,12 @@ export const CHANNEL_LIST = [
     type: 'line',
     labelKey: 'INBOX_MGMT.ADD.AUTH.CHANNEL.LINE.TITLE',
     inbox: { channel_type: 'Channel::Line' },
+    form: true,
+  },
+  {
+    type: 'zalo',
+    labelKey: 'INBOX_MGMT.ADD.AUTH.CHANNEL.ZALO.TITLE',
+    inbox: { channel_type: 'Channel::Zalo' },
     form: true,
   },
   // Email channels (including Gmail/Outlook OAuth) are set up later in-app for
@@ -127,6 +135,7 @@ const SOCIAL_PLATFORM_TYPES = [
   'whatsapp',
   'facebook',
   'line',
+  'zalo',
   'instagram',
   'telegram',
   'tiktok',

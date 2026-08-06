@@ -130,6 +130,12 @@ json.provider resource.channel.try(:provider)
 ## Telegram Attributes
 json.bot_name resource.channel.try(:bot_name) if resource.telegram?
 
+## Zalo Attributes
+if resource.zalo?
+  json.oa_id resource.channel.try(:oa_id)
+  json.oa_name resource.channel.try(:oa_name)
+end
+
 ### WhatsApp Channel
 if resource.whatsapp?
   json.message_templates resource.channel.try(:message_templates)

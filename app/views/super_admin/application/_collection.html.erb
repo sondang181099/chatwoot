@@ -74,7 +74,7 @@ to display a collection of resources in an HTML table.
 
         <% if existing_action? collection_presenter.resource_name, :edit %>
           <td><%= link_to(
-            t("administrate.actions.edit"),
+            "Sửa",
             [:edit, namespace, resource],
             class: "action-edit",
           ) if authorized_action? resource, :edit%></td>
@@ -82,11 +82,11 @@ to display a collection of resources in an HTML table.
 
         <% if existing_action? collection_presenter.resource_name, :destroy %>
           <td><%= link_to(
-            t("administrate.actions.destroy"),
+            "Xóa",
             [namespace, resource],
             class: "text-color-red",
             method: :delete,
-            data: { confirm: t("administrate.actions.confirm") }
+            data: { confirm: "Bạn chắc chắn muốn xóa?" }
           ) if authorized_action? resource, :destroy %></td>
         <% end %>
       </tr>

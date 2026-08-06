@@ -85,7 +85,7 @@ const defaulSpanRender = cellProps =>
   );
 
 const columnHelper = createColumnHelper();
-const columns = [
+const columns = computed(() => [
   columnHelper.accessor('agent', {
     header: t('OVERVIEW_REPORTS.AGENT_CONVERSATIONS.TABLE_HEADER.AGENT'),
     cell: cellProps => h(AgentCell, cellProps),
@@ -102,13 +102,15 @@ const columns = [
     cell: defaulSpanRender,
     size: 100,
   }),
-];
+]);
 
 const table = useVueTable({
   get data() {
     return tableData.value;
   },
-  columns,
+  get columns() {
+    return columns.value;
+  },
   enableSorting: false,
   getCoreRowModel: getCoreRowModel(),
   getPaginationRowModel: getPaginationRowModel(),

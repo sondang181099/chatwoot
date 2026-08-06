@@ -5,6 +5,7 @@ import {
   getIntlDateFormatForLocale,
   CALENDAR_TYPES,
 } from '../helpers/DatePickerHelper';
+import { getIntlLocale } from 'shared/helpers/dateLocaleHelper';
 
 const props = defineProps({
   calendarType: {
@@ -23,7 +24,7 @@ const { START_CALENDAR, END_CALENDAR } = CALENDAR_TYPES;
 const dateFormat = computed(() => getIntlDateFormatForLocale()?.toUpperCase());
 
 const localDateValue = computed({
-  get: () => props.dateValue?.toLocaleDateString(navigator.language) || '',
+  get: () => props.dateValue?.toLocaleDateString(getIntlLocale()) || '',
   set: newValue => {
     const format = getIntlDateFormatForLocale();
     const parsedDate = parse(newValue, format, new Date());

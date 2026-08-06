@@ -109,6 +109,7 @@ module Api::V1::InboxesHelper
       'api' => Current.account.api_channels,
       'email' => Current.account.email_channels,
       'line' => Current.account.line_channels,
+      'zalo' => Current.account.zalo_channels,
       'telegram' => Current.account.telegram_channels,
       'whatsapp' => Current.account.whatsapp_channels,
       'sms' => Current.account.sms_channels

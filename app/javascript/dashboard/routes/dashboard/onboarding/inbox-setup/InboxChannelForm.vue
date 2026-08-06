@@ -72,6 +72,29 @@ const FORMS = {
       channel: { type: 'telegram', bot_token: values.botToken },
     }),
   },
+  zalo: {
+    fields: [
+      {
+        key: 'oaId',
+        label: t('INBOX_MGMT.ADD.ZALO_CHANNEL.OA_ID.LABEL'),
+        placeholder: t('INBOX_MGMT.ADD.ZALO_CHANNEL.OA_ID.PLACEHOLDER'),
+      },
+      {
+        key: 'oaName',
+        label: t('INBOX_MGMT.ADD.ZALO_CHANNEL.OA_NAME.LABEL'),
+        placeholder: t('INBOX_MGMT.ADD.ZALO_CHANNEL.OA_NAME.PLACEHOLDER'),
+      },
+    ],
+    errorMessage: t('INBOX_MGMT.ADD.ZALO_CHANNEL.API.ERROR_MESSAGE'),
+    buildPayload: values => ({
+      name: t(props.channel.labelKey),
+      channel: {
+        type: 'zalo',
+        oa_id: values.oaId,
+        oa_name: values.oaName,
+      },
+    }),
+  },
 };
 
 const config = FORMS[props.channel.type];

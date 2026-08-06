@@ -1,5 +1,6 @@
 <script setup>
 import { format, fromUnixTime } from 'date-fns';
+import { getDateFnsLocale } from 'shared/helpers/dateLocaleHelper';
 
 defineProps({
   label: {
@@ -12,7 +13,9 @@ defineProps({
   },
 });
 const formatDate = timestamp =>
-  format(fromUnixTime(timestamp), 'MMM dd, yyyy, hh:mm a');
+  format(fromUnixTime(timestamp), 'MMM dd, yyyy, hh:mm a', {
+    locale: getDateFnsLocale(),
+  });
 </script>
 
 <template>

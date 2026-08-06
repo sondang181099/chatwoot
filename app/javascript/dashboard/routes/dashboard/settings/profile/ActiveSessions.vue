@@ -2,6 +2,7 @@
 import { ref, onMounted } from 'vue';
 import { useI18n } from 'vue-i18n';
 import { formatDistanceToNow, parseISO } from 'date-fns';
+import { getDateFnsLocale } from 'shared/helpers/dateLocaleHelper';
 import { useAlert } from 'dashboard/composables';
 import authAPI from 'dashboard/api/auth';
 import AnalyticsHelper from 'dashboard/helper/AnalyticsHelper';
@@ -15,7 +16,10 @@ const loading = ref(false);
 
 const relativeTime = dateStr => {
   if (!dateStr) return '';
-  return formatDistanceToNow(parseISO(dateStr), { addSuffix: true });
+  return formatDistanceToNow(parseISO(dateStr), {
+    addSuffix: true,
+    locale: getDateFnsLocale(),
+  });
 };
 
 const isUnknown = val => !val || val === 'Unknown' || val === 'Unknown Browser';

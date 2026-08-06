@@ -10,6 +10,7 @@ const inboxes = [
   { name: 'Messenger', channel_type: 'Channel::FacebookPage' },
   { name: 'Instagram', channel_type: 'Channel::Instagram' },
   { name: 'Line', channel_type: 'Channel::Line' },
+  { name: 'Zalo', channel_type: 'Channel::Zalo' },
   { name: 'Telegram', channel_type: 'Channel::Telegram' },
   { name: 'WhatsApp', channel_type: 'Channel::Whatsapp' },
   { name: 'TikTok', channel_type: 'Channel::Tiktok' },

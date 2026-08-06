@@ -4,6 +4,7 @@ import { useReportMetrics } from 'dashboard/composables/useReportMetrics';
 import { GROUP_BY_FILTER, METRIC_CHART } from './constants';
 import fromUnixTime from 'date-fns/fromUnixTime';
 import format from 'date-fns/format';
+import { getDateFnsLocale } from 'shared/helpers/dateLocaleHelper';
 import { formatTime } from '@chatwoot/utils';
 import { useAlert } from 'dashboard/composables';
 import ChartStats from './components/ChartElements/ChartStats.vue';
@@ -116,18 +117,23 @@ export default {
           const last_day = first_day + 6;
           const week_first_date = new Date(week_date.setDate(first_day));
           const week_last_date = new Date(week_date.setDate(last_day));
-          return `${format(week_first_date, 'dd-MMM')} - ${format(
-            week_last_date,
-            'dd-MMM'
-          )}`;
+          return `${format(week_first_date, 'dd-MMM', {
+            locale: getDateFnsLocale(),
+          })} - ${format(week_last_date, 'dd-MMM', {
+            locale: getDateFnsLocale(),
+          })}`;
         }
         if (this.groupBy?.period === GROUP_BY_FILTER[3].period) {
-          return format(fromUnixTime(element.timestamp), 'MMM-yyyy');
+          return format(fromUnixTime(element.timestamp), 'MMM-yyyy', {
+            locale: getDateFnsLocale(),
+          });
         }
         if (this.groupBy?.period === GROUP_BY_FILTER[4].period) {
           return format(fromUnixTime(element.timestamp), 'yyyy');
         }
-        return format(fromUnixTime(element.timestamp), 'dd-MMM');
+        return format(fromUnixTime(element.timestamp), 'dd-MMM', {
+          locale: getDateFnsLocale(),
+        });
       });
       const datasets = METRIC_CHART[metric.KEY].datasets.map(dataset => {
         switch (dataset.type) {

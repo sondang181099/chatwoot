@@ -2,6 +2,7 @@
 import { computed } from 'vue';
 import { dateRanges } from '../helpers/DatePickerHelper';
 import { format, isSameYear, isValid } from 'date-fns';
+import { getDateFnsLocale } from 'shared/helpers/dateLocaleHelper';
 import Icon from 'dashboard/components-next/icon/Icon.vue';
 import NextButton from 'dashboard/components-next/button/Button.vue';
 
@@ -40,11 +41,11 @@ const formatDateRange = computed(() => {
 
   // Always show years when crossing year boundaries
   if (crossesYears) {
-    return `${format(startDate, 'MMM d, yyyy')} - ${format(endDate, 'MMM d, yyyy')}`;
+    return `${format(startDate, 'MMM d, yyyy', { locale: getDateFnsLocale() })} - ${format(endDate, 'MMM d, yyyy', { locale: getDateFnsLocale() })}`;
   }
 
   // For same year, always show the year for clarity
-  return `${format(startDate, 'MMM d')} - ${format(endDate, 'MMM d, yyyy')}`;
+  return `${format(startDate, 'MMM d', { locale: getDateFnsLocale() })} - ${format(endDate, 'MMM d, yyyy', { locale: getDateFnsLocale() })}`;
 });
 
 const activeDateRange = computed(

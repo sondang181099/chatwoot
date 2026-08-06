@@ -10,6 +10,7 @@ import { useMessageFormatter } from 'shared/composables/useMessageFormatter';
 import { getSurveyDetails, updateSurvey } from 'survey/api/survey';
 
 import { CSAT_DISPLAY_TYPES } from 'shared/constants/messages';
+import { setDateFnsLocale } from 'shared/helpers/dateLocaleHelper';
 
 export default {
   name: 'Response',
@@ -154,6 +155,7 @@ export default {
     },
     setLocale(locale) {
       this.$root.$i18n.locale = locale || 'en';
+      setDateFnsLocale(locale || 'en');
     },
   },
 };
@@ -174,7 +176,7 @@ export default {
       class="flex flex-col w-full h-full bg-n-solid-1 rounded-lg border border-solid border-n-weak shadow-md lg:w-2/5 lg:h-auto"
     >
       <div class="w-full px-12 pt-12 pb-6 m-auto my-0">
-        <img v-if="logo" :src="logo" alt="Chatwoot logo" class="mb-6 logo" />
+        <img v-if="logo" :src="logo" alt="Cyberchat logo" class="mb-6 logo" />
         <div
           v-if="!isRatingSubmitted"
           v-dompurify-html="formattedMessageContent"

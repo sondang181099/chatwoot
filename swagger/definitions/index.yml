@@ -157,6 +157,8 @@ inbox_create_email_channel_payload:
   $ref: ./request/inbox/channels/create_email_channel_payload.yml
 inbox_create_line_channel_payload:
   $ref: ./request/inbox/channels/create_line_channel_payload.yml
+inbox_create_zalo_channel_payload:
+  $ref: ./request/inbox/channels/create_zalo_channel_payload.yml
 inbox_create_telegram_channel_payload:
   $ref: ./request/inbox/channels/create_telegram_channel_payload.yml
 inbox_create_whatsapp_channel_payload:
@@ -171,6 +173,8 @@ inbox_update_email_channel_payload:
   $ref: ./request/inbox/channels/update_email_channel_payload.yml
 inbox_update_line_channel_payload:
   $ref: ./request/inbox/channels/update_line_channel_payload.yml
+inbox_update_zalo_channel_payload:
+  $ref: ./request/inbox/channels/update_zalo_channel_payload.yml
 inbox_update_telegram_channel_payload:
   $ref: ./request/inbox/channels/update_telegram_channel_payload.yml
 inbox_update_whatsapp_channel_payload:

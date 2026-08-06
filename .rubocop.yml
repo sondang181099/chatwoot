@@ -18,6 +18,8 @@ Metrics/ClassLength:
   Exclude:
     - 'app/models/message.rb'
     - 'app/models/conversation.rb'
+    - 'app/models/inbox.rb'
+    - 'app/controllers/api/v1/accounts/inboxes_controller.rb'
 
 Metrics/MethodLength:
   Max: 19

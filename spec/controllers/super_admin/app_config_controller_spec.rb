@@ -12,6 +12,10 @@ RSpec.describe 'Super Admin Application Config API', type: :request do
     end
 
     context 'when it is an authenticated super admin' do
+      before do
+        InstallationConfig.where(name: 'FB_APP_ID').delete_all
+      end
+
       let!(:config) { create(:installation_config, { name: 'FB_APP_ID', value: 'TESTVALUE' }) }
 
       it 'shows the app_config page' do
@@ -32,6 +36,10 @@ RSpec.describe 'Super Admin Application Config API', type: :request do
     end
 
     context 'when it is an aunthenticated super admin' do
+      before do
+        InstallationConfig.where(name: %w[FB_APP_ID CAPTAIN_OPEN_AI_ENDPOINT ZALO_APP_ID ZALO_ACCESS_TOKEN]).delete_all
+      end
+
       it 'shows the app_config page' do
         sign_in(super_admin, scope: :super_admin)
         post '/super_admin/app_config?config=facebook', params: { app_config: { FB_APP_ID: 'FB_APP_ID' } }
@@ -55,6 +63,23 @@ RSpec.describe 'Super Admin Application Config API', type: :request do
         expect(flash[:success]).to be_present
         expect(flash[:alert]).to be_blank
         expect(flash[:notice]).to be_blank
+      end
+
+      it 'shows the zalo app_config page' do
+        sign_in(super_admin, scope: :super_admin)
+        get '/super_admin/app_config?config=zalo'
+        expect(response).to have_http_status(:success)
+      end
+
+      it 'updates zalo configs' do
+        sign_in(super_admin, scope: :super_admin)
+        post '/super_admin/app_config?config=zalo', params: { app_config: { ZALO_APP_ID: 'ZALO_APP_ID', ZALO_ACCESS_TOKEN: 'ZALO_TOKEN' } }
+
+        expect(response).to have_http_status(:found)
+        expect(response).to redirect_to(super_admin_settings_path)
+
+        config = GlobalConfig.get('ZALO_APP_ID')
+        expect(config['ZALO_APP_ID']).to eq('ZALO_APP_ID')
       end
     end
   end

@@ -11,6 +11,7 @@ const channelTypeIconMap = {
   'Channel::Email': 'i-woot-mail',
   'Channel::FacebookPage': 'i-woot-messenger',
   'Channel::Line': 'i-woot-line',
+  'Channel::Zalo': 'i-woot-zalo',
   'Channel::Sms': 'i-woot-sms',
   'Channel::Telegram': 'i-woot-telegram',
   'Channel::TwilioSms': 'i-woot-sms',

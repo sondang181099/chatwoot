@@ -18,17 +18,19 @@ import {
   isSameDay,
   isWithinInterval,
 } from 'date-fns';
+import { getDateFnsLocale, getIntlLocale } from 'shared/helpers/dateLocaleHelper';
 
 // Constants for calendar and date ranges
-export const calendarWeeks = [
-  { id: 1, label: 'M' },
-  { id: 2, label: 'T' },
-  { id: 3, label: 'W' },
-  { id: 4, label: 'T' },
-  { id: 5, label: 'F' },
-  { id: 6, label: 'S' },
-  { id: 7, label: 'S' },
-];
+const WEEK_START_REFERENCE = new Date(2021, 0, 4); // a Monday
+
+export const getCalendarWeekLabels = () => {
+  const start = startOfWeek(WEEK_START_REFERENCE, { weekStartsOn: 1 });
+  const days = eachDayOfInterval({ start, end: addDays(start, 6) });
+  return days.map(day => ({
+    id: day.getDay() === 0 ? 7 : day.getDay(),
+    label: format(day, 'EEEEE', { locale: getDateFnsLocale() }),
+  }));
+};
 
 export const dateRanges = [
   { label: 'DATE_PICKER.DATE_RANGE_OPTIONS.LAST_7_DAYS', value: 'last7days' },
@@ -82,7 +84,8 @@ export const CALENDAR_PERIODS = {
 };
 
 // Utility functions for date operations
-export const monthName = currentDate => format(currentDate, 'MMMM');
+export const monthName = currentDate =>
+  format(currentDate, 'MMMM', { locale: getDateFnsLocale() });
 export const yearName = currentDate => format(currentDate, 'yyyy');
 
 export const getIntlDateFormatForLocale = () => {
@@ -90,9 +93,7 @@ export const getIntlDateFormatForLocale = () => {
   const month = 12;
   const day = 15;
   const date = new Date(year, month - 1, day);
-  const formattedDate = new Intl.DateTimeFormat(navigator.language).format(
-    date
-  );
+  const formattedDate = new Intl.DateTimeFormat(getIntlLocale()).format(date);
   return formattedDate
     .replace(`${year}`, 'yyyy')
     .replace(`${month}`, 'MM')

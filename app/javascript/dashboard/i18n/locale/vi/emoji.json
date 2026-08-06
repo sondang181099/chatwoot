@@ -1,35 +1,35 @@
 {
   "EMOJI": {
-    "PLACEHOLDER": "Search emojis",
-    "NOT_FOUND": "No emoji match your search",
+    "PLACEHOLDER": "Tìm kiếm emoji",
+    "NOT_FOUND": "Không có emoji nào khớp với tìm kiếm của bạn",
     "REMOVE": "Xoá"
   },
   "EMOJI_ICON_PICKER": {
     "TABS": {
-      "ICONS": "Icons",
+      "ICONS": "Biểu tượng",
       "EMOJIS": "Emojis"
     },
-    "SEARCH_EMOJI": "Search emoji…",
-    "SEARCH_ICON": "Search icons…",
-    "FREQUENTLY_USED": "Frequently used",
-    "NO_EMOJI": "No emoji match your search",
-    "NO_ICON": "No icons match your search",
+    "SEARCH_EMOJI": "Tìm kiếm emoji…",
+    "SEARCH_ICON": "Tìm kiếm biểu tượng…",
+    "FREQUENTLY_USED": "Sử dụng thường xuyên",
+    "NO_EMOJI": "Không có emoji nào khớp với tìm kiếm của bạn",
+    "NO_ICON": "Không có biểu tượng nào khớp với tìm kiếm của bạn",
     "REMOVE": "Xoá",
     "STYLE": {
-      "OUTLINE": "Outline icons",
-      "FILLED": "Filled icons"
+      "OUTLINE": "Biểu tượng dạng đường viền",
+      "FILLED": "Biểu tượng được tô đậm"
     },
     "COLORS": {
-      "SLATE": "Slate",
-      "RED": "Red",
-      "ORANGE": "Orange",
-      "AMBER": "Amber",
-      "GREEN": "Green",
-      "TEAL": "Teal",
-      "BLUE": "Blue",
-      "INDIGO": "Indigo",
-      "VIOLET": "Violet",
-      "PINK": "Pink"
+      "SLATE": "Xám đá phiến",
+      "RED": "Đỏ",
+      "ORANGE": "Cam",
+      "AMBER": "Hổ phách",
+      "GREEN": "Xanh lá cây",
+      "TEAL": "Xanh mòng két",
+      "BLUE": "Xanh dương",
+      "INDIGO": "Chàm",
+      "VIOLET": "Tím",
+      "PINK": "Hồng"
     }
   }
 }

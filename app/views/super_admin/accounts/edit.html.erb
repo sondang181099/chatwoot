@@ -1,4 +1,4 @@
-<% content_for(:title) { t("administrate.actions.edit_resource", name: page.page_title) } %>
+<% content_for(:title) { "Sửa #{page.page_title}" } %>
 
 <header class="main-content__header">
   <h1 class="main-content__page-title">
@@ -7,7 +7,7 @@
 
   <div>
     <%= link_to(
-          t("administrate.actions.show_resource", name: page.page_title),
+          "Xem #{page.page_title}",
           [namespace, page.resource],
           class: "button"
         ) if accessible_action?(page.resource, :show) %>

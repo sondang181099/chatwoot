@@ -9,10 +9,16 @@ class SuperAdmin::ApplicationController < Administrate::ApplicationController
   include ActionView::Context
   include SuperAdmin::NavigationHelper
 
-  helper_method :render_vue_component, :settings_open?, :settings_pages
+  helper_method :render_vue_component, :settings_open?, :settings_pages, :display_resource_name
   # authenticiation done via devise : SuperAdmin Model
   before_action :authenticate_super_admin!
 
+  # Overrides Administrate's application_title (which defaults to the Rails
+  # module name "Chatwoot") so the super admin tab title uses the installation name.
+  helper_method :application_title
+  def application_title
+    GlobalConfig.get_value('INSTALLATION_NAME') || 'Chatwoot'
+  end
   # Override this value to specify the number of elements to display at a time
   # on index pages. Defaults to 20.
   # def records_per_page
@@ -41,7 +47,7 @@ class SuperAdmin::ApplicationController < Administrate::ApplicationController
 
   def invalid_action_perfomed
     # rubocop:disable Rails/I18nLocaleTexts
-    flash[:error] = 'Invalid action performed'
+    flash[:error] = 'Hành động không hợp lệ'
     # rubocop:enable Rails/I18nLocaleTexts
     redirect_back(fallback_location: root_path)
   end

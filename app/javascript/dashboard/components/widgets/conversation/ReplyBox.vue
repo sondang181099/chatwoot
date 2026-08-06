@@ -301,6 +301,7 @@ export default {
         this.isASmsInbox ||
         this.isATelegramChannel ||
         this.isALineChannel ||
+        this.isAZaloChannel ||
         this.isAnInstagramChannel ||
         (this.isATiktokChannel && tiktokAttachmentSupported)
       );

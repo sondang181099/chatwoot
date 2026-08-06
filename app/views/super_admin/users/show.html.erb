@@ -16,7 +16,7 @@ as well as a link to its edit page.
 [1]: http://www.rubydoc.info/gems/administrate/Administrate/Page/Show
 %>
 
-<% content_for(:title) { t("administrate.actions.show_resource", name: page.page_title) } %>
+<% content_for(:title) { "Xem #{page.page_title}" } %>
 
 <header class="main-content__header" role="banner">
   <h1 class="main-content__page-title">
@@ -25,7 +25,7 @@ as well as a link to its edit page.
 
   <div>
     <%= link_to(
-            t("administrate.actions.edit"),
+            "Sửa",
             [:edit, namespace,  page.resource.becomes(User)],
             class: "button",
           ) if authorized_action? page.resource, :edit %>
@@ -58,7 +58,7 @@ as well as a link to its edit page.
     <dd class="attribute-data attribute-data--string">
       <% mfa_enabled = page.resource.mfa_enabled? %>
       <span class="<%= mfa_enabled ? 'bg-green-100/70 text-green-800' : 'bg-slate-100 text-slate-700' %> inline-flex items-center px-2 h-4 leading-4 rounded-xl text-xxs font-medium">
-        <%= mfa_enabled ? 'Enabled' : 'Disabled' %>
+        <%= mfa_enabled ? 'Đã bật' : 'Đã tắt' %>
       </span>
     </dd>
   </dl>

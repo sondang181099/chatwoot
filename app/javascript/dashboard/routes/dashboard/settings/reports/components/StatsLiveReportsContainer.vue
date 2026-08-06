@@ -82,9 +82,9 @@ onMounted(() => {
       class="flex-1 w-full max-w-full md:w-[65%] md:max-w-[65%] conversation-metric"
     >
       <MetricCard
-        :header="t(`${accounti18nKey}.HEADER`)"
+        :header="$t(`${accounti18nKey}.HEADER`)"
         :is-loading="uiFlags.isFetchingAccountConversationMetric"
-        :loading-message="t(`${accounti18nKey}.LOADING_MESSAGE`)"
+        :loading-message="$t(`${accounti18nKey}.LOADING_MESSAGE`)"
       >
         <template v-if="teams.length" #control>
           <div

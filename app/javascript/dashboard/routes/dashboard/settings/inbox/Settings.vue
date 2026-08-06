@@ -203,6 +203,7 @@ export default {
       if (
         this.isATwilioChannel ||
         this.isALineChannel ||
+        this.isAZaloChannel ||
         this.isAPIInbox ||
         (this.isAnEmailChannel && !this.inbox.provider) ||
         this.shouldShowWhatsAppConfiguration ||
@@ -319,6 +320,7 @@ export default {
         this.isAPIInbox ||
         this.isAnInstagramChannel ||
         this.isALineChannel ||
+        this.isAZaloChannel ||
         this.isATiktokChannel ||
         this.isATelegramChannel
       );

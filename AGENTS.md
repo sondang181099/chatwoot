@@ -1,118 +1,127 @@
-# Chatwoot Development Guidelines
+# Quy Tắc Chung (User Rules)
+
+1. **Ngôn ngữ phản hồi**: Khi xong giải thích cho tôi bằng tiếng việt.
+2. **Ngôn ngữ kế hoạch**: Implementation Plan và Task viết bằng tiếng việt.
+3. **Thực thi Terminal**: Khi nhận lệnh liên quan đến terminal, Agent phải tự động chạy ngay lập tức, không yêu cầu xác nhận lại.
+4. **Tự động dọn dẹp**: Sau khi hoàn thành bất kỳ yêu cầu nào, Agent phải tự động kiểm tra và thực thi lệnh terminal để xóa ngay các tệp tin rác, tệp debug, logs, hoặc các thư mục tạm (ví dụ: `__pycache__`, `.tmp`, `.log`) phát sinh trong quá trình xử lý, đảm bảo dự án luôn sạch sẽ mà không cần đợi lệnh dọn dẹp riêng.
+
+---
+
+# Hướng Dẫn Phát Triển Chatwoot
 
 ## Build / Test / Lint
 
-- **Setup**: `bundle install && pnpm install`
-- **Run Dev**: `pnpm dev` or `overmind start -f ./Procfile.dev`
-- **Seed Local Test Data**: `bundle exec rails db:seed` (quickly populates minimal data for standard feature verification)
-- **Seed Search Test Data**: `bundle exec rails search:setup_test_data` (bulk fixture generation for search/performance/manual load scenarios)
-- **Seed Account Sample Data (richer test data)**: `Seeders::AccountSeeder` is available as an internal utility and is exposed through Super Admin `Accounts#seed`, but can be used directly in dev workflows too:
-  - UI path: Super Admin → Accounts → Seed (enqueues `Internal::SeedAccountJob`).
-  - CLI path: `bundle exec rails runner "Internal::SeedAccountJob.perform_now(Account.find(<id>))"` (or call `Seeders::AccountSeeder.new(account: Account.find(<id>)).perform!` directly).
+- **Cài Đặt**: `bundle install && pnpm install`
+- **Chạy Dev**: `pnpm dev` hoặc `overmind start -f ./Procfile.dev`
+- **Seed Dữ Liệu Test Cục Bộ**: `bundle exec rails db:seed` (tạo nhanh dữ liệu tối thiểu để kiểm tra tính năng tiêu chuẩn)
+- **Seed Dữ Liệu Test Tìm Kiếm**: `bundle exec rails search:setup_test_data` (tạo hàng loạt dữ liệu mẫu cho các kịch bản tìm kiếm/hiệu năng/tải thủ công)
+- **Seed Dữ Liệu Mẫu Cho Account (dữ liệu test phong phú hơn)**: `Seeders::AccountSeeder` có sẵn dưới dạng tiện ích nội bộ và được cung cấp qua Super Admin `Accounts#seed`, nhưng cũng có thể dùng trực tiếp trong quy trình dev:
+  - Đường dẫn UI: Super Admin → Accounts → Seed (đẩy vào hàng đợi `Internal::SeedAccountJob`).
+  - Đường dẫn CLI: `bundle exec rails runner "Internal::SeedAccountJob.perform_now(Account.find(<id>))"` (hoặc gọi trực tiếp `Seeders::AccountSeeder.new(account: Account.find(<id>)).perform!`).
 - **Lint JS/Vue**: `pnpm eslint` / `pnpm eslint:fix`
 - **Lint Ruby**: `bundle exec rubocop -a`
-- **Test JS**: `pnpm test` or `pnpm test:watch`
+- **Test JS**: `pnpm test` hoặc `pnpm test:watch`
 - **Test Ruby**: `bundle exec rspec spec/path/to/file_spec.rb`
-- **Single Test**: `bundle exec rspec spec/path/to/file_spec.rb:LINE_NUMBER`
-- **Run Project**: `overmind start -f Procfile.dev`
-- **Ruby Version**: Manage Ruby via `rbenv` and install the version listed in `.ruby-version` (e.g., `rbenv install $(cat .ruby-version)`)
-- **rbenv setup**: Before running any `bundle` or `rspec` commands, init rbenv in your shell (`eval "$(rbenv init -)"`) so the correct Ruby/Bundler versions are used
-- Always prefer `bundle exec` for Ruby CLI tasks (rspec, rake, rubocop, etc.)
+- **Test Đơn Lẻ**: `bundle exec rspec spec/path/to/file_spec.rb:LINE_NUMBER`
+- **Chạy Dự Án**: `overmind start -f Procfile.dev`
+- **Phiên Bản Ruby**: Quản lý Ruby qua `rbenv` và cài đặt phiên bản được liệt kê trong `.ruby-version` (vd: `rbenv install $(cat .ruby-version)`)
+- **Thiết lập rbenv**: Trước khi chạy bất kỳ lệnh `bundle` hoặc `rspec` nào, khởi tạo rbenv trong shell (`eval "$(rbenv init -)"`) để đảm bảo dùng đúng phiên bản Ruby/Bundler
+- Luôn ưu tiên dùng `bundle exec` cho các tác vụ Ruby CLI (rspec, rake, rubocop, v.v.)
 
-## Code Style
+## Phong Cách Code
 
-- **Ruby**: Follow RuboCop rules (150 character max line length)
-- **Vue/JS**: Use ESLint (Airbnb base + Vue 3 recommended)
-- **Vue Components**: Use PascalCase
-- **Events**: Use camelCase
-- **I18n**: No bare strings in templates; use i18n
-- **Error Handling**: Use custom exceptions (`lib/custom_exceptions/`)
-- **Models**: Validate presence/uniqueness, add proper indexes
-- **Type Safety**: Use PropTypes in Vue, strong params in Rails
-- **Naming**: Use clear, descriptive names with consistent casing
-- **Vue API**: Always use Composition API with `<script setup>` at the top
+- **Ruby**: Tuân thủ quy tắc RuboCop (độ dài dòng tối đa 150 ký tự)
+- **Vue/JS**: Sử dụng ESLint (Airbnb base + Vue 3 recommended)
+- **Vue Components**: Dùng PascalCase
+- **Events**: Dùng camelCase
+- **I18n**: Không dùng chuỗi thô trong template; sử dụng i18n
+- **Xử Lý Lỗi**: Dùng custom exceptions (`lib/custom_exceptions/`)
+- **Models**: Validate presence/uniqueness, thêm index phù hợp
+- **An Toàn Kiểu**: Dùng PropTypes trong Vue, strong params trong Rails
+- **Đặt Tên**: Dùng tên rõ ràng, mô tả với cách viết hoa nhất quán
+- **Vue API**: Luôn dùng Composition API với `<script setup>` ở đầu file
 
 ## Styling
 
-- **Tailwind Only**:  
-  - Do not write custom CSS  
-  - Do not use scoped CSS  
-  - Do not use inline styles  
-  - Always use Tailwind utility classes  
-- **Colors**: Refer to `tailwind.config.js` for color definitions
+- **Chỉ Dùng Tailwind**:  
+  - Không viết custom CSS  
+  - Không dùng scoped CSS  
+  - Không dùng inline styles  
+  - Luôn sử dụng Tailwind utility classes  
+- **Màu Sắc**: Tham khảo `tailwind.config.js` để biết định nghĩa màu
 
-## General Guidelines
+## Hướng Dẫn Chung
 
-- Prefer the smallest production-ready change that solves the current problem.
-- Build for the expected production path first. Do not add speculative guards, fallbacks, retries, or edge-case handling unless the caller can actually hit that case or production has proven it necessary.
-- When an impossible or misconfigured state would indicate a setup/deployment bug, let it fail loudly instead of silently skipping behavior.
-- For locked/internal configs that must exist in production, prefer direct reads (`find`, `find_by!`, required hash keys) over silent fallbacks.
-- Do not add validation or response checks unless the code uses the result or the check changes behavior meaningfully.
-- Prefer existing repo dependencies/client libraries over hand-rolled protocol code for auth, signing, parsing, or API plumbing.
-- Avoid one-use private helpers unless they hide real complexity or make the main flow meaningfully easier to read.
-- Prefer minimal, readable code over elaborate abstractions; clarity beats cleverness
-- Break down complex tasks into small, testable units
-- Iterate after confirmation
-- Avoid writing specs unless explicitly asked
-- In specs, avoid custom helper methods for setup/data. Prefer `let` values and direct per-example setup; only add a helper when it removes meaningful repeated complexity.
-- Remove dead/unreachable/unused code
-- Don’t write multiple versions or backups for the same logic — pick the best approach and implement it
-- Prefer `with_modified_env` (from spec helpers) over stubbing `ENV` directly in specs
-- Specs in parallel/reloading environments: prefer comparing `error.class.name` over constant class equality when asserting raised errors
+- Ưu tiên thay đổi nhỏ nhất sẵn sàng cho production để giải quyết vấn đề hiện tại.
+- Xây dựng cho đường dẫn production trước. Không thêm các guard, fallback, retry hoặc xử lý edge-case trừ khi caller thực sự có thể gặp trường hợp đó hoặc production đã chứng minh là cần thiết.
+- Khi một trạng thái không thể xảy ra hoặc cấu hình sai cho thấy lỗi setup/deployment, hãy để nó báo lỗi rõ ràng thay vì âm thầm bỏ qua.
+- Với các cấu hình nội bộ/bị khóa phải tồn tại trong production, ưu tiên đọc trực tiếp (`find`, `find_by!`, required hash keys) thay vì fallback ngầm.
+- Không thêm validation hoặc kiểm tra response trừ khi code sử dụng kết quả đó hoặc việc kiểm tra thay đổi hành vi một cách có ý nghĩa.
+- Ưu tiên dependency/thư viện client có sẵn trong repo thay vì tự viết code giao thức cho auth, signing, parsing hoặc API plumbing.
+- Tránh các private helper chỉ dùng một lần trừ khi chúng ẩn đi độ phức tạp thực sự hoặc làm cho luồng chính dễ đọc hơn đáng kể.
+- Ưu tiên code tối giản, dễ đọc hơn là trừu tượng hóa phức tạp; rõ ràng hơn là khéo léo
+- Chia nhỏ các tác vụ phức tạp thành các đơn vị nhỏ, có thể kiểm thử
+- Lặp lại sau khi xác nhận
+- Tránh viết specs trừ khi được yêu cầu rõ ràng
+- Trong specs, tránh dùng helper method tùy chỉnh cho setup/dữ liệu. Ưu tiên giá trị `let` và setup trực tiếp cho từng ví dụ; chỉ thêm helper khi nó loại bỏ sự lặp lại phức tạp có ý nghĩa.
+- Xóa code chết/không thể truy cập/không dùng đến
+- Không viết nhiều phiên bản hoặc bản sao lưu cho cùng một logic — chọn cách tốt nhất và triển khai nó
+- Ưu tiên `with_modified_env` (từ spec helpers) thay vì stub `ENV` trực tiếp trong specs
+- Specs trong môi trường song song/reloading: ưu tiên so sánh `error.class.name` thay vì so sánh hằng class khi kiểm tra lỗi được raise
 
-## Codex Worktree Workflow
+## Quy Trình Codex Worktree
 
-- Use a separate git worktree + branch per task to keep changes isolated.
-- Keep Codex-specific local setup under `.codex/` and use `Procfile.worktree` for worktree process orchestration.
-- The setup workflow in `.codex/environments/environment.toml` should dynamically generate per-worktree DB/port values (Rails, Vite, Redis DB index) to avoid collisions.
-- Start each worktree with its own Overmind socket/title so multiple instances can run at the same time.
+- Dùng git worktree + branch riêng biệt cho mỗi tác vụ để giữ các thay đổi được cô lập.
+- Giữ thiết lập cục bộ dành riêng cho Codex dưới `.codex/` và dùng `Procfile.worktree` để điều phối quy trình worktree.
+- Quy trình thiết lập trong `.codex/environments/environment.toml` nên tự động tạo các giá trị DB/port riêng cho từng worktree (Rails, Vite, Redis DB index) để tránh xung đột.
+- Khởi động mỗi worktree với socket/title Overmind riêng để nhiều instance có thể chạy cùng lúc.
 
 ## Commit Messages
 
-- Prefer Conventional Commits: `type(scope): subject` (scope optional)
-- Example: `feat(auth): add user authentication`
-- Don't reference Claude in commit messages
+- Ưu tiên Conventional Commits: `type(scope): subject` (scope là tùy chọn)
+- Ví dụ: `feat(auth): add user authentication`
+- Không đề cập đến Claude trong commit messages
 
-## PR Description Format
+## Định Dạng Mô Tả PR
 
-- Start with a short, user-facing paragraph describing the product change.
-- Add a `Closes` section with relevant issue links (GitHub, Linear, etc.).
-- For feature PRs, add `How to test` from a product/UX standpoint.
-- For bugfix PRs, use `How to reproduce` when helpful.
-- Optionally add a `What changed` section for implementation highlights.
-- Do not add a `How this was tested` section listing specs/commands.
+- Bắt đầu bằng một đoạn văn ngắn, hướng đến người dùng mô tả thay đổi sản phẩm.
+- Thêm phần `Closes` với các liên kết issue liên quan (GitHub, Linear, v.v.).
+- Với PR tính năng, thêm `How to test` từ góc độ sản phẩm/UX.
+- Với PR sửa lỗi, dùng `How to reproduce` khi hữu ích.
+- Có thể thêm phần `What changed` để nêu bật các điểm triển khai.
+- Không thêm phần `How this was tested` liệt kê specs/lệnh.
 
-## Project-Specific
+## Đặc Thù Dự Án
 
-- **Translations**:
-  - For product and source-string changes, only update `en.yml` and `en.json`; other languages are handled through Crowdin and the community
-  - Crowdin-generated translation sync PRs may update non-English locale files; do not flag those changes solely for modifying translated locale files
+- **Dịch Thuật**:
+  - Với các thay đổi sản phẩm và chuỗi nguồn, chỉ cập nhật `en.yml` và `en.json`; các ngôn ngữ khác được xử lý qua Crowdin và cộng đồng
+  - Các PR đồng bộ bản dịch do Crowdin tạo có thể cập nhật các tệp locale không phải tiếng Anh; không gắn cờ những thay đổi đó chỉ vì sửa đổi tệp locale đã dịch
   - Backend i18n → `en.yml`, Frontend i18n → `en.json`
 - **Frontend**:
-  - Use `components-next/` for message bubbles (the rest is being deprecated)
+  - Dùng `components-next/` cho bong bóng tin nhắn (phần còn lại đang bị loại bỏ dần)
 
-## Ruby Best Practices
+## Thực Hành Tốt Với Ruby
 
-- Use compact `module/class` definitions; avoid nested styles
+- Dùng định nghĩa `module/class` gọn; tránh kiểu lồng nhau
 
-## Enterprise Edition Notes
+## Ghi Chú Về Enterprise Edition
 
-- Chatwoot has an Enterprise overlay under `enterprise/` that extends/overrides OSS code.
-- When you add or modify core functionality, always check for corresponding files in `enterprise/` and keep behavior compatible.
-- Follow the Enterprise development practices documented here:
+- Chatwoot có một lớp Enterprise dưới `enterprise/` mở rộng/ghi đè code OSS.
+- Khi bạn thêm hoặc sửa đổi chức năng cốt lõi, luôn kiểm tra các tệp tương ứng trong `enterprise/` và giữ hành vi tương thích.
+- Tuân thủ các thực hành phát triển Enterprise được ghi lại tại:
   - https://chatwoot.help/hc/handbook/articles/developing-enterprise-edition-features-38
 
-Practical checklist for any change impacting core logic or public APIs
-- Search for related files in both trees before editing (e.g., `rg -n "FooService|ControllerName|ModelName" app enterprise`).
-- If adding new endpoints, services, or models, consider whether Enterprise needs:
-  - An override (e.g., `enterprise/app/...`), or
-  - An extension point (e.g., `prepend_mod_with`, hooks, configuration) to avoid hard forks.
-- Avoid hardcoding instance- or plan-specific behavior in OSS; prefer configuration, feature flags, or extension points consumed by Enterprise.
-- Keep request/response contracts stable across OSS and Enterprise; update both sets of routes/controllers when introducing new APIs.
-- When renaming/moving shared code, mirror the change in `enterprise/` to prevent drift.
-- Tests: Add Enterprise-specific specs under `spec/enterprise`, mirroring OSS spec layout where applicable.
-- When modifying existing OSS features for Enterprise-only behavior, add an Enterprise module (via `prepend_mod_with`/`include_mod_with`) instead of editing OSS files directly—especially for policies, controllers, and services. For Enterprise-exclusive features, place code directly under `enterprise/`.
+Danh sách kiểm tra thực tế cho mọi thay đổi ảnh hưởng đến logic cốt lõi hoặc API công khai
+- Tìm kiếm các tệp liên quan trong cả hai cây trước khi chỉnh sửa (vd: `rg -n "FooService|ControllerName|ModelName" app enterprise`).
+- Nếu thêm endpoint, service hoặc model mới, cân nhắc xem Enterprise có cần:
+  - Ghi đè (vd: `enterprise/app/...`), hoặc
+  - Điểm mở rộng (vd: `prepend_mod_with`, hooks, configuration) để tránh fork cứng.
+- Tránh hardcode hành vi cụ thể cho instance hoặc gói trong OSS; ưu tiên configuration, feature flags hoặc điểm mở rộng được Enterprise sử dụng.
+- Giữ hợp đồng request/response ổn định giữa OSS và Enterprise; cập nhật cả hai bộ routes/controllers khi giới thiệu API mới.
+- Khi đổi tên/di chuyển code dùng chung, phản ánh thay đổi tương ứng trong `enterprise/` để tránh lệch pha.
+- Tests: Thêm specs dành riêng cho Enterprise dưới `spec/enterprise`, phản ánh cấu trúc spec OSS khi phù hợp.
+- Khi sửa đổi các tính năng OSS hiện có cho hành vi chỉ dành cho Enterprise, thêm một Enterprise module (qua `prepend_mod_with`/`include_mod_with`) thay vì chỉnh sửa trực tiếp tệp OSS—đặc biệt với policies, controllers và services. Với các tính năng độc quyền của Enterprise, đặt code trực tiếp dưới `enterprise/`.
 
-## Branding / White-labeling note
+## Ghi Chú Về Branding / White-labeling
 
-- For user-facing strings that currently contain "Chatwoot" but should adapt to branded/self-hosted installs, prefer applying `replaceInstallationName` from `shared/composables/useBranding` in the UI layer (for example tooltip and suggestion labels) instead of adding hardcoded brand-specific copy.
+- Với các chuỗi hướng đến người dùng hiện chứa "Chatwoot" nhưng cần thích ứng với các bản cài đặt có thương hiệu/tự lưu trữ, ưu tiên áp dụng `replaceInstallationName` từ `shared/composables/useBranding` trong tầng UI (ví dụ nhãn tooltip và gợi ý) thay vì thêm chuỗi sao chép cứng mang thương hiệu cụ thể.

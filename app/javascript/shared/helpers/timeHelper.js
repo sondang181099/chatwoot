@@ -8,6 +8,7 @@ import {
   formatDistanceToNow,
   differenceInDays,
 } from 'date-fns';
+import { getDateFnsLocale } from './dateLocaleHelper';
 
 /**
  * Formats a Unix timestamp into a human-readable time format.
@@ -17,7 +18,7 @@ import {
  */
 export const messageStamp = (time, dateFormat = 'h:mm a') => {
   const unixTime = fromUnixTime(time);
-  return format(unixTime, dateFormat);
+  return format(unixTime, dateFormat, { locale: getDateFnsLocale() });
 };
 
 /**
@@ -29,9 +30,13 @@ export const messageStamp = (time, dateFormat = 'h:mm a') => {
 export const messageTimestamp = (time, dateFormat = 'MMM d, yyyy') => {
   const messageTime = fromUnixTime(time);
   const now = new Date();
-  const messageDate = format(messageTime, dateFormat);
+  const messageDate = format(messageTime, dateFormat, {
+    locale: getDateFnsLocale(),
+  });
   if (!isSameYear(messageTime, now)) {
-    return format(messageTime, 'LLL d y, h:mm a');
+    return format(messageTime, 'LLL d y, h:mm a', {
+      locale: getDateFnsLocale(),
+    });
   }
   return messageDate;
 };
@@ -46,10 +51,11 @@ export const messageTimestamp = (time, dateFormat = 'MMM d, yyyy') => {
  */
 export const relativeDayTimestamp = (time, yesterdayLabel) => {
   const date = fromUnixTime(time);
-  if (isToday(date)) return format(date, 'h:mm a');
+  if (isToday(date)) return format(date, 'h:mm a', { locale: getDateFnsLocale() });
   if (isYesterday(date)) return yesterdayLabel;
-  if (isThisYear(date)) return format(date, 'MMM d');
-  return format(date, 'MMM d, yyyy');
+  if (isThisYear(date))
+    return format(date, 'MMM d', { locale: getDateFnsLocale() });
+  return format(date, 'MMM d, yyyy', { locale: getDateFnsLocale() });
 };
 
 /**
@@ -59,7 +65,10 @@ export const relativeDayTimestamp = (time, yesterdayLabel) => {
  */
 export const dynamicTime = time => {
   const unixTime = fromUnixTime(time);
-  return formatDistanceToNow(unixTime, { addSuffix: true });
+  return formatDistanceToNow(unixTime, {
+    addSuffix: true,
+    locale: getDateFnsLocale(),
+  });
 };
 
 /**
@@ -70,7 +79,7 @@ export const dynamicTime = time => {
  */
 export const dateFormat = (time, df = 'MMM d, yyyy') => {
   const unixTime = fromUnixTime(time);
-  return format(unixTime, df);
+  return format(unixTime, df, { locale: getDateFnsLocale() });
 };
 
 /**

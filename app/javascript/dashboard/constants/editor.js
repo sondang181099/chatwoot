@@ -91,6 +91,11 @@ export const FORMATTING = {
     nodes: ['codeBlock'],
     menu: ['copilot', 'strong', 'em', 'code', 'strike', 'undo', 'redo'],
   },
+  'Channel::Zalo': {
+    marks: ['strong', 'em', 'code', 'strike'],
+    nodes: ['codeBlock'],
+    menu: ['copilot', 'strong', 'em', 'code', 'strike', 'undo', 'redo'],
+  },
   'Channel::Telegram': {
     marks: ['strong', 'em', 'link', 'code'],
     nodes: [],

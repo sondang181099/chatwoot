@@ -1,63 +1,63 @@
 {
   "YEAR_IN_REVIEW": {
-    "TITLE": "Year in Review",
-    "LOADING": "Loading your year in review...",
-    "ERROR": "Failed to load year in review",
+    "TITLE": "Tổng kết năm",
+    "LOADING": "Đang tải bản tổng kết năm của bạn...",
+    "ERROR": "Không thể tải bản tổng kết năm",
     "CLOSE": "Đóng",
     "CONVERSATIONS": {
-      "TITLE": "You have handled",
+      "TITLE": "Bạn đã xử lý",
       "SUBTITLE": "các cuộc hội thoại",
-      "FALLBACK": "This year wasn't about the numbers. It was about showing up.",
+      "FALLBACK": "Năm nay không nằm ở những con số. Mà nằm ở sự có mặt của bạn.",
       "COMPARISON": {
-        "0_50": "You showed up, and that's how every good inbox begins.",
-        "50_100": "You kept the replies flowing and the conversations alive.",
-        "100_500": "You handled serious volume and kept everything on track.",
-        "500_2000": "You kept things moving while the volume kept climbing.",
-        "2000_10000": "You ran high traffic through your inbox without breaking a sweat.",
-        "10000_PLUS": "That's a full city of customers knocking on your door. You made it look effortless."
+        "0_50": "Bạn đã xuất hiện, và đó là cách mọi hộp thư tốt bắt đầu.",
+        "50_100": "Bạn giữ cho các phản hồi luôn trôi chảy và các hội thoại luôn sống động.",
+        "100_500": "Bạn xử lý lượng công việc lớn và giữ mọi thứ đi đúng hướng.",
+        "500_2000": "Bạn giữ mọi thứ chuyển động trong khi khối lượng công việc không ngừng tăng.",
+        "2000_10000": "Bạn xử lý lưu lượng cao qua hộp thư của mình một cách nhẹ nhàng.",
+        "10000_PLUS": "Đó là cả một thành phố khách hàng gõ cửa bạn. Vậy mà bạn xử lý trông thật dễ dàng."
       }
     },
     "BUSIEST_DAY": {
-      "TITLE": "Your busiest day was",
-      "MESSAGE": "{count} conversations that day.",
+      "TITLE": "Ngày bận rộn nhất của bạn là",
+      "MESSAGE": "{count} hội thoại trong ngày hôm đó.",
       "COMPARISON": {
-        "0_5": "A warm-up lap that barely woke the inbox.",
-        "5_10": "Enough action to justify a second cup of coffee.",
-        "10_25": "Things got busy and the inbox stayed on its toes.",
-        "25_50": "A proper rush that barely broke a sweat.",
-        "50_100": "Controlled chaos, handled like a normal Tuesday.",
-        "100_500": "Absolute dumpster fire, somehow still shipping replies.",
-        "500_PLUS": "The inbox lost all chill and never slowed down."
+        "0_5": "Vòng khởi động nhẹ nhàng, hộp thư còn chưa kịp thức giấc.",
+        "5_10": "Đủ việc để bạn xứng đáng có thêm một tách cà phê.",
+        "10_25": "Mọi thứ trở nên bận rộn và hộp thư luôn trong tư thế sẵn sàng.",
+        "25_50": "Một cơn cao trào thực sự nhưng bạn vẫn xử lý nhẹ nhàng.",
+        "50_100": "Hỗn loạn có kiểm soát, xử lý như một thứ Ba bình thường.",
+        "100_500": "Hỗn loạn tột độ, vậy mà vẫn kịp gửi phản hồi.",
+        "500_PLUS": "Hộp thư mất bình tĩnh hoàn toàn và không bao giờ chậm lại."
       }
     },
     "PERSONALITY": {
-      "TITLE": "Your support personality is",
+      "TITLE": "Tính cách hỗ trợ của bạn là",
       "MESSAGES": {
-        "SWIFT_HELPER": "You replied in {time} on average. Faster than most notifications.",
-        "QUICK_RESPONDER": "You replied in {time} on average. The inbox barely waited.",
-        "STEADY_SUPPORT": "You replied in {time} on average. Calm pace, solid replies.",
-        "THOUGHTFUL_ADVISOR": "You replied in {time} on average. Took the time to get it right."
+        "SWIFT_HELPER": "Bạn phản hồi trung bình trong {time}. Nhanh hơn hầu hết các thông báo.",
+        "QUICK_RESPONDER": "Bạn phản hồi trung bình trong {time}. Hộp thư gần như không phải chờ đợi.",
+        "STEADY_SUPPORT": "Bạn phản hồi trung bình trong {time}. Nhịp độ bình tĩnh, phản hồi vững chắc.",
+        "THOUGHTFUL_ADVISOR": "Bạn phản hồi trung bình trong {time}. Dành thời gian để làm đúng."
       }
     },
     "THANK_YOU": {
-      "TITLE": "Congratulations on surviving the inbox of {year}.",
-      "MESSAGE": "Thank you for your incredible dedication to supporting customers throughout this year. Your hard work has made a real difference, and we're grateful to have you on this journey. Here's to making {nextYear} even better together!"
+      "TITLE": "Chúc mừng bạn đã vượt qua hộp thư của năm {year}.",
+      "MESSAGE": "Cảm ơn bạn vì sự cống hiến tuyệt vời trong việc hỗ trợ khách hàng suốt năm qua. Những nỗ lực của bạn đã tạo ra khác biệt thực sự, và chúng tôi rất trân trọng khi có bạn đồng hành trên hành trình này. Chúc cho {nextYear} sẽ còn tốt đẹp hơn nữa cùng nhau!"
     },
     "SHARE_MODAL": {
-      "TITLE": "Share Your Year in Review",
-      "PREPARING": "Preparing your image...",
+      "TITLE": "Chia sẻ bản Tổng kết năm của bạn",
+      "PREPARING": "Đang chuẩn bị hình ảnh của bạn...",
       "DOWNLOAD": "Tải xuống",
-      "SHARE_TITLE": "My {year} Year in Review",
-      "SHARE_TEXT": "Check out my {year} Year in Review with Chatwoot!",
-      "BRANDING": "Made with Chatwoot"
+      "SHARE_TITLE": "Bản Tổng kết năm {year} của tôi",
+      "SHARE_TEXT": "Xem bản Tổng kết năm {year} của tôi với Chatwoot!",
+      "BRANDING": "Được tạo bằng Chatwoot"
     },
     "BANNER": {
-      "TITLE": "Your {year} Year in Review is here",
-      "BUTTON": "See your impact"
+      "TITLE": "Bản Tổng kết năm {year} của bạn đã sẵn sàng",
+      "BUTTON": "Xem tác động của bạn"
     },
     "NAVIGATION": {
-      "PREVIOUS": "Previous",
-      "NEXT": "Next",
+      "PREVIOUS": "Trước",
+      "NEXT": "Tiếp theo",
       "SHARE": "Chia sẻ cuộc trò chuyện"
     }
   }

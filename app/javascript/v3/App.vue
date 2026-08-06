@@ -1,5 +1,6 @@
 <script>
 import SnackbarContainer from './components/SnackBar/Container.vue';
+import { setDateFnsLocale } from 'shared/helpers/dateLocaleHelper';
 
 export default {
   components: { SnackbarContainer },
@@ -37,6 +38,7 @@ export default {
     setLocale(locale) {
       if (locale) {
         this.$root.$i18n.locale = locale;
+        setDateFnsLocale(locale);
       }
     },
   },

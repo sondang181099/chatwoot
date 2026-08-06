@@ -11,6 +11,7 @@ export const INBOX_TYPES = {
   SMS: 'Channel::Sms',
   INSTAGRAM: 'Channel::Instagram',
   TIKTOK: 'Channel::Tiktok',
+  ZALO: 'Channel::Zalo',
 };
 
 // Short channel-type slugs used to identify a channel without leaning on its
@@ -23,6 +24,7 @@ export const CHANNEL_TYPES = {
   TIKTOK: 'tiktok',
   TELEGRAM: 'telegram',
   LINE: 'line',
+  ZALO: 'zalo',
   GMAIL: 'gmail',
   OUTLOOK: 'outlook',
   SMS: 'sms',
@@ -88,6 +90,7 @@ const INBOX_ICON_MAP_FILL = {
   [INBOX_TYPES.EMAIL]: 'i-ri-mail-fill',
   [INBOX_TYPES.TELEGRAM]: 'i-ri-telegram-fill',
   [INBOX_TYPES.LINE]: 'i-ri-line-fill',
+  [INBOX_TYPES.ZALO]: 'i-woot-zalo',
   [INBOX_TYPES.INSTAGRAM]: 'i-ri-instagram-fill',
   [INBOX_TYPES.TIKTOK]: 'i-ri-tiktok-fill',
 };
@@ -103,6 +106,7 @@ const INBOX_ICON_MAP_LINE = {
   [INBOX_TYPES.EMAIL]: 'i-woot-mail',
   [INBOX_TYPES.TELEGRAM]: 'i-woot-telegram',
   [INBOX_TYPES.LINE]: 'i-woot-line',
+  [INBOX_TYPES.ZALO]: 'i-woot-zalo',
   [INBOX_TYPES.INSTAGRAM]: 'i-woot-instagram',
   [INBOX_TYPES.TIKTOK]: 'i-woot-tiktok',
 };
@@ -154,6 +158,9 @@ export const getReadableInboxByType = (type, phoneNumber) => {
     case INBOX_TYPES.LINE:
       return 'line';
 
+    case INBOX_TYPES.ZALO:
+      return 'zalo';
+
     default:
       return 'chat';
   }
@@ -189,6 +196,9 @@ export const getInboxClassByType = (type, phoneNumber) => {
 
     case INBOX_TYPES.LINE:
       return 'brand-line';
+
+    case INBOX_TYPES.ZALO:
+      return 'brand-zalo';
 
     case INBOX_TYPES.INSTAGRAM:
       return 'brand-instagram';

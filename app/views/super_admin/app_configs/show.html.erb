@@ -1,5 +1,25 @@
+<%
+  config_titles = {
+    'general' => 'Cài đặt chung',
+    'saml' => 'SAML SSO',
+    'custom_branding' => 'Thương hiệu tùy chỉnh',
+    'captain' => 'Captain',
+    'email' => 'Email',
+    'facebook' => 'Messenger',
+    'instagram' => 'Instagram',
+    'tiktok' => 'TikTok',
+    'zalo' => 'Zalo',
+    'google' => 'Google',
+    'microsoft' => 'Microsoft',
+    'linear' => 'Linear',
+    'notion' => 'Notion',
+    'slack' => 'Slack',
+    'whatsapp_embedded' => 'WhatsApp Embedded',
+    'shopify' => 'Shopify'
+  }
+%>
 <% content_for(:title) do %>
-  Configure Settings - <%= @config.titleize %>
+  Cấu hình cài đặt - <%= config_titles.fetch(@config, @config.titleize) %>
 <% end %>
 
 <header class="main-content__header" role="banner">
@@ -24,7 +44,7 @@
         <div class="-mt-2 field-unit__field ">
           <% if @installation_configs[key]&.dig('type') == 'boolean' %>
             <%= form.select "app_config[#{key}]",
-              [["True", true], ["False", false]],
+              [["Có", true], ["Không", false]],
               { selected: ActiveModel::Type::Boolean.new.cast(@app_config[key]) },
               class: "mt-2 border border-slate-100 p-1 rounded-md"
             %>
@@ -71,7 +91,7 @@
       </div>
     <% end %>
     <div class="form-actions">
-      <%= form.submit "Submit" %>
+      <%= form.submit "Lưu" %>
     </div>
   <% end %>
 </section>
