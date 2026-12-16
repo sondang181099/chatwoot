@@ -3,7 +3,6 @@ import { computed } from 'vue';
 import { useRoute, RouterLink } from 'vue-router';
 import { useI18n } from 'vue-i18n';
 import { useAccount } from 'dashboard/composables/useAccount';
-import { getHelpUrlForFeature } from 'dashboard/helper/featureHelper';
 
 const { t } = useI18n();
 const route = useRoute();
@@ -15,13 +14,6 @@ const assistantParams = computed(() => ({
 }));
 
 const links = computed(() => [
-  {
-    key: 'docs',
-    title: t('CAPTAIN.OVERVIEW.LINKS.DOCS.TITLE'),
-    description: t('CAPTAIN.OVERVIEW.LINKS.DOCS.DESCRIPTION'),
-    icon: 'i-lucide-book-open',
-    href: getHelpUrlForFeature('captain'),
-  },
   {
     key: 'playground',
     title: t('CAPTAIN.OVERVIEW.LINKS.PLAYGROUND.TITLE'),

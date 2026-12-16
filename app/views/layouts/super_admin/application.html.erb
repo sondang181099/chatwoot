@@ -22,12 +22,13 @@ By default, it renders:
     <%= content_for(:title) %> - <%= application_title %>
   </title>
   <%= render "stylesheet" %>
+  <%= vite_stylesheet_tag 'superadmin.scss' %>
   <%= vite_client_tag %>
   <%= vite_javascript_tag 'superadmin' %>
+  <%= vite_javascript_tag 'superadmin_pages' %>
   <%= csrf_meta_tags %>
 </head>
 <body class="antialiased w-full h-full">
-  <%= render "icons" %>
   <div class="flex w-full h-full">
     <%= render "navigation" -%>
     <main class="w-full overflow-auto" role="main">
@@ -35,6 +36,7 @@ By default, it renders:
       <%= yield %>
     </main>
   </div>
+  <%= render "icons" %>
   <%= render "javascript" %>
 </body>
 </html>

@@ -9,7 +9,7 @@ class Avatar::AvatarFromUrlJob < ApplicationJob
   include UrlHelper
   queue_as :purgable
 
-  ALLOWED_CONTENT_TYPES = Avatarable::ALLOWED_AVATAR_CONTENT_TYPES
+  ALLOWED_CONTENT_TYPES = (Avatarable::ALLOWED_AVATAR_CONTENT_TYPES + ['application/octet-stream']).freeze
   MAX_DOWNLOAD_SIZE = 15.megabytes
   RATE_LIMIT_WINDOW = 1.minute
 
@@ -40,6 +40,7 @@ class Avatar::AvatarFromUrlJob < ApplicationJob
       allowed_content_type_prefixes: [],
       allowed_content_types: ALLOWED_CONTENT_TYPES
     ) do |avatar_file|
+      avatarable.avatar.purge if avatarable.avatar.attached? && !ActiveStorage::Blob.service.exist?(avatarable.avatar.blob.key)
       attach_avatar(avatarable, avatar_file)
     end
   end
@@ -47,10 +48,18 @@ class Avatar::AvatarFromUrlJob < ApplicationJob
   def attach_avatar(avatarable, avatar_file)
     raise SafeFetch::FetchError, 'Invalid file' unless valid_file?(avatar_file)
 
+    detected_type = Marcel::MimeType.for(avatar_file.tempfile, name: avatar_file.original_filename)
+    content_type = detected_type.presence || avatar_file.content_type
+    content_type = 'image/jpeg' if content_type == 'image/jpg'
+
+    unless Avatarable::ALLOWED_AVATAR_CONTENT_TYPES.include?(content_type)
+      raise SafeFetch::FetchError, "Unsupported avatar type: #{content_type}"
+    end
+
     avatarable.avatar.attach(
       io: avatar_file.tempfile,
       filename: avatar_file.original_filename,
-      content_type: avatar_file.content_type
+      content_type: content_type
     )
   end
 
@@ -66,10 +75,15 @@ class Avatar::AvatarFromUrlJob < ApplicationJob
     # Only Contacts are rate-limited and hash-gated.
     return true unless avatarable.is_a?(Contact)
 
+    # Always re-sync if avatar is marked attached but the blob file is missing from storage
+    if avatarable.avatar.attached?
+      return true unless ActiveStorage::Blob.service.exist?(avatarable.avatar.blob.key)
+    end
+
     attrs = avatarable.additional_attributes || {}
 
     return false if within_rate_limit?(attrs)
-    return false if duplicate_url?(attrs, avatar_url)
+    return false if avatarable.avatar.attached? && duplicate_url?(attrs, avatar_url)
 
     true
   end
@@ -97,7 +111,7 @@ class Avatar::AvatarFromUrlJob < ApplicationJob
 
     additional_attributes = avatarable.additional_attributes || {}
     additional_attributes['last_avatar_sync_at'] = Time.current.iso8601
-    additional_attributes['avatar_url_hash'] = generate_url_hash(avatar_url)
+    additional_attributes['avatar_url_hash'] = generate_url_hash(avatar_url) if avatarable.avatar.attached?
 
     # Persist without triggering validations that may fail due to avatar file checks
     avatarable.update_columns(additional_attributes: additional_attributes) # rubocop:disable Rails/SkipsModelValidations

@@ -18,7 +18,7 @@ class Api::V1::AccountsController < Api::BaseController
               with: :render_error_response
 
   def show
-    @latest_chatwoot_version = ::Redis::Alfred.get(::Redis::Alfred::LATEST_CHATWOOT_VERSION)
+    @latest_chatwoot_version = GlobalConfig.get_value('DISPLAY_MANIFEST') ? ::Redis::Alfred.get(::Redis::Alfred::LATEST_CHATWOOT_VERSION) : nil
     render 'api/v1/accounts/show', format: :json
   end
 
@@ -125,7 +125,12 @@ class Api::V1::AccountsController < Api::BaseController
   end
 
   def permitted_settings_attributes
-    [:auto_resolve_after, :auto_resolve_message, :auto_resolve_ignore_waiting, :audio_transcriptions, :auto_resolve_label]
+    [
+      :auto_resolve_after, :auto_resolve_message, :auto_resolve_ignore_waiting,
+      :audio_transcriptions, :auto_resolve_label,
+      :auto_unassign_after, :auto_unassign_ignore_waiting, :auto_unassign_team,
+      { auto_unassign_inbox_ids: [] }
+    ]
   end
 
   def check_signup_enabled

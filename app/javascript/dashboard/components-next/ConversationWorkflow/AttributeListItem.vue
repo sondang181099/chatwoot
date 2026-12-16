@@ -49,7 +49,7 @@ const attributeIcon = computed(() => {
               {{ attribute.label }}
             </h4>
             <div class="flex items-center gap-1.5">
-              <Label :label="attribute.type" compact />
+              <Label :label="attribute.typeLabel || attribute.type" compact />
               <AttributeBadge
                 v-for="badge in badges"
                 :key="badge.type"

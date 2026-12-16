@@ -16,7 +16,12 @@ class UserDashboard < Administrate::BaseDashboard
         [:avatar_super_admin_user, { attachment_id: attachment.id }]
       end
     ),
-    provider: Field::String,
+    provider: Field::Select.with_options(
+      collection: [
+        ['Email / Password (Normal Login)', 'email'],
+        ['SSO / SAML', 'saml']
+      ]
+    ),
     uid: Field::String,
     password: Field::Password,
     sign_in_count: Field::Number,
@@ -63,6 +68,7 @@ class UserDashboard < Administrate::BaseDashboard
     type
     display_name
     email
+    provider
     unconfirmed_email
     created_at
     updated_at
@@ -80,6 +86,7 @@ class UserDashboard < Administrate::BaseDashboard
     display_name
     email
     password
+    provider
     confirmed_at
     type
   ].freeze

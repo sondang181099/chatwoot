@@ -100,6 +100,16 @@ class Conversation < ApplicationRecord
 
     open.where('last_activity_at < ?', Time.now.utc - auto_resolve_after.minutes)
   }
+  scope :unassignable_not_waiting, lambda { |auto_unassign_after|
+    return none if auto_unassign_after.to_i.zero?
+
+    open.assigned.where('last_activity_at < ? AND waiting_since IS NULL', Time.now.utc - auto_unassign_after.minutes)
+  }
+  scope :unassignable_all, lambda { |auto_unassign_after|
+    return none if auto_unassign_after.to_i.zero?
+
+    open.assigned.where('last_activity_at < ?', Time.now.utc - auto_unassign_after.minutes)
+  }
 
   scope :last_user_message_at, lambda {
     joins(

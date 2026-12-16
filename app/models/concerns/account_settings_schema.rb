@@ -11,6 +11,13 @@ module AccountSettingsSchema
         'auto_resolve_after': { 'type': %w[integer null], 'minimum': 10, 'maximum': 1_439_856 },
         'auto_resolve_message': { 'type': %w[string null] },
         'auto_resolve_ignore_waiting': { 'type': %w[boolean null] },
+        'auto_unassign_after': { 'type': %w[integer null], 'minimum': 5, 'maximum': 1_439_856 },
+        'auto_unassign_ignore_waiting': { 'type': %w[boolean null] },
+        'auto_unassign_team': { 'type': %w[boolean null] },
+        'auto_unassign_inbox_ids': {
+          'type': %w[array null],
+          'items': { 'type': 'integer' }
+        },
         'audio_transcriptions': { 'type': %w[boolean null] },
         'auto_resolve_label': { 'type': %w[string null] },
         'keep_pending_on_bot_failure': { 'type': %w[boolean null] },

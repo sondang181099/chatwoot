@@ -72,6 +72,33 @@
         },
         "UPDATE_BUTTON": "Lưu Thay đổi"
       },
+      "AUTO_UNASSIGN": {
+        "TITLE": "Tự động bỏ chỉ định hội thoại",
+        "NOTE": "Tự động bỏ người phụ trách sau một khoảng thời gian không hoạt động nhưng vẫn giữ trạng thái Mở (chuyển về Chưa chỉ định).",
+        "DURATION": {
+          "LABEL": "Thời lượng không hoạt động",
+          "HELP": "Khoảng thời gian không có tin nhắn mới trước khi hội thoại tự chuyển về Chưa chỉ định",
+          "PLACEHOLDER": "30",
+          "ERROR": "Thời lượng tự động bỏ chỉ định phải từ 5 phút đến 999 ngày",
+          "API": {
+            "SUCCESS": "Cập nhật cài đặt tự động bỏ chỉ định thành công",
+            "ERROR": "Không thể cập nhật cài đặt tự động bỏ chỉ định"
+          }
+        },
+        "INBOXES": {
+          "LABEL": "Áp dụng cho kênh",
+          "HELP": "Chọn một hoặc nhiều kênh cụ thể. Để trống để áp dụng cho tất cả kênh.",
+          "PLACEHOLDER": "Tất cả kênh"
+        },
+        "PREFERENCES": "Tùy chọn",
+        "IGNORE_WAITING": {
+          "LABEL": "Bỏ qua hội thoại đang chờ phản hồi của agent"
+        },
+        "UNASSIGN_TEAM": {
+          "LABEL": "Bỏ gán luôn Nhóm (Team)"
+        },
+        "UPDATE_BUTTON": "Lưu Thay đổi"
+      },
       "NAME": {
         "LABEL": "Tên tài khoản",
         "PLACEHOLDER": "Tên tài khoản của bạn",

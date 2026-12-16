@@ -17,8 +17,14 @@ class TriggerScheduledItemsJob < ApplicationJob
     # Job to auto-resolve conversations
     Account::ConversationsResolutionSchedulerJob.perform_later
 
+    # Job to auto-unassign inactive conversations
+    Account::ConversationsUnassignmentSchedulerJob.perform_later
+
     # Job to sync whatsapp templates
     Channels::Whatsapp::TemplatesSyncSchedulerJob.perform_later
+
+    # Proactively refresh Zalo OA tokens before expiry
+    Zalo::RefreshTokensService.new.perform
   end
 end
 

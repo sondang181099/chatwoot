@@ -72,6 +72,33 @@
         },
         "UPDATE_BUTTON": "Save Changes"
       },
+      "AUTO_UNASSIGN": {
+        "TITLE": "Auto-unassign conversations",
+        "NOTE": "Automatically remove the assigned agent after a period of inactivity while keeping the conversation open in Unassigned.",
+        "DURATION": {
+          "LABEL": "Inactivity duration",
+          "HELP": "Time period of inactivity after which the conversation is moved back to Unassigned",
+          "PLACEHOLDER": "30",
+          "ERROR": "Auto unassign duration should be between 5 minutes and 999 days",
+          "API": {
+            "SUCCESS": "Auto unassign settings updated successfully",
+            "ERROR": "Failed to update auto unassign settings"
+          }
+        },
+        "INBOXES": {
+          "LABEL": "Apply to channels",
+          "HELP": "Select specific channels to apply auto-unassign. Leave empty to apply to all channels.",
+          "PLACEHOLDER": "All channels"
+        },
+        "PREFERENCES": "Preferences",
+        "IGNORE_WAITING": {
+          "LABEL": "Skip conversations waiting for agent’s reply"
+        },
+        "UNASSIGN_TEAM": {
+          "LABEL": "Also remove assigned team"
+        },
+        "UPDATE_BUTTON": "Save Changes"
+      },
       "NAME": {
         "LABEL": "Account name",
         "PLACEHOLDER": "Your account name",

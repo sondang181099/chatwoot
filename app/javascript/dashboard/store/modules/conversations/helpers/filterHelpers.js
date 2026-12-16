@@ -144,7 +144,12 @@ const equalTo = (filterValue, conversationValue) => {
     }
 
     if (!Array.isArray(conversationValue)) {
-      return filterValue.includes(conversationValue);
+      return (
+        filterValue.includes(conversationValue) ||
+        (conversationValue !== null &&
+          conversationValue !== undefined &&
+          filterValue.includes(String(conversationValue)))
+      );
     }
   }
 

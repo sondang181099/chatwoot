@@ -15,7 +15,7 @@
 
 # ------- Branding Related Config ------- #
 - name: INSTALLATION_NAME
-  value: 'Cyberchat'
+  value: 'OmniChat'
   display_title: 'Tên cài đặt'
   description: 'Tên trên toàn hệ thống sẽ được sử dụng trên bảng điều khiển, tiêu đề, v.v.'
 - name: LOGO_THUMBNAIL
@@ -31,27 +31,27 @@
   display_title: 'Logo chế độ tối'
   description: 'Logo được sử dụng trên bảng điều khiển, trang đăng nhập, v.v. cho chế độ tối'
 - name: BRAND_URL
-  value: 'https://www.cyberchat.vn'
+  value: 'https://ochat.msp247.vn'
   display_title: 'URL thương hiệu'
   description: 'URL được sử dụng trong email tại mục “Powered By”'
 - name: WIDGET_BRAND_URL
-  value: 'https://www.cyberchat.vn'
+  value: 'https://ochat.msp247.vn'
   display_title: 'URL thương hiệu widget'
   description: 'URL được sử dụng trong widget tại mục “Powered By”'
 - name: BRAND_NAME
-  value: 'Cyberchat'
+  value: 'OmniChat'
   display_title: 'Tên thương hiệu'
   description: 'Tên được sử dụng trong email và widget'
 - name: TERMS_URL
-  value: 'https://www.cyberchat.vn/terms-of-service'
+  value: 'https://ochat.msp247.vn/terms-of-service'
   display_title: 'URL điều khoản'
   description: 'URL điều khoản dịch vụ hiển thị trên trang đăng ký'
 - name: PRIVACY_URL
-  value: 'https://www.cyberchat.vn/privacy-policy'
+  value: 'https://ochat.msp247.vn/privacy-policy'
   display_title: 'URL chính sách bảo mật'
   description: 'URL chính sách bảo mật hiển thị trong ứng dụng'
 - name: DISPLAY_MANIFEST
-  value: true
+  value: false
   display_title: 'Siêu dữ liệu Cyberchat'
   description: 'Hiển thị siêu dữ liệu mặc định của Cyberchat như favicon và cảnh báo nâng cấp'
   type: boolean

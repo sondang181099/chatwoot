@@ -11,6 +11,11 @@ class Webhooks::ZaloEventsJob < ApplicationJob
   private
 
   def valid_event_payload?
-    @channel = Channel::Zalo.find_by(oa_id: @params[:oa_id]) if @params[:oa_id].present?
+    # Priority: recipient['id'] is the actual OA receiving the event in multi-OA apps
+    oa_id = @params.dig(:recipient, :id).presence ||
+            @params.dig('recipient', 'id').presence ||
+            @params[:oa_id].presence
+    @channel = Channel::Zalo.find_by(oa_id: oa_id) if oa_id.present?
+    @channel.present?
   end
 end

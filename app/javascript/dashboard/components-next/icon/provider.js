@@ -38,6 +38,7 @@ const channelTypeBrandIconMap = {
   'Channel::Whatsapp': 'i-logos-whatsapp-icon',
   'Channel::Instagram': 'i-woot-instagram-color',
   'Channel::Tiktok': 'i-logos-tiktok-icon',
+  'Channel::Zalo': 'i-woot-zalo',
 };
 
 const providerBrandIconMap = {

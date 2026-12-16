@@ -20,8 +20,8 @@ class Zalo::IncomingMessageService
 
     return unless message_created?
 
-    attach_files
     @message.save!
+    attach_files
   end
 
   private
@@ -46,9 +46,20 @@ class Zalo::IncomingMessageService
       inbox_id: @inbox.id,
       message_type: :incoming,
       sender: @contact,
-      source_id: message_params['msg_id'].to_s
+      source_id: message_params['msg_id'].to_s,
+      created_at: message_timestamp
     )
     @message
+  end
+
+  def message_timestamp
+    raw_ts = params['timestamp'] || params.dig('message', 'timestamp') || message_params['timestamp']
+    return Time.current if raw_ts.blank?
+
+    ts = raw_ts.to_i
+    ts > 10_000_000_000 ? Time.zone.at(ts / 1000.0) : Time.zone.at(ts)
+  rescue StandardError
+    Time.current
   end
 
   def message_content
@@ -61,6 +72,8 @@ class Zalo::IncomingMessageService
       link_content
     when 'user_send_location'
       location_content
+    else
+      message_params['text']
     end
   end
 
@@ -92,21 +105,56 @@ class Zalo::IncomingMessageService
   end
 
   def attach_files
-    return if file_url.blank?
+    raw_attachments = message_params['attachments']
+    if raw_attachments.is_a?(Array) && raw_attachments.present?
+      raw_attachments.each do |att|
+        payload = att['payload'] || {}
+        url = payload['url'].presence || payload['thumbnail'].presence
+        name = payload['name'].presence
+        attach_single_file(url, file_name: name) if url.present?
+      end
+    elsif file_url.present?
+      attach_single_file(file_url, file_name: message_params['file_name'])
+    end
+  end
 
-    response = download_file(file_url)
-    return unless response
+  def attach_single_file(url, file_name: nil)
+    down_file = download_with_retry(url)
+    raise "Downloaded file from #{url} is empty or blank" unless down_file && down_file.size.to_i.positive?
 
-    file_name = message_params['file_name'] || "media-#{message_params['msg_id']}.#{get_file_extension(response.content_type)}"
-    @message.attachments.new(
+    raw_ct = down_file.content_type.to_s
+    content_type = (raw_ct == 'image/jpg' || raw_ct.blank?) ? 'image/jpeg' : raw_ct
+    name = file_name.presence || down_file.original_filename.presence || "media-#{message_params['msg_id']}.#{get_file_extension(content_type)}"
+
+    determined_type = file_content_type(content_type, url: url, file_name: name)
+
+    attachment = @message.attachments.create!(
       account_id: @message.account_id,
-      file_type: file_content_type(response.content_type),
-      file: {
-        io: response.body,
-        filename: file_name,
-        content_type: response.content_type
-      }
+      file_type: determined_type
     )
+    attachment.file.attach(
+      io: down_file,
+      filename: name,
+      content_type: content_type
+    )
+  rescue StandardError => e
+    Rails.logger.error "Failed to download/attach Zalo file from #{url}: #{e.message}"
+    raise e
+  end
+
+  def download_with_retry(url, max_attempts: 3)
+    attempts = 0
+    while attempts < max_attempts
+      attempts += 1
+      file = Down.download(url)
+      return file if file && file.size.to_i.positive?
+
+      sleep 1 if attempts < max_attempts
+    end
+    nil
+  rescue StandardError => e
+    Rails.logger.warn "Down.download attempt failed for #{url}: #{e.message}"
+    nil
   end
 
   def file_url
@@ -124,7 +172,19 @@ class Zalo::IncomingMessageService
     content_type.to_s.split('/').last.presence || 'bin'
   end
 
-  def file_content_type(content_type)
+  def file_content_type(content_type, url: nil, file_name: nil)
+    return :image if params['event_name'] == 'user_send_image'
+    return :video if params['event_name'] == 'user_send_video'
+    return :audio if params['event_name'] == 'user_send_audio'
+
+    ext = File.extname(file_name.to_s).delete_prefix('.').presence ||
+          File.extname(url.to_s.split('?').first).delete_prefix('.').presence ||
+          get_file_extension(content_type)
+    ext_down = ext.to_s.downcase
+    return :image if %w[jpg jpeg png gif webp bmp svg].include?(ext_down)
+    return :video if %w[mp4 webm mov avi mkv].include?(ext_down)
+    return :audio if %w[mp3 wav ogg m4a aac].include?(ext_down)
+
     file_type(content_type)
   end
 
@@ -133,7 +193,8 @@ class Zalo::IncomingMessageService
   end
 
   def oa_client
-    @oa_client ||= Zalo::OaClient.new(access_token: GlobalConfigService.load('ZALO_ACCESS_TOKEN', ''))
+    token = inbox.channel.try(:access_token).presence || GlobalConfigService.load('ZALO_ACCESS_TOKEN', '')
+    @oa_client ||= Zalo::OaClient.new(access_token: token, channel: inbox.channel)
   end
 
   def zalo_contact_info
@@ -144,14 +205,27 @@ class Zalo::IncomingMessageService
   end
 
   def set_contact
+    attrs = contact_attributes
     contact_inbox = ::ContactInboxWithContactBuilder.new(
       source_id: sender_id,
       inbox: inbox,
-      contact_attributes: contact_attributes
+      contact_attributes: attrs
     ).perform
 
     @contact_inbox = contact_inbox
     @contact = contact_inbox.contact
+
+    if @contact.present?
+      if @contact.name.to_s.start_with?('Zalo ') && attrs[:name].present? && !attrs[:name].start_with?('Zalo ')
+        @contact.update(name: attrs[:name])
+      end
+      if attrs[:avatar_url].present?
+        if @contact.avatar.attached? && !ActiveStorage::Blob.service.exist?(@contact.avatar.blob.key)
+          @contact.avatar.purge
+        end
+        ::Avatar::AvatarFromUrlJob.perform_later(@contact, attrs[:avatar_url])
+      end
+    end
   end
 
   def conversation_params
@@ -177,9 +251,10 @@ class Zalo::IncomingMessageService
 
   def contact_attributes
     zalo_contact = zalo_contact_info
+    avatar_url = zalo_contact['avatar'].presence || zalo_contact.dig('avatars', '240').presence || zalo_contact.dig('avatars', '120').presence
     {
       name: zalo_contact['display_name'].presence || "Zalo #{sender_id}",
-      avatar_url: zalo_contact['avatar'],
+      avatar_url: avatar_url,
       additional_attributes: { social_zalo_user_id: sender_id }
     }
   end

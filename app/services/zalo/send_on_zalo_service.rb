@@ -32,6 +32,7 @@ class Zalo::SendOnZaloService < Base::SendOnChannelService
   end
 
   def oa_client
-    @oa_client ||= Zalo::OaClient.new(access_token: GlobalConfigService.load('ZALO_ACCESS_TOKEN', ''))
+    token = channel.try(:access_token).presence || GlobalConfigService.load('ZALO_ACCESS_TOKEN', '')
+    @oa_client ||= Zalo::OaClient.new(access_token: token, channel: channel)
   end
 end

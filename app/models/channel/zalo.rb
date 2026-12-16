@@ -18,7 +18,7 @@ class Channel::Zalo < ApplicationRecord
   include Channelable
 
   self.table_name = 'channel_zalo'
-  EDITABLE_ATTRS = [:oa_id, :oa_name].freeze
+  EDITABLE_ATTRS = [:oa_id, :oa_name, :access_token, :refresh_token, :expires_at, :refresh_token_expires_at].freeze
 
   validates :oa_id, uniqueness: true, presence: true
 

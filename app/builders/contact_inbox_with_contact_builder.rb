@@ -15,7 +15,10 @@ class ContactInboxWithContactBuilder
 
   def find_or_create_contact_and_contact_inbox
     @contact_inbox = inbox.contact_inboxes.find_by(source_id: source_id) if source_id.present?
-    return @contact_inbox if @contact_inbox
+    if @contact_inbox
+      update_contact_avatar(@contact_inbox.contact) if should_update_existing_contact_avatar?(@contact_inbox.contact)
+      return @contact_inbox
+    end
 
     ActiveRecord::Base.transaction(requires_new: true) do
       build_contact_with_contact_inbox
@@ -45,7 +48,22 @@ class ContactInboxWithContactBuilder
   end
 
   def update_contact_avatar(contact)
-    ::Avatar::AvatarFromUrlJob.perform_later(contact, contact_attributes[:avatar_url]) if contact_attributes[:avatar_url]
+    return unless contact && contact_attributes[:avatar_url].present?
+
+    if contact.avatar.attached? && (contact.avatar.blob.filename.to_s.start_with?('favicon') || !ActiveStorage::Blob.service.exist?(contact.avatar.blob.key))
+      contact.avatar.purge
+    end
+
+    ::Avatar::AvatarFromUrlJob.perform_later(contact, contact_attributes[:avatar_url])
+  end
+
+  def should_update_existing_contact_avatar?(contact)
+    return false unless contact && contact_attributes[:avatar_url].present?
+    return true unless contact.avatar.attached?
+    return true if contact.avatar.blob.filename.to_s.start_with?('favicon')
+    return true unless ActiveStorage::Blob.service.exist?(contact.avatar.blob.key)
+
+    false
   end
 
   def create_contact

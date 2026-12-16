@@ -12,6 +12,7 @@ class Internal::CheckNewVersionsJob < ApplicationJob
 
   def update_version_info
     return if @instance_info['version'].blank?
+    return unless GlobalConfig.get_value('DISPLAY_MANIFEST')
 
     ::Redis::Alfred.set(::Redis::Alfred::LATEST_CHATWOOT_VERSION, @instance_info['version'])
   end

@@ -137,8 +137,8 @@ export const useFilter = ({ filteri18nKey, attributeModel }) => {
         filter_operator: 'equal_to',
         values: [
           {
-            id: conversationInbox,
-            name: inbox.name,
+            id: inbox?.id ?? Number(conversationInbox),
+            name: inbox?.name,
           },
         ],
         query_operator: 'and',
