@@ -161,10 +161,7 @@ const toggleAutoUnassign = async () => {
           :help-message="t('GENERAL_SETTINGS.FORM.AUTO_UNASSIGN.INBOXES.HELP')"
         >
           <div class="flex items-center gap-2 min-h-8">
-            <MultiSelect
-              v-model="selectedInboxes"
-              :options="inboxOptions"
-            />
+            <MultiSelect v-model="selectedInboxes" :options="inboxOptions" />
             <span
               v-if="!selectedInboxes.length"
               class="text-xs text-n-slate-10"
@@ -173,7 +170,9 @@ const toggleAutoUnassign = async () => {
             </span>
           </div>
         </WithLabel>
-        <WithLabel :label="t('GENERAL_SETTINGS.FORM.AUTO_UNASSIGN.PREFERENCES')">
+        <WithLabel
+          :label="t('GENERAL_SETTINGS.FORM.AUTO_UNASSIGN.PREFERENCES')"
+        >
           <div
             class="rounded-xl border border-n-weak bg-n-solid-1 w-full text-sm text-n-slate-12 divide-y divide-n-weak"
           >

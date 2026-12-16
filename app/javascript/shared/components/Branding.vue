@@ -1,10 +1,8 @@
 <script>
 import { useBranding } from 'shared/composables/useBranding';
 
-const {
-  LOGO_THUMBNAIL: logoThumbnail,
-  BRAND_NAME: brandName,
-} = window.globalConfig || {};
+const { LOGO_THUMBNAIL: logoThumbnail, BRAND_NAME: brandName } =
+  window.globalConfig || {};
 
 export default {
   props: {
