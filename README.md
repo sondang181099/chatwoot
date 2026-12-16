@@ -1,139 +1,95 @@
-<img src="./.github/screenshots/header.png#gh-light-mode-only" width="100%" alt="Header light mode"/>
-<img src="./.github/screenshots/header-dark.png#gh-dark-mode-only" width="100%" alt="Header dark mode"/>
+# OmniChat (Chatwoot Edition)
 
-___
-
-# Chatwoot
-
-Nền tảng chăm sóc khách hàng hiện đại, giải pháp mã nguồn mở thay thế cho Intercom, Zendesk, Salesforce Service Cloud, v.v.
-
-<p>
-  <img src="https://img.shields.io/circleci/build/github/chatwoot/chatwoot" alt="CircleCI Badge">
-    <a href="https://hub.docker.com/r/chatwoot/chatwoot/"><img src="https://img.shields.io/docker/pulls/chatwoot/chatwoot" alt="Docker Pull Badge"></a>
-  <a href="https://hub.docker.com/r/chatwoot/chatwoot/"><img src="https://img.shields.io/docker/cloud/build/chatwoot/chatwoot" alt="Docker Build Badge"></a>
-  <img src="https://img.shields.io/github/commit-activity/m/chatwoot/chatwoot" alt="Commits-per-month">
-  <a title="Crowdin" target="_self" href="https://chatwoot.crowdin.com/chatwoot"><img src="https://badges.crowdin.net/e/37ced7eba411064bd792feb3b7a28b16/localized.svg"></a>
-  <a href="https://discord.gg/cJXdrwS"><img src="https://img.shields.io/discord/647412545203994635" alt="Discord"></a>
-  <a href="https://status.chatwoot.com"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fchatwoot%2Fstatus%2Fmaster%2Fapi%2Fchatwoot%2Fuptime.json" alt="uptime"></a>
-  <a href="https://status.chatwoot.com"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fchatwoot%2Fstatus%2Fmaster%2Fapi%2Fchatwoot%2Fresponse-time.json" alt="response time"></a>
-  <a href="https://artifacthub.io/packages/helm/chatwoot/chatwoot"><img src="https://img.shields.io/endpoint?url=https://artifacthub.io/badge/repository/artifact-hub" alt="Artifact HUB"></a>
-</p>
-
-
-<p>
-  <a href="https://heroku.com/deploy?template=https://github.com/chatwoot/chatwoot/tree/master" alt="Deploy to Heroku">
-     <img width="150" alt="Deploy" src="https://www.herokucdn.com/deploy/button.svg"/>
-  </a>
-  <a href="https://marketplace.digitalocean.com/apps/chatwoot?refcode=f2238426a2a8" alt="Deploy to DigitalOcean">
-     <img width="200" alt="Deploy to DO" src="https://www.deploytodo.com/do-btn-blue.svg"/>
-  </a>
-</p>
-
-<img src="./.github/screenshots/dashboard.png#gh-light-mode-only" width="100%" alt="Chat dashboard dark mode"/>
-<img src="./.github/screenshots/dashboard-dark.png#gh-dark-mode-only" width="100%" alt="Chat dashboard"/>
+**OmniChat** là nền tảng chăm sóc khách hàng đa kênh (Omnichannel Support Desk) được tùy biến và phát triển dựa trên mã nguồn mở **Chatwoot v4.16.2**, tối ưu hóa thương hiệu, giao diện tiếng Việt và tích hợp các kênh/nghiệp vụ đặc thù cho doanh nghiệp tại Việt Nam (như **Zalo OA**, **tự động hủy gán hội thoại**, tùy biến **Super Admin**).
 
 ---
 
-Chatwoot là nền tảng chăm sóc khách hàng mã nguồn mở, tự lưu trữ (self-hosted) và hiện đại, được thiết kế để giúp doanh nghiệp mang lại trải nghiệm hỗ trợ khách hàng vượt trội. Được xây dựng để mở rộng và linh hoạt, Chatwoot trao cho bạn toàn quyền kiểm soát dữ liệu khách hàng trong khi cung cấp các công cụ mạnh mẽ để quản lý hội thoại trên nhiều kênh.
+## Tính năng nổi bật (Phiên bản tùy biến OmniChat)
 
-### ✨ Captain – Trợ lý AI cho hỗ trợ khách hàng
+### 1. Tích hợp kênh Zalo OA (Zalo Official Account)
+- Hỗ trợ kết nối và quản lý hộp thư từ **Zalo OA** trực tiếp trên giao diện OmniChat.
+- Nhận và phản hồi tin nhắn hai chiều qua webhook Zalo (`Webhooks::ZaloController`, `Webhooks::ZaloEventsJob`).
+- Tự động xử lý thông tin người dùng, ảnh đại diện, gửi/nhận tin nhắn qua `Zalo::OaClient`, `Zalo::IncomingMessageService`, `Zalo::SendOnZaloService`.
+- Hỗ trợ lưu trữ và tự động làm mới Access Token / Refresh Token (`Zalo::RefreshTokensService`).
 
-Tăng cường sức mạnh hỗ trợ của bạn với Captain, trợ lý AI của Chatwoot. Captain giúp tự động hóa phản hồi, xử lý các câu hỏi thường gặp và giảm tải khối lượng công việc cho nhân viên — đảm bảo khách hàng nhận được câu trả lời nhanh chóng và chính xác. Với Captain, đội ngũ của bạn có thể tập trung vào các cuộc hội thoại phức tạp trong khi các câu hỏi thông thường được giải quyết tự động. Tìm hiểu thêm về Captain [tại đây](https://chwt.app/captain-docs).
+### 2. Tự động hủy gán hội thoại (Auto-Unassign)
+- Cấu hình trực tiếp trong **Cài đặt tài khoản** (`AutoUnassign.vue`, `AccountSettingsSchema`).
+- Tự động quét và hủy gán nhân viên khỏi các cuộc hội thoại không hoạt động theo khoảng thời gian cấu hình thông qua `Account::ConversationsUnassignmentSchedulerJob` và `Conversations::UnassignmentJob`.
 
-### 💬 Bàn hỗ trợ đa kênh (Omnichannel Support Desk)
+### 3. Thương hiệu OmniChat & Việt hóa
+- Đồng bộ nhận diện thương hiệu **OmniChat** (`config/installation_config.yml`, `public/brand-assets/logo.svg`, `public/brand-assets/logo_dark.svg`, mẫu email và trang onboarding).
+- Tùy chỉnh giao diện **Super Admin** với cấu hình Tailwind riêng (`tailwind.superadmin.config.js`, `superadmin.scss`).
+- Việt hóa chi tiết các màn hình Dashboard, Cài đặt tài khoản, Thuộc tính tùy chỉnh, Super Admin và thông báo hệ thống (`config/locales/vi.yml`, `app/javascript/dashboard/i18n/locale/vi/`).
 
-Chatwoot tập trung toàn bộ cuộc trò chuyện của khách hàng vào một hộp thư (inbox) mạnh mẽ duy nhất, bất kể khách hàng liên hệ từ đâu. Chatwoot hỗ trợ chat trực tiếp trên website, email, Facebook, Instagram, Twitter, WhatsApp, Telegram, Line, SMS, v.v.
+### 4. Hệ thống chăm sóc khách hàng đa kênh cốt lõi (từ Chatwoot v4.16.2)
+- **Đa kênh tập trung:** Website Live Chat, Email, Facebook Messenger, Instagram, WhatsApp, Telegram, Line, SMS, API và Zalo OA.
+- **Trợ lý AI Captain:** Hỗ trợ tự động hóa phản hồi, quản lý tài liệu tri thức và câu trả lời gợi ý.
+- **Cổng Trung tâm Trợ giúp (Help Center):** Xuất bản bài viết hướng dẫn, FAQ cho khách hàng tự tra cứu.
+- **Cộng tác & Năng suất:** Ghi chú nội bộ (Private Notes), `@mentions`, Nhãn (Labels), Câu trả lời soạn sẵn (Canned Responses), Đội nhóm (Teams), Tự động hóa (Automation Rules), Giờ làm việc (Business Hours), Chế độ xem/bộ lọc tùy chỉnh.
+- **Quản lý khách hàng & Báo cáo:** Hồ sơ liên hệ, Thuộc tính tùy chỉnh (Custom Attributes), Chiến dịch (Campaigns), Báo cáo Live View, CSAT, báo cáo theo nhân viên/inbox/nhãn/đội nhóm.
 
-### 📚 Cổng trung tâm trợ giúp (Help Center Portal)
+---
 
-Xuất bản các bài viết trợ giúp, câu hỏi thường gặp (FAQ) và hướng dẫn thông qua Cổng Trung tâm Trợ giúp tích hợp sẵn. Giúp khách hàng tự tìm câu trả lời, giảm các câu hỏi lặp lại và giữ cho đội ngũ hỗ trợ tập trung vào các vấn đề phức tạp hơn.
+## Công nghệ sử dụng
 
-### 🗂️ Các tính năng khác
+- **Backend:** Ruby on Rails, PostgreSQL, Redis, Sidekiq
+- **Frontend:** Vue 3 (`<script setup>`), Vite, Tailwind CSS
+- **Tích hợp & Triển khai:** Docker / Docker Compose, Overmind / Procfile
 
-#### Cộng tác & Năng suất
+---
 
-- Ghi chú nội bộ (Private Notes) và @đề cập (mentions) cho các cuộc thảo luận nội bộ của đội ngũ.
-- Nhãn (Labels) để tổ chức và phân loại cuộc hội thoại.
-- Phím tắt (Keyboard Shortcuts) và Thanh lệnh (Command Bar) để điều hướng nhanh.
-- Câu trả lời soạn sẵn (Canned Responses) để trả lời nhanh hơn các câu hỏi thường gặp.
-- Tự động gán (Auto-Assignment) để định tuyến cuộc hội thoại dựa trên tình trạng sẵn sàng của nhân viên.
-- Hỗ trợ đa ngôn ngữ để phục vụ khách hàng bằng nhiều ngôn ngữ.
-- Chế độ xem và bộ lọc tùy chỉnh (Custom Views and Filters) để tổ chức inbox tốt hơn.
-- Giờ làm việc (Business Hours) và bộ trả lời tự động (Auto-Responders) để quản lý kỳ vọng phản hồi.
-- Công cụ Đội nhóm (Teams) và Tự động hóa (Automation) để mở rộng quy trình hỗ trợ.
-- Quản lý năng suất nhân viên (Agent Capacity Management) để cân bằng khối lượng công việc trong đội ngũ.
+## Hướng dẫn cài đặt & phát triển cục bộ
 
-#### Dữ liệu khách hàng & Phân khúc
-- Quản lý liên hệ (Contact Management) với hồ sơ và lịch sử tương tác.
-- Phân khúc liên hệ (Contact Segments) và Ghi chú (Notes) để giao tiếp đúng đối tượng.
-- Chiến dịch (Campaigns) để chủ động tương tác với khách hàng.
-- Thuộc tính tùy chỉnh (Custom Attributes) để lưu trữ dữ liệu khách hàng bổ sung.
-- Biểu mẫu trước khi chat (Pre-Chat Forms) để thu thập thông tin người dùng trước khi bắt đầu hội thoại.
+### 1. Yêu cầu môi trường
+- **Ruby:** đúng phiên bản trong `.ruby-version` (khuyến nghị quản lý qua `rbenv`)
+- **Node.js** & **pnpm**
+- **PostgreSQL** & **Redis**
 
-#### Tích hợp (Integrations)
-- Tích hợp Slack để quản lý cuộc hội thoại trực tiếp từ Slack.
-- Tích hợp Dialogflow để tự động hóa chatbot.
-- Ứng dụng bảng điều khiển (Dashboard Apps) để nhúng các công cụ nội bộ vào Chatwoot.
-- Tích hợp Shopify để xem và quản lý đơn hàng của khách hàng ngay trong Chatwoot.
-- Sử dụng Google Translate để dịch tin nhắn từ khách hàng theo thời gian thực.
-- Tạo và quản lý ticket Linear ngay trong Chatwoot.
+### 2. Cài đặt dependencies & khởi tạo dữ liệu
+```bash
+bundle install
+pnpm install
+bundle exec rails db:prepare
+```
 
-#### Báo cáo & Thông tin chi tiết
-- Chế độ xem trực tiếp (Live View) các cuộc hội thoại đang diễn ra để giám sát theo thời gian thực.
-- Báo cáo Hội thoại, Nhân viên, Inbox, Nhãn và Đội nhóm để có cái nhìn tổng quan về hoạt động.
-- Báo cáo CSAT để đo lường mức độ hài lòng của khách hàng.
-- Báo cáo có thể tải xuống để phân tích và lập báo cáo ngoại tuyến.
+*(Tùy chọn) Seed dữ liệu mẫu để kiểm thử:*
+```bash
+bundle exec rails db:seed
+```
 
+### 3. Chạy môi trường phát triển
+```bash
+pnpm dev
+# hoặc
+overmind start -f ./Procfile.dev
+```
 
-## Tài liệu
+### 4. Chạy kiểm thử & kiểm tra mã nguồn (Lint)
+```bash
+# Test Ruby (RSpec)
+bundle exec rspec
 
-Tài liệu chi tiết có tại [chatwoot.com/help-center](https://www.chatwoot.com/help-center).
+# Test JS/Vue
+pnpm test
 
-## Quy trình dịch thuật
+# Lint Ruby & JS/Vue
+bundle exec rubocop -a
+pnpm eslint
+```
 
-Quy trình dịch thuật cho ứng dụng web và mobile của Chatwoot được quản lý tại [https://translate.chatwoot.com](https://translate.chatwoot.com) bằng Crowdin. Vui lòng đọc [hướng dẫn dịch thuật](https://www.chatwoot.com/docs/contributing/translating-chatwoot-to-your-language) để đóng góp cho Chatwoot.
+### 5. Triển khai với Docker
+Dự án đi kèm cấu hình `docker-compose.yaml` để chạy nhanh các service (Rails, Sidekiq, Postgres, Redis). Cấu hình biến môi trường trong `.env` trước khi khởi chạy:
+```bash
+docker compose up -d
+```
 
-## Mô hình phân nhánh
+---
 
-Chúng tôi sử dụng mô hình phân nhánh [git-flow](https://nvie.com/posts/a-successful-git-branching-model/). Nhánh cơ sở là `develop`.
-Nếu bạn đang tìm phiên bản ổn định, vui lòng sử dụng `master` hoặc các tag có nhãn `v1.x.x`.
+## Cấu trúc nhánh Git
 
-## Triển khai (Deployment)
+- `main`: Nhánh chính đồng bộ mã nguồn ổn định của OmniChat.
+- `Branch_v4.16.2`: Nhánh phát triển và tích hợp các tính năng tùy biến trên nền Chatwoot v4.16.2.
 
-### Triển khai Heroku một cú nhấp chuột
+---
 
-Triển khai Chatwoot lên Heroku rất đơn giản. Chỉ cần nhấp vào nút này:
-
-[![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/chatwoot/chatwoot/tree/master)
-
-Theo [liên kết](https://www.chatwoot.com/docs/environment-variables) này để hiểu cách thiết lập các biến môi trường chính xác để ứng dụng hoạt động với tất cả các tính năng. Có thể xảy ra lỗi nếu bạn không thiết lập các biến môi trường liên quan.
-
-
-### Triển khai DigitalOcean 1-Click Kubernetes
-
-Chatwoot hiện hỗ trợ triển khai 1-Click lên DigitalOcean dưới dạng ứng dụng kubernetes.
-
-<a href="https://marketplace.digitalocean.com/apps/chatwoot?refcode=f2238426a2a8" alt="Deploy to DigitalOcean">
-  <img width="200" alt="Deploy to DO" src="https://www.deploytodo.com/do-btn-blue.svg"/>
-</a>
-
-### Các tùy chọn triển khai khác
-
-Để biết các tùy chọn được hỗ trợ khác, hãy xem [trang triển khai](https://chatwoot.com/deploy) của chúng tôi.
-
-## Bảo mật
-
-Muốn báo cáo lỗ hổng bảo mật? Vui lòng tham khảo tệp [SECURITY.md](./SECURITY.md) của chúng tôi.
-
-## Cộng đồng
-
-Nếu bạn cần trợ giúp hoặc chỉ muốn giao lưu, hãy đến chào hỏi trên máy chủ [Discord](https://discord.gg/cJXdrwS) của chúng tôi.
-
-## Những người đóng góp
-
-Xin gửi lời cảm ơn tới tất cả những [con người tuyệt vời](https://www.chatwoot.com/docs/contributors) này:
-
-<a href="https://github.com/chatwoot/chatwoot/graphs/contributors"><img src="https://opencollective.com/chatwoot/contributors.svg?width=890&button=false" /></a>
-
-
-*Chatwoot* &copy; 2017-2026, Chatwoot Inc - Phát hành theo Giấy phép MIT.
+*OmniChat — Phát triển dựa trên nền tảng mã nguồn mở Chatwoot (Giấy phép MIT).*
